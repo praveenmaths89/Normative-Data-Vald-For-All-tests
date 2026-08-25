@@ -1,0 +1,2 @@
+table_id,table_name,classification,file_name,reason,author_review_required
+Table 1,Sample characteristics,MAIN,Table_1_sample_characteristics.csv,"Essential cohort description for the main manuscript, tied back to the upstream extraction, aggregation, cleansing, and feasibility workflow",Y
