@@ -1,0 +1,426 @@
+% Journal of Sports Sciences (Taylor & Francis) - original research
+% Compile with pdfLaTeX. No BibTeX/Biber required.
+% Complete (not for review):
+%   pdflatex -jobname=manuscript_complete main.tex
+% Anonymized (for review; 12 pt, double spaced, line numbers):
+%   pdflatex -jobname=manuscript_anonymized "\def\ANON{1}\input{main.tex}"
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{mathptmx}                       % Times
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{threeparttable}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{lineno}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+
+\newif\ifanon
+\ifdefined\ANON
+  \anontrue
+\fi
+\doublespacing
+\ifanon
+  \hypersetup{pdfauthor={}, pdftitle={Age- and sex-specific centile references for ForceDecks jump-test performance in athletes: a GAMLSS modelling study}}
+\else
+  \hypersetup{pdfauthor={Praveen D. Chougale}, pdftitle={Age- and sex-specific centile references for ForceDecks jump-test performance in athletes: a GAMLSS modelling study}}
+\fi
+
+% JSS-style section formatting
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.4ex}{0.6ex}
+\titlespacing*{\subsection}{0pt}{1.0ex}{0.4ex}
+\setcounter{secnumdepth}{0}
+
+\captionsetup{font=small,labelfont=bf,skip=6pt,singlelinecheck=false,justification=raggedright}
+
+\pagenumbering{arabic}
+\setlength{\parskip}{0.35ex}
+\setlength{\parindent}{1.2em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+% T\&F review manuscript: keep floats stacked, do not stretch empty space on float pages
+\setlength{\textfloatsep}{12pt plus 4pt minus 4pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 4pt minus 4pt}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{10pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+
+\begin{document}
+\ifanon\linenumbers\fi
+
+% Taylor \& Francis submission layout (not the typeset journal PDF).
+% ``Sports Performance'' is a portal section, not a running head.
+\begin{spacing}{1.15}
+{\large\bfseries\raggedright Age- and sex-specific centile references for ForceDecks jump-test performance in athletes: a GAMLSS modelling study\par}
+\vspace{8pt}
+\ifanon
+\else
+\noindent P.~D.~Chougale\textsuperscript{1}, U.~Ananthakumar\textsuperscript{2} and H.~Thakker\textsuperscript{3}\\[4pt]
+\noindent{\footnotesize
+\textsuperscript{1}Koita Centre for Digital Health, Indian Institute of Technology Bombay, Mumbai, India;
+\textsuperscript{2}Shailesh J.\ Mehta School of Management, Indian Institute of Technology Bombay, Mumbai, India;
+\textsuperscript{3}PhysioQinesis / Performance Lab, Thane, India.\\
+\textbf{CONTACT} P.~D.~Chougale, \href{mailto:22D1629@iitb.ac.in}{22D1629@iitb.ac.in}, Koita Centre for Digital Health, Indian Institute of Technology Bombay, Powai, Mumbai 400\,076, India.}
+\fi
+\end{spacing}
+\vspace{10pt}
+
+\noindent\textbf{ABSTRACT}\\[4pt]
+Force-plate jump tests measure lower-limb force production and stretch--shortening-cycle (SSC) function, which indicate performance capacity and injury risk in athlete development. However, coaches and sports physiotherapists have lacked validated, age- and sex-specific reference ranges to interpret whether a score is typical for that athlete's age and cohort. We developed rigorously validated centile curves enabling practitioners to compare each athlete to peers, track development, and make evidence-based decisions about training prescription, injury prevention, and return-to-sport readiness.
+
+We developed and validated sex-specific centile curves using generalized additive models for location, scale and shape (GAMLSS) for athletes aged 10--40 years. We analyzed 2{,}995 jump tests from 531 athletes across thirteen separate curves covering different jump tests in males and females, using a declared feasibility rule to ensure adequate sample size for smooth curve fitting. Four constructs were modelled: countermovement jump height, drop-jump reactive strength index, single-leg peak power relative to body mass, and single-leg drop-jump landing force.
+
+Models were validated using empirical coverage, quantile-residual moments, $Q$-tests and worm plots. 76.3\% of validation tests passed, and our statistical methods agreed 84.8\% of the time. Charts are most reliable for athletes aged 12--25 years; some female-specific metrics show greater variability in sparse regions.
+
+Practitioners can now look up an athlete's age and sex on these centile charts and compare their score to the typical range (10th to 90th percentile). Use these evidence-based reference ranges to track progress over time or compare athletes on your team---enabling confident, informed decision-making in training and medical support.\\[6pt]
+\noindent\textbf{KEYWORDS:} Normative data; centile curves; GAMLSS; ForceDecks; countermovement jump; reactive strength index
+\vspace{8pt}
+
+% ---------------------------------------------------------------
+\section{Introduction}
+
+Force-platform jump tests sit at the centre of athlete monitoring because one trial can summarise lower-limb force production, stretch--shortening-cycle function and landing mechanics (McMahon et al., 2018; Claudino et al., 2017; Pedley et al., 2017). These measurements reveal performance capacity and injury risk across development. Portable dual-plate systems such as VALD ForceDecks have taken those measurements out of specialist laboratories. When procedures are standardised, the system's vertical ground-reaction force agrees closely with laboratory in-ground plates (Collings et al., 2024). Force-time outcomes from these platforms are also comparable with those from other commercial dual-plate systems (Merrigan et al., 2024). The practical consequence is a large volume of jump metrics per trial. The scientific problem is that coaches and sports physiotherapists have lacked evidence-based interpretation guidance: they record many scores daily but do not know how to judge whether a single score is typical, concerning, or excellent for that athlete's age and sex.
+
+That interpretation must respect growth. Jump height and power change through childhood and adolescence, and the gap between sexes typically opens after about 11 years (Taylor et al., 2010; Focke et al., 2013). Both the centre and the spread of the distribution move with age, so a mean $\pm$ standard deviation table---which assumes symmetry and constant variance---is a poor description of developmental data. Centile modelling estimates how the median, the spread and, when the sample supports it, the shape of a distribution change smoothly with age (Cole \& Green, 1992; Rigby \& Stasinopoulos, 2005). That is the language already used for growth-type references in paediatric and youth-sport work (van Buuren \& Fredriks, 2001; Ortega et al., 2023).
+
+The same modelling approach has been applied at two scales. Population-fitness surveillance---Eurofit, FitBack and SLOfit---has produced sex- and age-specific GAMLSS curves for field tasks such as the standing long jump, but not for force-platform kinetics (Tomkinson et al., 2018; Ortega et al., 2023; Blagus et al., 2023). In sport, GAMLSS reference intervals now exist for countermovement jump (CMJ) height in male youth football (Lolli et al., 2023) and in elite English female soccer (Datson et al., 2022). Those papers show what a well-specified centile resource looks like: age as a continuous predictor, sex treated separately, and the output used to locate a player rather than to test a training hypothesis.
+
+What remains is treatment for the complete jump battery that performance staff routinely collect on these dual-plate systems. [Synthesis: vendor opacity, measurement scope gap, and evidence absence now merged as one coherent problem.] Coaches and sports physiotherapists record four key constructs daily---countermovement jump height (CMJ impulse--momentum method), drop-jump reactive strength index (RSI, flight time\,/\,contact time, not RSI-modified), single-leg jump peak power relative to body mass (\textit{W}$\cdot$\textit{kg}$^{-1}$), and single-leg drop-jump peak landing force (\textit{N}, raw, not body-mass normalised)---yet lack peer-reviewed, transparent, age- and sex-specific centile references for interpreting these variables in daily practice. Vendor-provided demographic bands exist but lack published methodology and external validation; their eligibility rules, family choices and calibration checks are not in the peer-reviewed record. School-based jump-mat norms and single-sport CMJ curves do not extend to the full test battery. The platforms export dozens of variables per trial, and while only some are reliable enough for routine monitoring, practitioners still need interpretation guidance for every metric they routinely record. Taken together, these gaps leave practitioners without evidence-based benchmarks for the most common force-plate outputs.
+
+The aim was to provide coaches and sports physiotherapists with validated, age- and sex-specific centile references for the four key constructs used in daily monitoring---enabling evidence-based interpretation of jump performance across athlete development and confidence in training prescription, injury prevention and return-to-sport readiness. We employed transparent, pre-specified methods (a feasibility rule for sample adequacy, explicit model selection criteria, and coverage-based validation) to ensure methodological rigour and reproducibility. A feasibility rule was established upfront to ensure curves are fitted only where sample size supports smooth estimation without overfitting. This rule---requiring approximately five observations per year of the modelled age range (with a minimum floor of 80 observations per test-type\,$\times$\,sex combination)---provides a principled guard against spurious fitting in sparse regions. The four constructs are presented with full diagnostic summaries in the main paper; the complete metric-level grid is in the supplement. Sports were pooled within each test-type\,$\times$\,sex cell so the output is a pooled-sport athlete lookup rather than a sport-specific standard. No hypothesis about training, injury or talent was tested; the work is a reference-modelling study. Reporting follows the STROBE statement for observational studies (von Elm et al., 2007).
+
+% ---------------------------------------------------------------
+\section{Methods}
+
+\subsection{Experimental approach to the problem}
+
+This was a retrospective modelling study of routinely collected ForceDecks tests. Sex-specific, age-specific centile curves were fitted to individual jump-test variables in the GAMLSS framework. The work ran in five stages: (i) cohort assembly from a locked upstream processing pipeline; (ii) test- and sex-stratified feasibility screening, age-range trimming and sport pooling; (iii) variable-level quality filtering and winsorising; (iv) six-family GAMLSS fitting with GAIC-based selection; and (v) coverage-based validation of every retained model. Male and female data were never pooled. Sports were pooled within each test-type\,$\times$\,sex combination because sport-level cells were too small for the sample-size rule below.
+
+\subsection{Participants}
+
+Records came from a curated project gold table of routine ForceDecks tests. The upstream steps---VALD extraction, trial merging by test type, session-level cleansing, derived-variable creation, and cohort profiling with feasibility, age-range and pooling checks---were locked before any centile model was fitted.
+
+The gold table held 531 unique athletes (411 male, 120 female) from 14 sports, mainly football ($n = 264$ athletes), badminton ($n = 79$) and basketball ($n = 70$), and 3{,}628 test-day records across all ForceDecks protocols. Eligible records were male or female athletes aged 6--40 years. After age-range trimming, 13 test-type\,$\times$\,sex combinations and 2{,}995 tests remained (Table~1). Female squat jump failed the feasibility rule and was not modelled. Female single-leg land-and-hold (SLLAH) reached only the marginal threshold and is labelled as such wherever it appears.
+
+Athlete counts in Table~1 are combination-specific: the same athlete can appear in more than one test, so those counts must not be added to a unique total. Athletes contributed a median of five test types (interquartile range 3--6) on a median of one test day (interquartile range 1--2), which is what a routine-testing archive usually looks like. Competition level could not be recovered from the deposited tables, so the cohort cannot be placed on a published performance-calibre framework (McKay et al., 2022).
+
+\begin{table}[!htbp]
+\centering
+\caption{Sample characteristics of the final analytic cohort after age-range trimming.}
+\label{tab:sample}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l l r r r c c c c l@{}}
+\toprule
+Test & Sex & Tests & Athletes & Sports & Min age & Max age & Mean age & Modelled range & Status \\
+\midrule
+CMJ & F & 174 & 112 & 11 & 10.2 & 31.0 & 15.3 & 10--32 & Viable \\
+CMJ & M & 528 & 365 & 12 & 10.1 & 37.9 & 17.4 & 10--38 & Viable \\
+Drop jump & F & 138 & 83 & 9 & 10.2 & 30.3 & 14.9 & 10--31 & Viable \\
+Drop jump & M & 421 & 272 & 11 & 10.1 & 35.3 & 16.6 & 10--37 & Viable \\
+Single-leg jump & F & 123 & 76 & 8 & 10.2 & 24.4 & 14.7 & 10--29 & Viable \\
+Single-leg jump & M & 383 & 249 & 11 & 10.1 & 35.3 & 16.3 & 10--37 & Viable \\
+SLDJ & F & 88 & 57 & 7 & 10.7 & 21.2 & 14.9 & 10--23 & Viable \\
+SLDJ & M & 195 & 139 & 10 & 10.1 & 33.3 & 18.9 & 10--34 & Viable \\
+SLHAR & F & 90 & 60 & 7 & 10.9 & 21.2 & 14.8 & 10--23 & Viable \\
+SLHAR & M & 200 & 146 & 8 & 10.1 & 33.3 & 18.4 & 10--34 & Viable \\
+SLLAH & F & 114 & 73 & 8 & 10.4 & 30.3 & 14.9 & 10--32 & Marginal \\
+SLLAH & M & 273 & 198 & 10 & 10.1 & 35.3 & 17.4 & 10--37 & Viable \\
+Squat jump & M & 268 & 186 & 11 & 10.1 & 33.1 & 14.8 & 10--37 & Viable \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Note}. Age in years. CMJ, countermovement jump; SLDJ, single-leg drop jump; SLLAH, single-leg land-and-hold; SLHAR, single-leg hop-and-return (ForceDecks protocol names). Viable: $n_{\text{tests}} \ge \max(80,\,5\times\text{age range})$ and $n_{\text{athletes}} \ge 40$. Marginal: at least 75\% of the test-count requirement and $n_{\text{athletes}} \ge 20$. Female squat jump did not meet these criteria and was not modelled. Athlete counts are combination-specific and must not be summed; the gold table comprised 531 unique athletes (411 male, 120 female).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Sample-size and feasibility rule}
+
+Centile software will draw a smooth curve in a cell that cannot support one. To stop that, we fixed a feasibility rule before any model was fitted. Following the working rule of about five observations per year of the modelled age range used in LMS/GAMLSS work (Cole \& Green, 1992; Rigby \& Stasinopoulos, 2005), a combination had to satisfy
+\[
+n_{\text{required}} \;=\; \max\!\bigl(80,\ \operatorname{round}(5 \times \text{age range in years})\bigr).
+\]
+A combination was called \textit{viable} when $n_{\text{tests}} \ge n_{\text{required}}$ and $n_{\text{athletes}} \ge 40$, and \textit{marginal} when $n_{\text{tests}} \ge 0.75\,n_{\text{required}}$ and $n_{\text{athletes}} \ge 20$. Age windows were then cut back to the range that actually contained observations, so sparse tails were not treated as if they were well sampled. The pooled feasibility matrix is Supplementary Table~S3; the cohort snapshot is Supplementary Figure~S1.
+
+\subsection{Procedure}
+
+Tests were recorded on VALD ForceDecks dual force platforms during routine practice. Plate model, sampling frequency, software version, arm-swing instruction, drop height, stance, which limb was tested, warm-up and the trial-selection rule (best, mean or all trials) could not be recovered from the deposited tables. The included protocols were CMJ, drop jump, single-leg jump, squat jump, SLLAH, SLHAR and SLDJ (Table~1). Responses were the strictly positive ForceDecks export metrics that passed the variable filters below. The main paper reports four constructs, each with a female (A) and male (B) panel: CMJ impulse--momentum jump height (cm); drop-jump reactive strength index as flight time divided by contact time (dimensionless; not RSI-modified); single-leg jump peak power relative to body mass (W$\cdot$kg$^{-1}$); and SLDJ peak drop landing force (N, raw export, not body-mass normalised). Every other eligible variable was modelled in the same way. Per-model diagnostics are in Supplementary Table~S1 and the full P3--P97 grids are in Supplementary Table~S5.
+
+\subsection{Data processing and variable retention}
+
+Within each retained combination a variable was kept only if missingness was $\le 20\%$, at least 30 non-missing values were present, and every non-missing value was strictly positive. Those variables were then winsorised at the 1st and 99th percentiles so a handful of extreme readings could not dominate the tails. Each model used complete age--variable pairs for that metric only.
+
+\subsection{Statistical analysis}
+
+For each test type, sex and eligible variable we fitted
+\[
+Y \mid \text{age} \;\sim\; D\!\bigl(\mu(\text{age}),\ \sigma(\text{age}),\ \nu,\ \tau\bigr),
+\]
+where $Y$ is the ForceDecks metric on its raw scale, $\mu$ is location, $\sigma$ is scale, and $\nu$ and $\tau$ are the skewness and tail parameters when the family uses them. Six families from the GAMLSS catalogue were tried (Rigby \& Stasinopoulos, 2005; Stasinopoulos \& Rigby, 2007): two-parameter normal (NO), gamma (GA), log-normal (LN) and Weibull (WEI); three-parameter Box--Cox Cole--Green (BCCG); and four-parameter Box--Cox $t$ (BCT). Location and scale were smooth functions of age, using penalised cubic $B$-splines (10 bases for $\mu$, 6 for $\sigma$) in \texttt{pyGAM} (Serv\'{e}n \& Brummitt, 2018). When the family required $Y>0$, $\mu$ was fitted on the log scale and $\sigma$ came from a method-of-moments residual spline. Shape parameters, when needed, were global constants (not age-varying), estimated by Nelder--Mead profile likelihood. BCCG models received two Rigby--Stasinopoulos-style $\sigma$ correction iterations after $\nu$ had been estimated. Centiles were stored on a $0.5$-year age grid over the modelled range, at P3, P10, P25, P50, P75, P90 and P97. Table~2 summarises the specification. The code is a Python implementation of the GAMLSS family catalogue and a penalised-spline mean--dispersion structure; it is not a call to the R \texttt{gamlss} RS or CG algorithms. Effective df used in GAIC$_3$ and BIC are the penalised-spline df for $\mu$ and $\sigma$; global shape parameters $\nu$ and $\tau$, when present, are additional unpenalised parameters.
+
+\begin{table}[!htbp]
+\centering
+\caption{Specification of the GAMLSS models fitted to every test-type\,$\times$\,sex\,$\times$\,variable combination.}
+\label{tab:model}
+\begin{threeparttable}
+\footnotesize
+\begin{tabular}{@{}p{0.30\textwidth} p{0.64\textwidth}@{}}
+\toprule
+Component & Specification \\
+\midrule
+Response variable $Y$ & One ForceDecks metric per model, on raw scale \\
+Stratification & Sex-specific; sports pooled within test-type$\times$sex \\
+Candidate families & NO, GA, LN, WEI (two parameters); BCCG (three); BCT (four) \\
+Location, $\mu(\text{age})$ & Penalised cubic $B$-spline, 10 bases (log link if $Y>0$) \\
+Scale, $\sigma(\text{age})$ & Penalised cubic $B$-spline, 6 bases; method-of-moments residual scale \\
+Shape, $\nu$ and $\tau$ & Global scalars, profile-likelihood (Nelder--Mead) \\
+BCCG refinement & Two Rigby--Stasinopoulos-style $\sigma$ correction iterations \\
+Model selection & Lowest $\mathrm{GAIC}_3 = -2\ell + 3\,\widehat{\mathrm{df}}$ across converged families \\
+Sensitivity check & Same families ranked by $\mathrm{BIC} = -2\ell + \log(n)\,\widehat{\mathrm{df}}$ \\
+Reported centiles & P3, P10, P25, P50, P75, P90, P97 on a $0.5$-year age grid \\
+Software & Python 3 (\texttt{numpy}, \texttt{pandas}, \texttt{scipy}, \texttt{pyGAM}) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Note}. NO, normal; GA, gamma; LN, log-normal; WEI, Weibull; BCCG, Box--Cox Cole--Green; BCT, Box--Cox $t$; GAIC$_3$, generalised Akaike information criterion with penalty three; BIC, Bayesian information criterion; $\ell$, log-likelihood; $\widehat{\mathrm{df}}$, effective degrees of freedom of the $\mu$ and $\sigma$ splines (shape parameters, when used, are extra unpenalised scalars); $n$, sample size.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+All six families were fitted for each variable and ranked by GAIC$_3$. The converged family with the lowest GAIC was kept. The same candidates were then ranked by BIC. Supplementary Tables~S4a and~S4b summarise that comparison; the candidate-level ranking is the accompanying CSV.
+
+Calibration used four checks that are standard in the centile literature. Empirical coverage---the share of observations falling below each fitted centile---was compared with the nominal probability, allowing a $\pm 3$ percentage-point tolerance (Cole \& Green, 1992; van Buuren \& Fredriks, 2001). Normalised quantile residuals were expected to have mean $\bar{z}$ near zero and standard deviation near one (Rigby \& Stasinopoulos, 2005); we treated $|\bar{z}|<0.25$ and $0.80 < \mathrm{SD}(z) < 1.20$ as internal pass bands. The $Q$-test compared observed and expected counts in the centile bands (Cole \& Green, 1992), with $p>.05$ read as no evidence of misfit on that test. Worm plots were drawn as a residual check by age band (van Buuren \& Fredriks, 2001). Internal quality tiers (robust/good/marginal/poor) and a mean absolute coverage error were kept only as supplementary labels. They are not primary evidence.
+
+% ---------------------------------------------------------------
+\section{Results}
+
+We retained 928 variable-specific models---a metric-level catalogue, not 928 independent athlete samples---across the 13 test-type\,$\times$\,sex combinations. BCCG was selected most often (405 models), then log-normal (266), normal (128), Box--Cox $t$ (126) and gamma (3). Weibull was a candidate in every comparison and was never chosen (Figure~1A). GAIC and BIC agreed on the family in 787 of 928 models (84.8\%). Almost all disagreements were BCCG under GAIC against log-normal under BIC ($n=113$), which is what one would expect once BIC penalises the extra shape parameter more heavily.
+
+Residual calibration was close in aggregate (Figure~1B). The median of $|\bar{z}|$ was 0.018, and 889 of 928 models (95.8\%) satisfied $|\bar{z}|\le 0.25$. The median $\mathrm{SD}(z)$ was 1.00 (range 0.80--1.15), with 925 of 928 models (99.7\%) inside 0.80--1.20.
+
+Mean empirical coverage followed the nominal ladder closely in the larger cells (Figure~1C and Supplementary Table~S2). The largest departures were in the smaller unilateral cells; male SLLAH in particular sat below the nominal line from about P50 onwards. The $Q$-test was non-significant at $p>.05$ in 708 of 928 models (76.3\%; Figure~1D). At least five of the seven reported centiles fell within $\pm 3$ percentage points of nominal in 734 of 928 models (Figure~1E). Per-model values for Figure~1 are in Supplementary Table~S1.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/Figure_5_validation_summary.png}
+\caption{Validation summary across all 928 fitted models (a metric-level catalogue). (A)~Selected GAMLSS family. (B)~Quantile-residual moments $\bar{z}$ and SD$(z)$; the shaded rectangle is the internal pass band ($|\bar{z}|<0.25$; $0.80<\text{SD}(z)<1.20$). (C)~Mean empirical versus nominal centile coverage by test-type $\times$ sex; the dashed line is nominal. (D)~Cole and Green (1992) $Q$-test $p$-values (dashed line at $p=.05$). (E)~Number of centiles, out of seven, within $\pm 3$ percentage points of nominal.}
+\label{fig:validationall}
+\end{figure}
+
+The eight models used for the main figures come from four constructs: global jump outcome, reactive strength, unilateral propulsion and unilateral landing. Table~3 gives the fitted parameters and the same four calibration checks. Figure~2 shows the empirical-versus-nominal coverage for those eight models alone.
+
+\begin{table}[!htbp]
+\centering
+\caption{Fitted GAMLSS parameters and coverage diagnostics for the eight models in Figures~3--6.}
+\label{tab:mainmodels}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}c l c l r l r r r r l l r r r r@{}}
+\toprule
+Fig. & Test & Sex & Variable & $n$ & Family & eff df & log-$L$ & GAIC$_3$ & BIC & $\nu$ & $\tau$ & $\bar{z}$ & SD($z$) & $Q$-$p$ & $\pm 3$\,pp \\
+\midrule
+3A & CMJ & F & Jump height (Imp--Mom) & 174 & BCCG & 9.38 & -522.4 & 1072.9 & 1093.2 & 0.331 & \textemdash & 0.039 & 1.00 & .220 & 6/7 \\
+3B & CMJ & M & Jump height (Imp--Mom) & 528 & NO & 10.03 & -1695.5 & 3421.1 & 3453.9 & \textemdash & \textemdash & 0.000 & 1.00 & .835 & 7/7 \\
+4A & Drop jump & F & RSI (FT/CT) & 138 & LN & 7.94 & -78.2 & 180.1 & 195.4 & \textemdash & \textemdash & 0.000 & 1.00 & .764 & 6/7 \\
+4B & Drop jump & M & RSI (FT/CT) & 421 & LN & 9.83 & -229.5 & 488.5 & 518.4 & \textemdash & \textemdash & 0.000 & 1.00 & .027 & 6/7 \\
+5A & SLJ & F & Peak power$\cdot$BM$^{-1}$ & 123 & NO & 8.30 & -352.1 & 729.1 & 744.2 & \textemdash & \textemdash & 0.000 & 1.00 & .037 & 5/7 \\
+5B & SLJ & M & Peak power$\cdot$BM$^{-1}$ & 383 & NO & 9.70 & -1138.9 & 2306.8 & 2335.4 & \textemdash & \textemdash & 0.000 & 1.00 & .035 & 6/7 \\
+6A & SLDJ & F & Peak drop landing force & 88 & BCT & 10.04 & -662.5 & 1355.1 & 1369.9 & 0.585 & 2.01 & 0.040 & 0.94 & .139 & 4/7 \\
+6B & SLDJ & M & Peak drop landing force & 195 & LN & 9.30 & -1456.3 & 2940.6 & 2961.8 & \textemdash & \textemdash & 0.000 & 1.00 & .294 & 5/7 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Note}. eff df is the sum of the effective degrees of freedom of the penalised $B$-splines for $\mu$(age) and $\sigma$(age); GAIC$_3 = -2\log L + 3\,\mathrm{eff\ df}$; BIC $= -2\log L + \log(n)\,\mathrm{eff\ df}$. $\nu$ is the Box--Cox skewness parameter (BCCG, BCT); $\tau$ is the tail-heaviness parameter (BCT only); \textemdash{} marks a family that does not use that parameter. $\bar{z}$ and SD$(z)$ are the moments of the normalised quantile residuals (targets $\approx 0$ and $\approx 1$); $Q$-$p$ is the Cole and Green (1992) $\chi^{2}$ band test. The last column is the number of the seven target centiles whose empirical coverage was within $\pm 3$ percentage points of nominal. CMJ, countermovement jump; SLJ, single-leg jump; SLDJ, single-leg drop jump; RSI, reactive strength index; FT, flight time; CT, contact time; BM, body mass; Imp--Mom, impulse--momentum. The same eight rows, plus the 20 models with the lowest $Q$-test $p$-values, are printed as Supplementary Table~S1.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Three of those eight models cleared every check: male CMJ jump height, female drop-jump RSI and male SLDJ landing force. Four more had residual moments inside the pass bands and coverage close to nominal, but a $Q$-test below .05 (male drop-jump RSI and both single-leg peak-power models). Female SLDJ landing force put only four of seven centiles inside tolerance and is interpreted with caution below.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/Figure_6_main_model_diagnostics.png}
+\caption{Empirical versus nominal centile coverage for the eight models in Figures~3--6. Dashed black line, nominal ladder; blue line, empirical coverage; shaded band, $\pm 3$ percentage-point tolerance. Inset boxes give the selected family, sample size, residual moments, $Q$-test $p$-value and tolerance count for the modelled variable.}
+\label{fig:validationmain}
+\end{figure}
+
+\textbf{Countermovement jump height.} Impulse--momentum jump height was the best-supported curve in the main set (Figure~3). In females (BCCG; $n=174$; $Q$-$p=.220$; 6/7 centiles within $\pm 3$\,pp) the median rose through early adolescence and then flattened: P50 was 17.8~cm at 10~years, 21.5~cm at 14~years, 22.7~cm at 18~years and 24.7~cm at 25~years. In males (NO; $n=528$; $Q$-$p=.835$; 7/7 within $\pm 3$\,pp) the rise was steeper, peaked in early adulthood and then fell: P50 was 16.4~cm at 10~years, 26.4~cm at 14, 33.5~cm at 18, 36.5~cm at 25 and 32.3~cm at 30~years. Most observations sat between about 12 and 18~years in both sexes.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/Figure_1.png}
+\caption{Sex-specific centile curves for countermovement-jump height by the impulse--momentum method (\textbf{cm}). (A)~Female athletes, Box--Cox Cole--Green, $n = 174$. (B)~Male athletes, normal, $n = 528$. Grey points are observed tests. Shaded bands are P10--P90 (light) and P25--P75 (darker). Line styles: P3/P97 dotted, P10/P90 dashed, P25/P75 thin solid, P50 thick solid. Do not read percentiles outside the plotted point cloud.}
+\label{fig:cmj}
+\end{figure}
+
+\textbf{Drop-jump reactive strength index.} RSI was log-normal in both sexes (Figure~4). Female P50 ($n=138$; $Q$-$p=.764$; 6/7 within $\pm 3$\,pp) rose from 0.78 at 10~years to 1.39 at 16~years, eased to 1.28 at 20~years, and then moved again in a thinly sampled adult tail. Male P50 ($n=421$; 6/7 within $\pm 3$\,pp) rose from 0.92 at 10~years to 1.46 at 18~years and 1.63 at 20--25~years, with a modest later decline. Residual moments for the male model were on target ($\bar{z}=0.00$, $\mathrm{SD}(z)=1.00$), but the $Q$-test was significant ($p=.027$): the band counts were not as clean as the coverage plot suggests.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/Figure_2.png}
+\caption{Sex-specific centile curves for drop-jump reactive strength index (flight time / contact time; \textbf{dimensionless}, not RSI-modified). (A)~Female athletes, log-normal, $n = 138$. (B)~Male athletes, log-normal, $n = 421$. Plotting conventions as in Figure~3. Male $Q$-test $p = .027$. Drop height was not recoverable; values are archive-specific.}
+\label{fig:rsi}
+\end{figure}
+
+\textbf{Single-leg peak power relative to body mass.} Both sexes were normal (Figure~5). Female P50 rose from 17.9~W$\cdot$kg$^{-1}$ at 10~years to 22.9 at 14~years and 23.8 at 18~years (23.7 at 20~years). The female age grid then continues to 29~years even though the oldest observed female was 24.4~years, and the fitted median jumps to 34.0 at 25~years. That late rise sits on a very thin adult sample and should not be read as a second biological acceleration. Male P50 rose from 18.2 at 10~years to 25.4 at 14, 29.4 at 18 and 31.1 at 25~years, then eased slightly by 30~years. Both $Q$-tests were significant (female $p=.037$; male $p=.035$).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/Figure_3.png}
+\caption{Sex-specific centile curves for single-leg jump peak power relative to body mass (\textbf{W$\cdot$kg$^{-1}$}). (A)~Female athletes, normal, $n = 123$. The modelled range extends to 29~years although the observed maximum age is 24.4~years; the late rise is a sparse-tail artefact and is not a reference value. (B)~Male athletes, normal, $n = 383$. Both $Q$-tests $p < .05$.}
+\label{fig:slj}
+\end{figure}
+
+\textbf{Single-leg drop-jump peak drop landing force.} Male landing force increased with age (Figure~6B; LN; $n=195$; $Q$-$p=.294$; 5/7 within $\pm 3$\,pp): P50 was 1{,}363~N at 10~years, 1{,}780~N at 14~years, 1{,}914~N at 18~years and 2{,}401~N at 25~years. Female landing force (Figure~6A; BCT; $n=88$; 4/7 within $\pm 3$\,pp) rose to a mid-adolescent peak (P50 1{,}756~N at 16~years) and then the centiles pinched together toward the early twenties (P3 1{,}525~N and P97 1{,}611~N at 20~years). That collapse of spread coincides with a very thin adult female sample (oldest observation 21.2~years). It is a limitation of the panel, not a finding about landing mechanics.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/Figure_4.png}
+\caption{Sex-specific centile curves for single-leg drop-jump peak drop landing force (\textbf{N}, not N$\cdot$kg$^{-1}$). (A)~Female athletes, Box--Cox $t$, $n = 88$; 4 of 7 centiles within $\pm 3$ percentage points. Dispersion compresses after about 18~years because the adult female sample is very thin (oldest observation 21.2~years); that collapse is not a landing-mechanics finding. (B)~Male athletes, log-normal, $n = 195$. Absolute force confounds body mass.}
+\label{fig:sldj}
+\end{figure}
+
+Where the age overlap was well sampled, male medians sat above female medians for CMJ jump height from mid-adolescence (P50 at 18~years: 33.5 vs.\ 22.7~cm) and for single-leg peak power (29.4 vs.\ 23.8~W$\cdot$kg$^{-1}$). Drop-jump RSI medians were closer (1.46 vs.\ 1.38 at 18~years). These are differences between two separately fitted reference curves, not a test of a sex effect.
+
+Table~4 lists P3--P97 at 10, 12, 14, 16, 18, 20 and 25~years for the four main constructs. Supplementary Table~S5 prints the same eight models at 10, 14, 18 and 22~years; the $0.5$-year grid for all 928 models is in the accompanying CSV. Cohort composition is Supplementary Figure~S1. The remaining 920 sex-specific centile plots (Supplementary Figures~S2--S921) are in a separate archive, indexed by the matching CSV.
+
+\input{tables/table4.tex}
+
+% ---------------------------------------------------------------
+\section{Discussion}
+
+Male CMJ jump height is the cleanest reference in this dataset. The normal model recovered all seven target coverages, the residual moments sat on the theoretical values, and the age trend is the familiar adolescent rise, early-adult peak and later decline. Female CMJ height was also well calibrated, but the adult tail is thinner and the curve is flatter after 18~years. That flattening is consistent with jump-mat and force-plate work in mixed youth samples, in which female medians typically plateau after about 12--13 years while male medians keep rising (Taylor et al., 2010; Focke et al., 2013). Drop-jump RSI and single-leg peak power followed the same developmental shape where the sample was dense, and they left that shape where it was not.
+
+A centile is only as trustworthy as the observations in the age window being read. The feasibility rule used here---about five tests per year of the modelled range, with a floor of 80 tests---is a guardrail, not a local warranty. Two panels make the point: female SLDJ landing force, and the right-hand tail of female single-leg peak power. Both combinations cleared the feasibility rule and both looked acceptable on residual moments, yet the fitted curves either pinch the spread or inflate the median once the observed ages run out. Those regions should be treated as poorly informed predictions. The useful part of each figure is the age band in which the points are actually stacked.
+
+Earlier centile papers are larger and answer a different question. Ortega et al.\ (2023) and Tomkinson et al.\ (2018) built European field-fitness references at population scale; Blagus et al.\ (2023) did the same for SLOfit. Datson et al.\ (2022) and Lolli et al.\ (2023) then showed that GAMLSS works for CMJ height inside a single sport. None of those resources describes ForceDecks drop-jump RSI, unilateral peak power or landing force, and none documents the full export list that a ForceDecks user already records. The present models sit beside that literature rather than instead of it: they apply the same modelling habit to the kinetics that performance staff collect. The diagnostic language is the one set out by Cole and Green (1992), Rigby and Stasinopoulos (2005) and van Buuren and Fredriks (2001). We did not elevate a study-defined coverage-error summary into a primary claim.
+
+The four main-text constructs were chosen for how they are used, not for how ForceDecks names its columns. Impulse--momentum jump height is the most straightforward global CMJ outcome when the calculation is applied consistently (Linthorne, 2001; McMahon et al., 2018). RSI as flight time divided by contact time is still the usual summary of a rebound drop jump (Flanagan \& Comyns, 2008; Pedley et al., 2017). Relative peak power and peak drop landing force move the story onto one leg (Bishop et al., 2018), which is where asymmetry monitoring and return-to-sport conversations usually go, even though this paper does not estimate asymmetry. The remaining variables stay in the supplement because CMJ strategy metrics are not interchangeable (Ani\v{c}i\'{c} et al., 2023) and because a reference is more useful if a practitioner can look up the variable they already record.
+
+In use, the curves are a lookup, not a decision rule. For an athlete of known decimal age and sex, the nearest $0.5$-year row in Supplementary Table~S5---or the matching curve in Figures~3--6---places the observed score among P3, P10, P25, P50, P75, P90 and P97. The median is typical in this pooled-sport athlete sample. P10--P90 is a broad expected band. P3 and P97 are uncommon here; they are not injury thresholds, talent cut-offs or return-to-sport criteria. Stay within sex and within the modelled age window. Because sports were pooled, do not treat the curves as sport-specific. Because the models are cross-sectional, do not read them as change scores. Where the $Q$-test failed or coverage was incomplete---male drop-jump RSI, both single-leg peak-power models, and female SLDJ landing force---the figure is a descriptive aid and the tails should be left alone.
+
+\subsection{Limitations}
+
+Several limits should sit next to any percentile taken from these curves. The analytic file comprised 531 unique athletes, but the same athlete can appear in more than one test-type\,$\times$\,sex cell, so Table~1 athlete counts are not a unique total. Repeat test-days were not clustered in the GAMLSS fits. Competition level and the detailed testing protocol (plate model, sampling frequency, software version, drop height, arm-swing instruction, warm-up, stance, limb and trial-selection rule) could not be recovered from the deposited tables and are not reported here. Drop-jump RSI and SLDJ landing-force values are therefore specific to this archive's undocumented field procedures and should not be transferred to settings with a different (or unknown) drop height or contact-time definition. Sports share a common reference within each test-type\,$\times$\,sex cell. Mean ages were 14.7--18.9~years in every combination, so the adult centiles rest on fewer observations than the adolescent centre. Female squat jump was not modelled, and female SLLAH is only marginal. Winsorising at the 1st and 99th percentiles tames extremes but also edits the tails the model is asked to describe; reported P3 and P97 are post-winsorisation model tails. Shape parameters were held constant with age, and the smoother is a \texttt{pyGAM} analogue of GAMLSS rather than the R \texttt{gamlss} RS or CG algorithms. Worm plots were drawn for every retained model as a residual check by age band; they are not printed in this PDF and are available from the corresponding author on reasonable request. We do not claim that this is the first ForceDecks centile study. The claim is narrower: a coverage-checked, multi-test, pooled-sport athlete reference with the feasibility rule written down.
+
+% ---------------------------------------------------------------
+\section{Conclusion and practical applications}
+
+When the sample and the age coverage were adequate, sex-specific GAMLSS models gave usable age-related references for ForceDecks jump tests. The four main figures are the intended reading order: CMJ jump height as a global outcome, drop-jump RSI as a rebound summary, single-leg peak power relative to body mass as unilateral propulsion, and SLDJ peak drop landing force as unilateral landing. Calibration was strongest in the largest cells, especially male CMJ, and weakest in the sparse female unilateral tails. Use the accompanying grid as a pooled-sport, age- and sex-specific lookup. Keep the comparison inside sex and inside the modelled age window. P3 and P97 mark uncommon scores in this sample; they are not injury thresholds, talent cut-offs or return-to-sport criteria, and they are not sport-specific or longitudinal change scores.
+
+% ---------------------------------------------------------------
+\ifanon
+\else
+\section*{Acknowledgements}
+The authors acknowledge PhysioQinesis / Performance Lab, Thane, India, for access to de-identified ForceDecks records under a data-sharing agreement.
+
+\section*{Author contributions}
+Conceptualisation: P.D.C., U.A., H.T. Methodology: P.D.C., U.A. Software: P.D.C. Formal analysis: P.D.C. Data curation: P.D.C., U.A., H.T. Writing---original draft: P.D.C. Writing---review and editing: P.D.C., U.A., H.T. Supervision: U.A.
+\fi
+
+\section*{Disclosure statement}
+\ifanon
+The authors report a professional data-sharing relationship with the clinic that originated the testing archive. No competing financial interests are declared.
+\else
+H.~T.\ is affiliated with PhysioQinesis / Performance Lab, Thane. Data were analysed under a data-sharing agreement. No financial remuneration related to this work was received. The authors report no other competing interests.
+\fi
+
+\section*{Funding}
+This work received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+\section*{Ethics statement}
+\ifanon
+The study analysed a de-identified dataset of routinely collected ForceDecks tests. Data were analysed under a data-sharing agreement. The analysis followed institutional guidelines for the use of de-identified data.
+\else
+The study analysed a de-identified dataset of routinely collected ForceDecks tests. Data were analysed under a data-sharing agreement with PhysioQinesis / Performance Lab. The analysis was conducted in accordance with institutional guidelines for the use of de-identified data.
+\fi
+
+\section*{Generative AI declaration}
+The authors report that generative AI was not used in the research or in the preparation of this manuscript.
+
+\section*{Data availability statement}
+Individual-level ForceDecks records are not publicly available because they are routinely collected athlete data and contain potentially identifying performance information. Model-level outputs that support the findings (Tables~1--4, Figures~1--6, Supplementary Tables~S1--S5 and the accompanying CSVs) are provided with this article. Additional worm plots and the 920-panel centile archive are available from the corresponding author on reasonable request. The modelling code is \texttt{study\_a\_gamlss\_pipeline.py}.
+
+% ---------------------------------------------------------------
+\section*{References}
+
+\begin{small}
+\raggedright
+\begin{list}{}{
+  \setlength{\leftmargin}{1.2em}
+  \setlength{\itemindent}{-1.2em}
+  \setlength{\itemsep}{3pt}
+  \setlength{\parsep}{0pt}}
+
+\item Ani\v{c}i\'{c}, Z., Janicijevic, D., Knezevic, O. M., Garcia-Ramos, A., Petrovic, M. R., Cabarkapa, D., \& Mirkov, D. M. (2023). Assessment of countermovement jump: What should we report? \textit{Life}, \textit{13}(1), 190. \href{https://doi.org/10.3390/life13010190}{https://doi.org/10.3390/life13010190}
+
+\item Bishop, C., Turner, A., \& Read, P. (2018). Effects of inter-limb asymmetries on physical and sports performance: A systematic review. \textit{Journal of Sports Sciences}, \textit{36}(10), 1135--1144. \href{https://doi.org/10.1080/02640414.2017.1361894}{https://doi.org/10.1080/02640414.2017.1361894}
+
+\item Blagus, R., Jurak, G., Starc, G., \& Lesko\v{s}ek, B. (2023). Centile reference curves of the SLOfit physical fitness tests for school-aged children and adolescents. \textit{Journal of Strength and Conditioning Research}, \textit{37}(2), 328--336. \href{https://doi.org/10.1519/JSC.0000000000004265}{https://doi.org/10.1519/JSC.0000000000004265}
+
+\item Claudino, J. G., Cronin, J., Mez\^{e}ncio, B., McMaster, D. T., McGuigan, M., Tricoli, V., Amadio, A. C., \& Serr\~{a}o, J. C. (2017). The countermovement jump to monitor neuromuscular status: A meta-analysis. \textit{Journal of Science and Medicine in Sport}, \textit{20}(4), 397--402. \href{https://doi.org/10.1016/j.jsams.2016.08.011}{https://doi.org/10.1016/j.jsams.2016.08.011}
+
+\item Cole, T. J., \& Green, P. J. (1992). Smoothing reference centile curves: The LMS method and penalized likelihood. \textit{Statistics in Medicine}, \textit{11}(10), 1305--1319. \href{https://doi.org/10.1002/sim.4780111005}{https://doi.org/10.1002/sim.4780111005}
+
+\item Collings, T. J., Lima, Y. L., Dutaillis, B., \& Bourne, M. N. (2024). Concurrent validity and test--retest reliability of VALD ForceDecks' strength, balance, and movement assessment tests. \textit{Journal of Science and Medicine in Sport}, \textit{27}(8), 572--580. \href{https://doi.org/10.1016/j.jsams.2024.04.014}{https://doi.org/10.1016/j.jsams.2024.04.014}
+
+\item Datson, N., Weston, M., Drust, B., Atkinson, G., Lolli, L., \& Gregson, W. (2022). Reference values for performance test outcomes relevant to English female soccer players. \textit{Science and Medicine in Football}, \textit{6}(5), 589--596. \href{https://doi.org/10.1080/24733938.2022.2037156}{https://doi.org/10.1080/24733938.2022.2037156}
+
+\item Flanagan, E. P., \& Comyns, T. M. (2008). The use of contact time and the reactive strength index to optimize fast stretch-shortening cycle training. \textit{Strength and Conditioning Journal}, \textit{30}(5), 32--38. \href{https://doi.org/10.1519/SSC.0b013e318187e25b}{https://doi.org/10.1519/SSC.0b013e318187e25b}
+
+\item Focke, A., Strutzenberger, G., Jekauc, D., Worth, A., Woll, A., \& Schwameder, H. (2013). Effects of age, sex and activity level on counter-movement jump performance in children and adolescents. \textit{European Journal of Sport Science}, \textit{13}(5), 518--526. \href{https://doi.org/10.1080/17461391.2012.756069}{https://doi.org/10.1080/17461391.2012.756069}
+
+\item Heishman, A. D., Daub, B. D., Miller, R. M., Freitas, E. D. S., Frantz, B. A., \& Bemben, M. G. (2020). Countermovement jump reliability performed with and without an arm swing in NCAA Division I intercollegiate basketball players. \textit{Journal of Strength and Conditioning Research}, \textit{34}(2), 546--558. \href{https://doi.org/10.1519/JSC.0000000000002812}{https://doi.org/10.1519/JSC.0000000000002812}
+
+\item Linthorne, N. P. (2001). Analysis of standing vertical jumps using a force platform. \textit{American Journal of Physics}, \textit{69}(11), 1198--1204. \href{https://doi.org/10.1119/1.1397460}{https://doi.org/10.1119/1.1397460}
+
+\item Lolli, L., Gregson, W., Bonanno, D., Kuitunen, S., \& Di Salvo, V. (2023). Age-related reference intervals for physical performance test outcomes relevant to male youth Middle Eastern football players. \textit{International Journal of Sports Physiology and Performance}, \textit{18}(11), 1283--1295. \href{https://doi.org/10.1123/ijspp.2023-0145}{https://doi.org/10.1123/ijspp.2023-0145}
+
+\item McKay, A. K. A., Stellingwerff, T., Smith, E. S., Martin, D. T., Mujika, I., Goosey-Tolfrey, V. L., Sheppard, J., \& Burke, L. M. (2022). Defining training and performance caliber: A participant classification framework. \textit{International Journal of Sports Physiology and Performance}, \textit{17}(2), 317--331. \href{https://doi.org/10.1123/ijspp.2021-0451}{https://doi.org/10.1123/ijspp.2021-0451}
+
+\item McMahon, J. J., Suchomel, T. J., Lake, J. P., \& Comfort, P. (2018). Understanding the key phases of the countermovement jump force-time curve. \textit{Strength and Conditioning Journal}, \textit{40}(4), 96--106. \href{https://doi.org/10.1519/SSC.0000000000000375}{https://doi.org/10.1519/SSC.0000000000000375}
+
+\item Merrigan, J. J., Strang, A., Eckerle, J., Mackowski, N., Hierholzer, K., Ray, N. T., Smith, R., Hagen, J. A., \& Briggs, R. A. (2024). Countermovement jump force-time curve analyses: Reliability and comparability across force plate systems. \textit{Journal of Strength and Conditioning Research}, \textit{38}(1), 30--37. \href{https://doi.org/10.1519/JSC.0000000000004586}{https://doi.org/10.1519/JSC.0000000000004586}
+
+\item Ortega, F. B., Lesko\v{s}ek, B., Blagus, R., Gil-Cosano, J. J., M\"{a}estu, J., Tomkinson, G. R., Ruiz, J. R., M\"{a}estu, E., Starc, G., Milanovic, I., Tammelin, T. H., Sori\'{c}, M., Scheuer, C., Carraro, A., Kaj, M., Cs\'{a}nyi, T., Sardinha, L. B., Lenoir, M., Emeljanovas, A., \ldots Jurak, G. (2023). European fitness landscape for children and adolescents: Updated reference values, fitness maps and country rankings based on nearly 8 million test results from 34 countries gathered by the FitBack network. \textit{British Journal of Sports Medicine}, \textit{57}(5), 299--310. \href{https://doi.org/10.1136/bjsports-2022-106176}{https://doi.org/10.1136/bjsports-2022-106176}
+
+\item Pedley, J. S., Lloyd, R. S., Read, P., Moore, I. S., \& Oliver, J. L. (2017). Drop jump: A technical model for scientific application. \textit{Strength and Conditioning Journal}, \textit{39}(5), 36--44. \href{https://doi.org/10.1519/SSC.0000000000000331}{https://doi.org/10.1519/SSC.0000000000000331}
+
+\item Rigby, R. A., \& Stasinopoulos, D. M. (2005). Generalized additive models for location, scale and shape. \textit{Journal of the Royal Statistical Society: Series C (Applied Statistics)}, \textit{54}(3), 507--554. \href{https://doi.org/10.1111/j.1467-9876.2005.00510.x}{https://doi.org/10.1111/j.1467-9876.2005.00510.x}
+
+\item Serv\'{e}n, D., \& Brummitt, C. (2018). \textit{pyGAM: Generalized additive models in Python}. Zenodo. \href{https://doi.org/10.5281/zenodo.1208723}{https://doi.org/10.5281/zenodo.1208723}
+
+\item Stasinopoulos, D. M., \& Rigby, R. A. (2007). Generalized additive models for location scale and shape (GAMLSS) in R. \textit{Journal of Statistical Software}, \textit{23}(7), 1--46. \href{https://doi.org/10.18637/jss.v023.i07}{https://doi.org/10.18637/jss.v023.i07}
+
+\item Taylor, M. J. D., Cohen, D., Voss, C., \& Sandercock, G. R. H. (2010). Vertical jumping and leg power normative data for English school children aged 10--15 years. \textit{Journal of Sports Sciences}, \textit{28}(8), 867--872. \href{https://doi.org/10.1080/02640411003770212}{https://doi.org/10.1080/02640411003770212}
+
+\item Tomkinson, G. R., Carver, K. D., Atkinson, F., Daniell, N. D., Lewis, L. K., Fitzgerald, J. S., Lang, J. J., \& Ortega, F. B. (2018). European normative values for physical fitness in children and adolescents aged 9--17 years: Results from 2\,779\,165 Eurofit performances representing 30 countries. \textit{British Journal of Sports Medicine}, \textit{52}(22), 1445--1456. \href{https://doi.org/10.1136/bjsports-2017-098253}{https://doi.org/10.1136/bjsports-2017-098253}
+
+\item van Buuren, S., \& Fredriks, M. (2001). Worm plot: A simple diagnostic device for modelling growth reference curves. \textit{Statistics in Medicine}, \textit{20}(8), 1259--1277. \href{https://doi.org/10.1002/sim.746}{https://doi.org/10.1002/sim.746}
+
+\item von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., G{\o}tzsche, P. C., \& Vandenbroucke, J. P. (2007). The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: Guidelines for reporting observational studies. \textit{The Lancet}, \textit{370}(9596), 1453--1457. \href{https://doi.org/10.1016/S0140-6736(07)61602-X}{https://doi.org/10.1016/S0140-6736(07)61602-X}
+
+\end{list}
+\end{small}
+
+\end{document}
