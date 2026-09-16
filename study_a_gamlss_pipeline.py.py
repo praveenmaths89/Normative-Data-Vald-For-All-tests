@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "5"
+# ///
 # DBTITLE 1,Test Type × Sport × Gender — Sample Size Matrix
 # MAGIC %sql
 # MAGIC -- Sample size matrix: test_type × sport × gender
@@ -291,6 +295,7 @@ df_raw = (
     .filter(F.col("gender").isin(["Male", "Female"]))
     .filter(F.col("test_type").isin(test_types))
     .filter(F.col("age_at_test").between(6, 40))
+    .coalesce(1)
     .toPandas()
 )
 
@@ -1615,6 +1620,8 @@ CENTILE_LINE_STYLES = {
     "P97": {"linestyle": ":",               "linewidth": 1.2, "color": JOURNAL_STYLE["line_color"]},
 }
 
+EXPORT_DPI = 300
+
 
 def plot_centile_curves(centile_df, var, test_type, gender,
                          raw_data=None, raw_col_set=None, save_path=None):
@@ -1676,7 +1683,7 @@ def plot_centile_curves(centile_df, var, test_type, gender,
     ax.legend(bbox_to_anchor=(1.01, 1), loc="upper left", fontsize=9, frameon=False)
     plt.tight_layout()
     if save_path:
-        plt.savefig(save_path, bbox_inches="tight", dpi=300, facecolor="white")
+        plt.savefig(save_path, bbox_inches="tight", dpi=EXPORT_DPI, facecolor="white")
     plt.show()
 
 
@@ -1792,6 +1799,7 @@ display(final_df.head(10))
 # DBTITLE 1,Publication Output — Create Volume & Figure/Table Export
 import os
 import io
+import shutil
 from pathlib import Path
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -1803,7 +1811,14 @@ spark.sql(f"CREATE VOLUME IF NOT EXISTS {CATALOG}.gold.publication_outputs")
 # Unity Catalog Volume base path
 PUB_VOL = f"/Volumes/{CATALOG}/gold/publication_outputs"
 
-# Sub-directories
+# Git-tracked manuscript asset folders
+REPO_MANUSCRIPT_DIR = Path("/Workspace/Fordeck/Normative-Data-Vald-For-All-tests/manuscript_package")
+REPO_DIRS = {
+    "main_figures": REPO_MANUSCRIPT_DIR / "main_figures",
+    "other_figures": REPO_MANUSCRIPT_DIR / "Other Figures",
+}
+
+# Sub-directories in the publication volume
 DIRS = {
     "main_figures":          f"{PUB_VOL}/01_MAIN_MANUSCRIPT/figures",
     "main_tables":           f"{PUB_VOL}/01_MAIN_MANUSCRIPT/tables",
@@ -1818,7 +1833,11 @@ for d in DIRS.values():
     os.makedirs(d, exist_ok=True)
     print(f"  {d}  ✓")
 
-print("\nVolume structure created.")
+for d in REPO_DIRS.values():
+    d.mkdir(parents=True, exist_ok=True)
+    print(f"  {d}  ✓")
+
+print("\nVolume + repo structure created.")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -1950,33 +1969,36 @@ for (tt, g), combo in results_all.items():
         main_key = (tt, g, var)
 
         if main_key in main_story_lookup:
-            fig_id      = main_story_lookup[main_key]["figure_id"]
-            story_theme = main_story_lookup[main_key]["story_theme"]
-            panel_label = main_story_lookup[main_key]["panel_label"]
-            fname       = f"MAIN_{fig_id}_{tt_safe}_{g}_{var_safe}_centile.png"
-            dest_dir    = DIRS["main_figures"]
-            classif     = "MAIN"
+            fig_id          = main_story_lookup[main_key]["figure_id"]
+            story_theme     = main_story_lookup[main_key]["story_theme"]
+            panel_label     = main_story_lookup[main_key]["panel_label"]
+            fname           = f"MAIN_{fig_id}_{tt_safe}_{g}_{var_safe}_centile.png"
+            volume_dest_dir = DIRS["main_figures"]
+            repo_dest_dir   = REPO_DIRS["main_figures"]
+            classif         = "MAIN"
         else:
-            fig_id      = f"SFig_S{_sfig_counter}"
-            story_theme = "Supplementary reference set"
-            panel_label = ""
-            fname       = f"SFIG_S{_sfig_counter}_{tt_safe}_{g}_{var_safe}_centile.png"
-            dest_dir    = DIRS["supp_figures"]
-            classif     = "SUPPLEMENTARY"
+            fig_id          = f"SFig_S{_sfig_counter}"
+            story_theme     = "Supplementary reference set"
+            panel_label     = ""
+            fname           = f"SFIG_S{_sfig_counter}_{tt_safe}_{g}_{var_safe}_centile.png"
+            volume_dest_dir = DIRS["supp_figures"]
+            repo_dest_dir   = REPO_DIRS["other_figures"]
+            classif         = "SUPPLEMENTARY"
             _sfig_counter += 1
 
         _fig_index.append({
-            "figure_id":      fig_id,
-            "file_name":      fname,
-            "classification": classif,
-            "test_type":      tt,
-            "gender":         g,
-            "variable":       var,
-            "distribution":   info["model"]["dist_class"].name,
-            "fit_tier":       fit_tier,
-            "story_theme":    story_theme,
-            "panel_label":    panel_label,
-            "save_path":      f"{dest_dir}/{fname}",
+            "figure_id":        fig_id,
+            "file_name":        fname,
+            "classification":   classif,
+            "test_type":        tt,
+            "gender":           g,
+            "variable":         var,
+            "distribution":     info["model"]["dist_class"].name,
+            "fit_tier":         fit_tier,
+            "story_theme":      story_theme,
+            "panel_label":      panel_label,
+            "volume_save_path": f"{volume_dest_dir}/{fname}",
+            "repo_save_path":   str(repo_dest_dir / fname),
         })
 
 fig_index_df = pd.DataFrame(_fig_index)
@@ -1996,6 +2018,14 @@ if len(fig_index_df[fig_index_df.classification == 'MAIN']):
 # ─────────────────────────────────────────────────────────────────────────────
 _raw_col_sets = {k: set(v.columns.tolist()) for k, v in data_by_combo.items()}
 
+for figure_dir in [REPO_DIRS["main_figures"], REPO_DIRS["other_figures"]]:
+    for old_png in figure_dir.glob("*.png"):
+        old_png.unlink()
+
+for figure_dir in [DIRS["main_figures"], DIRS["supp_figures"]]:
+    for old_png in Path(figure_dir).glob("*.png"):
+        old_png.unlink()
+
 for _, row in fig_index_df.iterrows():
     tt, g, var = row["test_type"], row["gender"], row["variable"]
     info       = results_all.get((tt, g), {}).get(var)
@@ -2005,12 +2035,16 @@ for _, row in fig_index_df.iterrows():
     raw_cols = _raw_col_sets.get((tt, g), set())
     plot_centile_curves(
         info["centiles"], var, tt, g,
-        raw_data  = raw_data if var in raw_cols else None,
+        raw_data    = raw_data if var in raw_cols else None,
         raw_col_set = raw_cols,
-        save_path   = row["save_path"]
+        save_path   = row["repo_save_path"]
     )
+    shutil.copy2(row["repo_save_path"], row["volume_save_path"])
 
-print(f"Saved {len(fig_index_df)} centile curve figures.")
+print(
+    f"Saved {len(fig_index_df)} centile curve figures at {EXPORT_DPI} DPI "
+    f"to repo folders + publication volume."
+)
 
 
 # ─────────────────────────────────────────────────────────────────────────────
