@@ -1,0 +1,7 @@
+# Copy this file to `.Renviron` in the same folder, fill in the values,
+# then restart R (Session > Restart R). `.Renviron` is git-ignored.
+VALD_CLIENT_ID=your-client-id
+VALD_CLIENT_SECRET=your-client-secret
+VALD_TENANT_ID=your-tenant-id
+VALD_REGION=aue
+VALD_START_DATE=2020-01-01T00:00:00.000Z

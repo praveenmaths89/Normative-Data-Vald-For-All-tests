@@ -1,0 +1,155 @@
+% Supplementary material for Journal of Sports Sciences
+% Complete: pdflatex -jobname=supplement_complete supplementary.tex
+% Anonymized: pdflatex -jobname=supplement_anonymized "\def\ANON{1}\input{supplementary.tex}"
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\setstretch{1.15}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{caption}
+\usepackage{threeparttable}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lineno}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage[section]{placeins}   % keep each table inside its own section
+
+\newif\ifanon
+\ifdefined\ANON
+  \anontrue
+\fi
+\ifanon
+  \hypersetup{pdfauthor={}, pdftitle={Supplementary material}}
+\else
+  \hypersetup{pdfauthor={Praveen D. Chougale}, pdftitle={Supplementary material}}
+\fi
+
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsection}{0.4em}{}
+\titlespacing*{\section}{0pt}{1.1ex}{0.4ex}
+\titlespacing*{\subsection}{0pt}{0.8ex}{0.3ex}
+\setcounter{secnumdepth}{0}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt,singlelinecheck=false,justification=raggedright}
+\raggedbottom
+\setlength{\parskip}{0.25ex}
+\setlength{\parindent}{1.1em}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+\ifanon\linenumbers\fi
+
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\begin{spacing}{1.1}
+\noindent\textbf{Supplementary material}\\[4pt]
+{\large\bfseries\raggedright Centile references for force-plate jump tests in athletes\par}
+\vspace{6pt}
+\ifanon
+\else
+\noindent P.~D.~Chougale, U.~Ananthakumar and H.~Thakker\\[2pt]
+{\footnotesize Koita Centre for Digital Health and Shailesh J.\ Mehta School of Management, Indian Institute of Technology Bombay, Mumbai, India; PhysioQinesis / Performance Lab, Thane, India.}
+\vspace{6pt}
+\fi
+\end{spacing}
+
+\section{Overview}
+
+This supplement supports the main paper, which reports eight main-figure models (main-text Figures~3--6 and Tables~3--4). The printed tables are extracts; the complete tables are provided as CSV files with this document. Worm plots and the centile plots for the remaining 920 models (Figures~S2--S921) are available from the corresponding author on reasonable request.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}p{0.15\textwidth} p{0.50\textwidth} p{0.29\textwidth}@{}}
+\toprule
+Item & Content & Deposited file \\
+\midrule
+Figure~S1 & Cohort age, sport mix, age-band coverage, per-athlete contribution and retained models & Printed below \\
+Table~S1 & Per-model diagnostics: eight main-figure models and the 20 lowest $Q$-test $p$-values & \texttt{STable\_S1} (CSV, 928 rows) \\
+Table~S2 & Empirical versus nominal coverage by test type, sex and centile & \texttt{STable\_S2} (CSV, 91 rows) \\
+Table~S3 & Feasibility matrix before age trimming (13 combinations) & \texttt{STable\_S3} (CSV) \\
+Tables~S4a, S4b & Family agreement between GAIC$_3$ and BIC (928 models) & \texttt{STable\_S4} (CSV) \\
+Table~S5 & P3--P97 at 10, 14, 18 and 22~years for the eight main-figure models & \texttt{STable\_S5} (CSV, full 0.5-year grid) \\
+Figures~S2--S921 & Centile plots for the remaining 920 models & On request \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textit{Use of the tables.} The eight main constructs can be looked up in Table~S5, and any other modelled variable in the S5 CSV. Values should be read within sex and within the modelled age range given in main-text Table~1. P3 and P97 mark uncommon values in this sample; they are not injury thresholds or talent cut-offs. Drop-jump reactive strength index (flight time divided by contact time, not the modified index) and single-leg drop-jump peak landing force (not normalised to body mass) depend on drop height and testing procedure, which could not be recovered from the records, so these values are specific to the source archive and should not be transferred to settings with different apparatus or protocols.
+
+\section{Figure S1. Cohort snapshot}
+
+The analytic sample comprises 2{,}995 tests from 531 unique athletes (411 male, 120 female). The sample is centred on adolescence, and football, badminton and basketball contribute most athletes. Age bands 12--17 dominate every protocol, whereas ages 21 and older and the single-leg tests are less well represented.
+
+\begin{center}
+\includegraphics[width=0.92\textwidth]{supp_figures/SFig_1_cohort_structure.png}
+\captionof{figure}{Cohort and modelling coverage. (A)~Age of modelled test days by sex. (B)~Athlete counts by sport ($N=531$). (C)~Test-day counts by test type and age band. (D)~Test days and test types per athlete. (E)~Retained centile models by test type and sex.}
+\end{center}
+
+\section{Table S1. Per-model diagnostics (extract)}
+
+The extract lists the eight main-figure models (flag \textbf{M}) and the 20 models with the lowest $Q$-test $p$-values (flag \textbf{q}). Across all 928 models, 220 had $Q$-test $p<.05$. The \texttt{Tier} column is a descriptive label and was not used to judge model adequacy; a model with $Q$-test $p<.05$ should not be used to classify individual athletes, whatever its tier. Calibration of the main-figure models is reported in main-text Table~3 and Figures~1 and~2.
+
+{\small
+\input{supplementary/STable_S1_extract.tex}
+}
+
+\section{Table S2. Empirical versus nominal coverage}
+
+Mean empirical coverage at each of the seven target centiles, averaged over the variable-specific models within each combination of test type and sex. Mean absolute departures from nominal were largest in the single-leg landing and hop tests (male and female SLLAH, female SLDJ and female SLHAR) and smallest for male CMJ and male drop jump.
+
+{\small
+\input{supplementary/STable_S2_full.tex}
+}
+
+\section{Table S3. Feasibility matrix before age trimming}
+
+This matrix was used to decide sport pooling and age-window trimming. Main-text Table~1 describes the analytic sample after trimming, so its counts and age limits differ. Female squat jump met neither the viable nor the marginal criterion and was not modelled. Female SLLAH was marginal (96\% of the required number of tests), and its centiles should not be used to classify individual athletes. The sport-level matrix before pooling is available from the corresponding author on reasonable request.
+
+{\small
+\input{supplementary/STable_S3_full.tex}
+}
+
+\section{Tables S4a and S4b. GAIC$_3$ versus BIC}
+
+Families were selected by GAIC$_3$; BIC, which penalises additional parameters more heavily, served as a sensitivity analysis and more often favoured two-parameter families. The two criteria selected the same family in 787 of 928 models (84.8\%). Most disagreements were BCCG under GAIC$_3$ against log-normal under BIC. Weibull was a candidate in every comparison and was never selected.
+
+{\small\renewcommand{\thetable}{S4a}
+\input{supplementary/STable_S4a_crosstab.tex}
+}
+
+Agreement ranged from 76.5\% (female CMJ) to 100\% (SLLAH, three models per sex) and was at least 80\% in every other combination.
+
+{\small
+\input{supplementary/STable_S4b_agreement.tex}
+}
+
+\section{Table S5. Centiles at representative ages}
+
+P3, P25, P50, P75 and P97 at 10, 14, 18 and 22~years for the eight main-figure models. Units are cm (countermovement jump height), dimensionless (drop-jump reactive strength index), W$\cdot$kg$^{-1}$ (single-leg peak power relative to body mass) and N (single-leg drop-jump peak landing force, not normalised to body mass). Dashes mark ages outside the observed range (female SLDJ at 22~years). Female single-leg peak power at 22~years lies within the observed range (maximum 24.4~years) but on a thinning tail, and its rise at this age should not be read as a developmental change. The full $0.5$-year grid for all 928 models is given in the S5 CSV.
+
+{\small
+\input{supplementary/STable_S5_main_extract.tex}
+}
+
+\section{Figures S2--S921 and abbreviations}
+
+Centile plots for every other modelled variable (Figures~S2--S921) and the worm plots are available from the corresponding author on reasonable request. Panel counts by combination are: CMJ female 165, male 149; squat jump male 103; single-leg jump female 72, male 103; drop jump female 89, male 89; SLDJ female 56, male 52; SLHAR female 18, male 18; SLLAH female 3, male 3.
+
+\noindent\textit{Abbreviations.} CMJ, countermovement jump; SLJ, single-leg jump; SLDJ, single-leg drop jump; SLLAH, single-leg land-and-hold; SLHAR, single-leg hop-and-return; RSI, reactive strength index (flight time divided by contact time, not the modified index); BM, body mass; GAMLSS, generalised additive models for location, scale and shape; GAIC$_3$, generalised Akaike information criterion with penalty 3; BIC, Bayesian information criterion; $Q$-test, $\chi^{2}$ goodness-of-fit test on centile band counts (main-text Methods); families NO (normal), GA (gamma), LN (log-normal), WEI (Weibull), BCCG (Box--Cox Cole--Green) and BCT (Box--Cox $t$).
+
+\end{document}

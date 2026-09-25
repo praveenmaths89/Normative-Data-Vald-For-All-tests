@@ -1,0 +1,57 @@
+figure,construct,test_type,gender,centile,nominal,cv_empirical,n_held_out
+3,CMJ jump height,CMJ,Female,P3,3,3.1746031746031744,189
+3,CMJ jump height,CMJ,Female,P10,10,10.052910052910052,189
+3,CMJ jump height,CMJ,Female,P25,25,24.33862433862434,189
+3,CMJ jump height,CMJ,Female,P50,50,52.910052910052904,189
+3,CMJ jump height,CMJ,Female,P75,75,71.42857142857143,189
+3,CMJ jump height,CMJ,Female,P90,90,89.41798941798942,189
+3,CMJ jump height,CMJ,Female,P97,97,97.88359788359789,189
+3,CMJ jump height,CMJ,Male,P3,3,3.4904013961605584,573
+3,CMJ jump height,CMJ,Male,P10,10,11.69284467713787,573
+3,CMJ jump height,CMJ,Male,P25,25,27.399650959860384,573
+3,CMJ jump height,CMJ,Male,P50,50,49.91273996509599,573
+3,CMJ jump height,CMJ,Male,P75,75,72.07678883071553,573
+3,CMJ jump height,CMJ,Male,P90,90,91.09947643979058,573
+3,CMJ jump height,CMJ,Male,P97,97,97.90575916230367,573
+4,Drop-jump RSI,Drop Jump,Female,P3,3,4.026845637583892,149
+4,Drop-jump RSI,Drop Jump,Female,P10,10,10.738255033557047,149
+4,Drop-jump RSI,Drop Jump,Female,P25,25,25.503355704697988,149
+4,Drop-jump RSI,Drop Jump,Female,P50,50,53.02013422818792,149
+4,Drop-jump RSI,Drop Jump,Female,P75,75,69.79865771812081,149
+4,Drop-jump RSI,Drop Jump,Female,P90,90,86.57718120805369,149
+4,Drop-jump RSI,Drop Jump,Female,P97,97,94.63087248322147,149
+4,Drop-jump RSI,Drop Jump,Male,P3,3,2.5404157043879905,433
+4,Drop-jump RSI,Drop Jump,Male,P10,10,10.161662817551962,433
+4,Drop-jump RSI,Drop Jump,Male,P25,25,27.713625866050805,433
+4,Drop-jump RSI,Drop Jump,Male,P50,50,52.19399538106235,433
+4,Drop-jump RSI,Drop Jump,Male,P75,75,71.36258660508084,433
+4,Drop-jump RSI,Drop Jump,Male,P90,90,87.75981524249423,433
+4,Drop-jump RSI,Drop Jump,Male,P97,97,96.76674364896074,433
+5,Single-leg peak power,Single-Leg Jump,Female,P3,3,4.545454545454546,132
+5,Single-leg peak power,Single-Leg Jump,Female,P10,10,10.606060606060606,132
+5,Single-leg peak power,Single-Leg Jump,Female,P25,25,26.515151515151516,132
+5,Single-leg peak power,Single-Leg Jump,Female,P50,50,50,132
+5,Single-leg peak power,Single-Leg Jump,Female,P75,75,72.72727272727273,132
+5,Single-leg peak power,Single-Leg Jump,Female,P90,90,90.15151515151516,132
+5,Single-leg peak power,Single-Leg Jump,Female,P97,97,96.21212121212122,132
+5,Single-leg peak power,Single-Leg Jump,Male,P3,3,4.639175257731959,388
+5,Single-leg peak power,Single-Leg Jump,Male,P10,10,11.082474226804123,388
+5,Single-leg peak power,Single-Leg Jump,Male,P25,25,22.164948453608247,388
+5,Single-leg peak power,Single-Leg Jump,Male,P50,50,51.03092783505154,388
+5,Single-leg peak power,Single-Leg Jump,Male,P75,75,75.51546391752578,388
+5,Single-leg peak power,Single-Leg Jump,Male,P90,90,88.14432989690721,388
+5,Single-leg peak power,Single-Leg Jump,Male,P97,97,97.16494845360825,388
+6,SLDJ peak landing force,SLDJ,Female,P3,3,1.1111111111111112,90
+6,SLDJ peak landing force,SLDJ,Female,P10,10,10,90
+6,SLDJ peak landing force,SLDJ,Female,P25,25,28.888888888888886,90
+6,SLDJ peak landing force,SLDJ,Female,P50,50,51.11111111111111,90
+6,SLDJ peak landing force,SLDJ,Female,P75,75,74.44444444444444,90
+6,SLDJ peak landing force,SLDJ,Female,P90,90,90,90
+6,SLDJ peak landing force,SLDJ,Female,P97,97,96.66666666666667,90
+6,SLDJ peak landing force,SLDJ,Male,P3,3,2.5510204081632653,196
+6,SLDJ peak landing force,SLDJ,Male,P10,10,11.224489795918368,196
+6,SLDJ peak landing force,SLDJ,Male,P25,25,26.53061224489796,196
+6,SLDJ peak landing force,SLDJ,Male,P50,50,50.51020408163265,196
+6,SLDJ peak landing force,SLDJ,Male,P75,75,72.44897959183673,196
+6,SLDJ peak landing force,SLDJ,Male,P90,90,88.77551020408163,196
+6,SLDJ peak landing force,SLDJ,Male,P97,97,95.91836734693877,196

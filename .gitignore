@@ -1,0 +1,17 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+JSS_Overleaf_Submission/compile_*.txt
+JSS_Overleaf_Submission/_extracted/
+JSS_Overleaf_Submission/main.pdf
+
+# superseded figures from the earlier Python pipeline
+JSS_Overleaf_Submission/figures_new/
+JSS_Overleaf_Submission/supp_figures/

@@ -1,0 +1,11 @@
+Response & One ForceDecks metric per model, original scale (trial mean; same-day tests averaged) \\
+Stratification & Sex-specific; sports pooled within test type and sex \\
+Age scale & age^0.5 (age^1 as sensitivity analysis) \\
+Candidate families & NO, GA, LN, WEI (2 parameters); BCCG (3); BCT, BCPE (4) \\
+Parameters & mu, sigma penalised B-splines of age^0.5 (8 intervals, chosen by cross-validation; smoothness by local GAIC, penalty log n); nu with 1-5 df (constant, linear or fixed-df spline); tau constant (WHO, 2009) \\
+Outlier screening & Box-Cox transform, robust loess age trend, Tukey fences (1.5 IQR) on residuals (Horn et al., 2001); flagged values listed and excluded only in a sensitivity analysis \\
+Model selection & Family and nu df with the lowest SBC (Schwarz, 1978), as SLOfit (Blagus et al., 2023); eleven penalties from AIC to 12 cross-validated (Table S11) differ by ~2\% in held-out quantile loss; AIC, GAIC(3) (WHO, 2009) and the cross-validation's best penalty as sensitivity analyses \\
+Calibration & Q statistics (Royston \& Wright, 2000) and chi-square test of centile-band counts adjusted by the design effect (Rao \& Scott, 1981), each p > 0.05; per-centile coverage shown against 95\% binomial intervals \\
+Reported range & All observed ages; ages where bootstrap SE (z scale) of P3 and P97 <= 0.152 (precision of the CLSI/IFCC minimum reference sample of 120; Cole, 2021; Horn \& Pesce, 2003) are flagged as meeting the benchmark \\
+Uncertainty & Athlete-level bootstrap (1000 resamples): 95\% percentile intervals and SE on the z scale \\
+Software & R 4.5.2; gamlss 5.5.0 \\

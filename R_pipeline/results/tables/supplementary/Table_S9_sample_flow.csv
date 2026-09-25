@@ -1,0 +1,6 @@
+step,n_rows,n_athletes
+Tests downloaded from VALD (all test types),5553,805
+Tests from athletes in the club mapping file,3844,531
+Athlete-days after averaging same-day tests (all test types),3634,531
+Jump tests of female or male athletes,3256,530
+Jump tests with a valid age (analysis data),3256,530

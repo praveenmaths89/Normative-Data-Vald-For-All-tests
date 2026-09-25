@@ -1,0 +1,7 @@
+# Never commit credentials or athlete data
+.Renviron
+data/
+outputs/
+.Rproj.user/
+.Rhistory
+.RData

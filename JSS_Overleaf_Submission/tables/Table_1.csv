@@ -1,0 +1,14 @@
+test_type,gender,n_tests,n_athletes,n_sports,min_age,max_age,mean_age,target_age_range,is_marginal_combo
+CMJ,Female,174,112,11,10.2,31.0,15.3,10–32,False
+CMJ,Male,528,365,12,10.1,37.9,17.4,10–38,False
+Drop Jump,Female,138,83,9,10.2,30.3,14.9,10–31,False
+Drop Jump,Male,421,272,11,10.1,35.3,16.6,10–37,False
+SLDJ,Female,88,57,7,10.7,21.2,14.9,10–23,False
+SLDJ,Male,195,139,10,10.1,33.3,18.9,10–34,False
+SLHAR,Female,90,60,7,10.9,21.2,14.8,10–23,False
+SLHAR,Male,200,146,8,10.1,33.3,18.4,10–34,False
+SLLAH,Female,114,73,8,10.4,30.3,14.9,10–32,True
+SLLAH,Male,273,198,10,10.1,35.3,17.4,10–37,False
+Single-Leg Jump,Female,123,76,8,10.2,24.4,14.7,10–29,False
+Single-Leg Jump,Male,383,249,11,10.1,35.3,16.3,10–37,False
+Squat Jump,Male,268,186,11,10.1,33.1,14.8,10–37,False

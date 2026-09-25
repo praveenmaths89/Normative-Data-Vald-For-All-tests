@@ -1,0 +1,34 @@
+figure,construct,gender,analysis,median_abs_pct_diff,max_abs_pct_diff
+3,CMJ jump height,Female,one_per_athlete,8.97938947678944,62.132148833563726
+3,CMJ jump height,Female,untransformed_age,0.7543280955014632,16.55012967601993
+3,CMJ jump height,Female,without_outliers,3.9605763698019967,18.944516999158235
+3,CMJ jump height,Female,cv_best_choice,3.1565011921693307,16.98822369998924
+3,CMJ jump height,Male,one_per_athlete,0.9574613304316488,9.0964828425777
+3,CMJ jump height,Male,untransformed_age,0.9957990644692496,9.004682339879704
+3,CMJ jump height,Male,without_outliers,3.0826838872430864,25.465647737620664
+4,Drop-jump RSI,Female,one_per_athlete,4.6324740656442955,12.393424234487487
+4,Drop-jump RSI,Female,untransformed_age,1.3131123129006852,9.73206296694334
+4,Drop-jump RSI,Female,without_outliers,0,0
+4,Drop-jump RSI,Male,one_per_athlete,4.051136020066497,6.509302845040327
+4,Drop-jump RSI,Male,untransformed_age,0.9868059375904777,9.449117474273697
+4,Drop-jump RSI,Male,without_outliers,1.3759271839551257,7.274754320519673
+4,Drop-jump RSI,Male,aic_choice,3.1182892252307446,26.100218039880506
+4,Drop-jump RSI,Male,gaic3_choice,3.1182892252307446,26.100218039880506
+5,Single-leg peak power,Female,one_per_athlete,2.9131681185314946,10.69684361160844
+5,Single-leg peak power,Female,untransformed_age,0.5090805515528792,4.484282206769391
+5,Single-leg peak power,Female,without_outliers,2.4082817461016317,27.549038170179703
+5,Single-leg peak power,Male,one_per_athlete,1.8768732319375183,12.852197487172477
+5,Single-leg peak power,Male,untransformed_age,1.0925412306298568,6.916914400104621
+5,Single-leg peak power,Male,without_outliers,1.6879192585817537,15.447635275822734
+5,Single-leg peak power,Male,aic_choice,0.7448572023330117,2.983706468343588
+6,SLDJ peak landing force,Female,one_per_athlete,3.3097530706207694,14.08550511304947
+6,SLDJ peak landing force,Female,untransformed_age,0.5674201829654308,3.358074357522477
+6,SLDJ peak landing force,Female,without_outliers,1.7985661440127503,18.319673491042224
+6,SLDJ peak landing force,Female,aic_choice,6.117407503117573,95.80240687481404
+6,SLDJ peak landing force,Female,gaic3_choice,5.87348270455779,60.9996245395212
+6,SLDJ peak landing force,Male,one_per_athlete,2.727492217009865,8.626201562188836
+6,SLDJ peak landing force,Male,untransformed_age,1.6449664155564079,12.166573229874496
+6,SLDJ peak landing force,Male,without_outliers,0,0
+6,SLDJ peak landing force,Male,aic_choice,6.079962116318861,28.74557220778679
+6,SLDJ peak landing force,Male,gaic3_choice,6.079962116318861,28.74557220778679
+6,SLDJ peak landing force,Male,cv_best_choice,1.9613043940551969,17.728897399111197

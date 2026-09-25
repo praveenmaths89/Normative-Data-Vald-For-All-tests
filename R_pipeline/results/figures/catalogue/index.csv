@@ -1,0 +1,936 @@
+test_type,gender,variable,family,n_tests,n_athletes,sample_label,pass_all,file
+CMJ,Female,Concentric_Impulse-100ms_Concentric_Impulse_/_BM,BCPE,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Concentric_Impulse_100ms_Concentric_Impulse_BM.png
+CMJ,Female,Concentric_Impulse-100ms_/_BM,NO,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Concentric_Impulse_100ms_BM.png
+CMJ,Female,Concentric_Impulse-50ms_/_BM,BCT,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Concentric_Impulse_50ms_BM.png
+CMJ,Female,Concentric_Impulse_/_BM,GA,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Concentric_Impulse_BM.png
+CMJ,Female,Landing_Impulse_/_BM,WEI,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_Landing_Impulse_BM.png
+CMJ,Female,P1_Concentric_Impulse_/_BM,NO,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_P1_Concentric_Impulse_BM.png
+CMJ,Female,P2_Concentric_Impulse_P1_Concentric_Impulse_/_BM,BCT,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_P2_Concentric_Impulse_P1_Concentric_Impulse_BM.png
+CMJ,Female,P2_Concentric_Impulse_/_BM,NO,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_P2_Concentric_Impulse_BM.png
+CMJ,Female,Positive_Impulse_/_BM,NO,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_Positive_Impulse_BM.png
+CMJ,Female,Positive_Takeoff_Impulse_/_BM,NO,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_Positive_Takeoff_Impulse_BM.png
+CMJ,Female,CMJ_Stiffness,LN,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_CMJ_Stiffness.png
+CMJ,Female,CMJ_Stiffness_Left,LN,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_CMJ_Stiffness_Left.png
+CMJ,Female,CMJ_Stiffness_Right,LN,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_CMJ_Stiffness_Right.png
+CMJ,Female,Concentric_Duration,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Duration.png
+CMJ,Female,Concentric_Impulse,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse.png
+CMJ,Female,Concentric_Impulse_Abs_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_Abs_BM.png
+CMJ,Female,Concentric_Impulse_Left,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_Left.png
+CMJ,Female,Concentric_Impulse_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_Right.png
+CMJ,Female,Concentric_Impulse-100ms,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_100ms.png
+CMJ,Female,Concentric_Impulse-100ms_Concentric_Impulse,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_100ms_Concentric_Impulse.png
+CMJ,Female,Concentric_Impulse-100ms_Concentric_Impulse_Left,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_100ms_Concentric_Impulse_Left.png
+CMJ,Female,Concentric_Impulse-100ms_Concentric_Impulse_Right,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_100ms_Concentric_Impulse_Right.png
+CMJ,Female,Concentric_Impulse-100ms_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Impulse_100ms_Left.png
+CMJ,Female,Concentric_Impulse-100ms_Right,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Impulse_100ms_Right.png
+CMJ,Female,Concentric_Impulse-50ms,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Impulse_50ms.png
+CMJ,Female,Concentric_Impulse-50ms_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Impulse_50ms_Left.png
+CMJ,Female,Concentric_Impulse-50ms_Right,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Impulse_50ms_Right.png
+CMJ,Female,Concentric_Maximum_RFD,GA,114,80,below CLSI minimum (indicative),TRUE,CMJ_Female_Concentric_Maximum_RFD.png
+CMJ,Female,Concentric_Maximum_RFD_Right,GA,114,80,below CLSI minimum (indicative),TRUE,CMJ_Female_Concentric_Maximum_RFD_Right.png
+CMJ,Female,Concentric_Mean_Force,BCPE,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Mean_Force.png
+CMJ,Female,Concentric_Mean_Force_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Mean_Force_Left.png
+CMJ,Female,Concentric_Mean_Force_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Mean_Force_Right.png
+CMJ,Female,Concentric_Mean_Force_/_BM,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Mean_Force_BM.png
+CMJ,Female,Concentric_Mean_Power,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Mean_Power.png
+CMJ,Female,Concentric_Mean_Power_/_BM,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Mean_Power_BM.png
+CMJ,Female,Concentric_Mean_Velocity,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Mean_Velocity.png
+CMJ,Female,Concentric_Peak_Force,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Peak_Force.png
+CMJ,Female,Concentric_Peak_Force_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_Peak_Force_Left.png
+CMJ,Female,Concentric_Peak_Force_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Peak_Force_Right.png
+CMJ,Female,Concentric_Peak_Force_/_BM,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Peak_Force_BM.png
+CMJ,Female,Concentric_Peak_Velocity,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_Peak_Velocity.png
+CMJ,Female,Concentric_RPD,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_RPD.png
+CMJ,Female,Concentric_RPD-100ms_/_BM,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_RPD_100ms_BM.png
+CMJ,Female,Concentric_RPD-50ms_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_RPD_50ms_BM.png
+CMJ,Female,Concentric_RPD_-_100ms,GA,191,120,meets CLSI minimum,TRUE,CMJ_Female_Concentric_RPD_100ms.png
+CMJ,Female,Concentric_RPD_-_50ms,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_RPD_50ms.png
+CMJ,Female,Concentric_RPD_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Concentric_RPD_BM.png
+CMJ,Female,Contraction_Time,GA,191,120,meets CLSI minimum,TRUE,CMJ_Female_Contraction_Time.png
+CMJ,Female,Contraction_Time_Eccentric_Duration,BCT,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_Contraction_Time_Eccentric_Duration.png
+CMJ,Female,Eccentric_Concentric_Duration,NO,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Eccentric_Concentric_Duration.png
+CMJ,Female,Eccentric_Concentric_Mean_Force_Ratio,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Concentric_Mean_Force_Ratio.png
+CMJ,Female,Eccentric_Concentric_Mean_Force_Ratio_Left,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Concentric_Mean_Force_Ratio_Left.png
+CMJ,Female,Eccentric_Concentric_Mean_Force_Ratio_Right,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Concentric_Mean_Force_Ratio_Right.png
+CMJ,Female,Eccentric_Braking_RFD-100ms,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Braking_RFD_100ms.png
+CMJ,Female,Eccentric_Braking_RFD-100ms_Left,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Braking_RFD_100ms_Left.png
+CMJ,Female,Eccentric_Braking_RFD-100ms_Right,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Braking_RFD_100ms_Right.png
+CMJ,Female,Eccentric_Braking_RFD-100ms_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Braking_RFD_100ms_BM.png
+CMJ,Female,Eccentric_Deceleration_Mean_Force,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Deceleration_Mean_Force.png
+CMJ,Female,Eccentric_Mean_Braking_Force,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Mean_Braking_Force.png
+CMJ,Female,Eccentric_Mean_Force,BCPE,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Mean_Force.png
+CMJ,Female,Eccentric_Mean_Force_Left,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Mean_Force_Left.png
+CMJ,Female,Eccentric_Mean_Force_Right,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Mean_Force_Right.png
+CMJ,Female,Eccentric_Peak_Force,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Peak_Force.png
+CMJ,Female,Eccentric_Peak_Force_Left,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Peak_Force_Left.png
+CMJ,Female,Eccentric_Peak_Force_Right,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Eccentric_Peak_Force_Right.png
+CMJ,Female,Eccentric_Peak_Force_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Eccentric_Peak_Force_BM.png
+CMJ,Female,FlightTime_Eccentric_Duration,LN,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_FlightTime_Eccentric_Duration.png
+CMJ,Female,Flight_Time,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Flight_Time.png
+CMJ,Female,Flight_Time_Contraction_Time,LN,190,119,below CLSI minimum (indicative),TRUE,CMJ_Female_Flight_Time_Contraction_Time.png
+CMJ,Female,Force_at_Peak_Power,BCPE,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Peak_Power.png
+CMJ,Female,Force_at_Peak_Power_Left,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Peak_Power_Left.png
+CMJ,Female,Force_at_Peak_Power_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Peak_Power_Right.png
+CMJ,Female,Force_at_Zero_Velocity,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Zero_Velocity.png
+CMJ,Female,Force_at_Zero_Velocity_Left,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Zero_Velocity_Left.png
+CMJ,Female,Force_at_Zero_Velocity_Right,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Force_at_Zero_Velocity_Right.png
+CMJ,Female,Force_at_Zero_Velocity_/_BM,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Force_at_Zero_Velocity_BM.png
+CMJ,Female,Jump_Height_FT_Relative_Landing_RFD,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Jump_Height_FT_Relative_Landing_RFD.png
+CMJ,Female,Jump_Height_FT_Relative_Peak_Landing_Force,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Jump_Height_FT_Relative_Peak_Landing_Force.png
+CMJ,Female,Jump_Height_Flight_Time_,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Jump_Height_Flight_Time.png
+CMJ,Female,Jump_Height_Imp-Dis_,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Jump_Height_Imp_Dis.png
+CMJ,Female,Jump_Height_Imp-Mom_,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Jump_Height_Imp_Mom.png
+CMJ,Female,Landing_Impulse,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Landing_Impulse.png
+CMJ,Female,Landing_Impulse_Left,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Landing_Impulse_Left.png
+CMJ,Female,Landing_Net_Peak_Force_/_BM,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Landing_Net_Peak_Force_BM.png
+CMJ,Female,Landing_RFD,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Landing_RFD.png
+CMJ,Female,Landing_RFD_Left,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Landing_RFD_Left.png
+CMJ,Female,Landing_RFD_Right,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Landing_RFD_Right.png
+CMJ,Female,Landing_RFD_50ms,BCPE,191,120,meets CLSI minimum,TRUE,CMJ_Female_Landing_RFD_50ms.png
+CMJ,Female,Lower-Limb_Stiffness,LN,190,119,below CLSI minimum (indicative),FALSE,CMJ_Female_Lower_Limb_Stiffness.png
+CMJ,Female,Mean_Eccentric+Concentric_Power_Time,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Mean_Eccentric_Concentric_Power_Time.png
+CMJ,Female,Mean_Landing_Acceleration,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Mean_Landing_Acceleration.png
+CMJ,Female,Mean_Landing_Power,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Mean_Landing_Power.png
+CMJ,Female,Mean_Takeoff_Acceleration,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Mean_Takeoff_Acceleration.png
+CMJ,Female,Movement_Start_to_Peak_Force,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Movement_Start_to_Peak_Force.png
+CMJ,Female,Movement_Start_to_Peak_Power,GA,191,120,meets CLSI minimum,TRUE,CMJ_Female_Movement_Start_to_Peak_Power.png
+CMJ,Female,P1_Concentric_Impulse,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_P1_Concentric_Impulse.png
+CMJ,Female,P1_Concentric_Impulse_Left,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_P1_Concentric_Impulse_Left.png
+CMJ,Female,P1_Concentric_Impulse_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_P1_Concentric_Impulse_Right.png
+CMJ,Female,P2_Concentric_Impulse,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_P2_Concentric_Impulse.png
+CMJ,Female,P2_Concentric_Impulse_Left,WEI,191,120,meets CLSI minimum,FALSE,CMJ_Female_P2_Concentric_Impulse_Left.png
+CMJ,Female,P2_Concentric_Impulse_P1_Concentric_Impulse,BCPE,191,120,meets CLSI minimum,TRUE,CMJ_Female_P2_Concentric_Impulse_P1_Concentric_Impulse.png
+CMJ,Female,P2_Concentric_Impulse_P1_Concentric_Impulse_Left,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_P2_Concentric_Impulse_P1_Concentric_Impulse_Left.png
+CMJ,Female,P2_Concentric_Impulse_P1_Concentric_Impulse_Right,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_P2_Concentric_Impulse_P1_Concentric_Impulse_Right.png
+CMJ,Female,P2_Concentric_Impulse_Right,WEI,191,120,meets CLSI minimum,FALSE,CMJ_Female_P2_Concentric_Impulse_Right.png
+CMJ,Female,Peak_Landing_Acceleration,LN,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Landing_Acceleration.png
+CMJ,Female,Peak_Landing_Force,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Landing_Force.png
+CMJ,Female,Peak_Landing_Force_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Landing_Force_Left.png
+CMJ,Female,Peak_Landing_Force_Right,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Peak_Landing_Force_Right.png
+CMJ,Female,Peak_Landing_Force_/_BM,BCPE,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Landing_Force_BM.png
+CMJ,Female,Peak_Landing_Power,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Landing_Power.png
+CMJ,Female,Peak_Net_Takeoff_Force_/_BM,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Peak_Net_Takeoff_Force_BM.png
+CMJ,Female,Peak_Power,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Peak_Power.png
+CMJ,Female,Peak_Power_/_BM,BCT,191,120,meets CLSI minimum,TRUE,CMJ_Female_Peak_Power_BM.png
+CMJ,Female,Peak_Takeoff_Acceleration,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Peak_Takeoff_Acceleration.png
+CMJ,Female,Positive_Impulse,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_Positive_Impulse.png
+CMJ,Female,Positive_Impulse_Left,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_Positive_Impulse_Left.png
+CMJ,Female,Positive_Impulse_Right,NO,191,120,meets CLSI minimum,TRUE,CMJ_Female_Positive_Impulse_Right.png
+CMJ,Female,Positive_Takeoff_Impulse,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Positive_Takeoff_Impulse.png
+CMJ,Female,Positive_Takeoff_Impulse_Left,GA,191,120,meets CLSI minimum,TRUE,CMJ_Female_Positive_Takeoff_Impulse_Left.png
+CMJ,Female,Positive_Takeoff_Impulse_Right,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Positive_Takeoff_Impulse_Right.png
+CMJ,Female,RSI-modified,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_RSI_modified.png
+CMJ,Female,RSI-modified_Imp-Mom_,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_RSI_modified_Imp_Mom.png
+CMJ,Female,Start_of_Braking_Phase,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Braking_Phase.png
+CMJ,Female,Start_of_Concentric_Phase,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Concentric_Phase.png
+CMJ,Female,Start_of_Eccentric_Deceleration_Phase,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Eccentric_Deceleration_Phase.png
+CMJ,Female,Start_of_Integration,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Integration.png
+CMJ,Female,Start_of_Movement,BCT,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Movement.png
+CMJ,Female,Start_of_Movement_Detection_Threshold,WEI,191,120,meets CLSI minimum,FALSE,CMJ_Female_Start_of_Movement_Detection_Threshold.png
+CMJ,Female,Takeoff_Peak_Force,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Takeoff_Peak_Force.png
+CMJ,Female,Takeoff_Peak_Force_Left,BCCG,191,120,meets CLSI minimum,TRUE,CMJ_Female_Takeoff_Peak_Force_Left.png
+CMJ,Female,Takeoff_Peak_Force_Right,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Takeoff_Peak_Force_Right.png
+CMJ,Female,Takeoff_Peak_Force_/_BM,BCCG,191,120,meets CLSI minimum,FALSE,CMJ_Female_Takeoff_Peak_Force_BM.png
+CMJ,Female,Total_Work,NO,191,120,meets CLSI minimum,FALSE,CMJ_Female_Total_Work.png
+CMJ,Female,Velocity_at_Peak_Power,LN,191,120,meets CLSI minimum,FALSE,CMJ_Female_Velocity_at_Peak_Power.png
+CMJ,Female,Vertical_Velocity_at_Takeoff,GA,191,120,meets CLSI minimum,FALSE,CMJ_Female_Vertical_Velocity_at_Takeoff.png
+CMJ,Male,Concentric_Impulse-100ms_Concentric_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Concentric_Impulse_BM.png
+CMJ,Male,Concentric_Impulse-100ms_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_BM.png
+CMJ,Male,Concentric_Impulse-50ms_/_BM,BCT,571,406,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Impulse_50ms_BM.png
+CMJ,Male,Concentric_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_BM.png
+CMJ,Male,Eccentric_Deceleration_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Deceleration_Impulse_BM.png
+CMJ,Male,Landing_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Landing_Impulse_BM.png
+CMJ,Male,P1_Concentric_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_P1_Concentric_Impulse_BM.png
+CMJ,Male,Positive_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Positive_Impulse_BM.png
+CMJ,Male,Positive_Takeoff_Impulse_/_BM,BCT,571,406,meets CLSI minimum,FALSE,CMJ_Male_Positive_Takeoff_Impulse_BM.png
+CMJ,Male,Braking_Phase_Duration,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Braking_Phase_Duration.png
+CMJ,Male,Braking_Phase_Duration_Concentric_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Braking_Phase_Duration_Concentric_Duration.png
+CMJ,Male,Braking_Phase_Duration_Contraction_Time,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Braking_Phase_Duration_Contraction_Time.png
+CMJ,Male,CMJ_Stiffness,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_CMJ_Stiffness.png
+CMJ,Male,CMJ_Stiffness_Left,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_CMJ_Stiffness_Left.png
+CMJ,Male,CMJ_Stiffness_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_CMJ_Stiffness_Right.png
+CMJ,Male,Concentric_Duration,GA,576,410,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Duration.png
+CMJ,Male,Concentric_Impulse,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse.png
+CMJ,Male,Concentric_Impulse_Abs_/_BM,NO,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_Abs_BM.png
+CMJ,Male,Concentric_Impulse_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_Left.png
+CMJ,Male,Concentric_Impulse_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_Right.png
+CMJ,Male,Concentric_Impulse-100ms,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms.png
+CMJ,Male,Concentric_Impulse-100ms_Concentric_Impulse,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Concentric_Impulse.png
+CMJ,Male,Concentric_Impulse-100ms_Concentric_Impulse_Left,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Concentric_Impulse_Left.png
+CMJ,Male,Concentric_Impulse-100ms_Concentric_Impulse_Right,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Concentric_Impulse_Right.png
+CMJ,Male,Concentric_Impulse-100ms_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Left.png
+CMJ,Male,Concentric_Impulse-100ms_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_100ms_Right.png
+CMJ,Male,Concentric_Impulse-50ms,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_50ms.png
+CMJ,Male,Concentric_Impulse-50ms_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_50ms_Left.png
+CMJ,Male,Concentric_Impulse-50ms_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Impulse_50ms_Right.png
+CMJ,Male,Concentric_Maximum_RFD,BCCG,409,317,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Maximum_RFD.png
+CMJ,Male,Concentric_Maximum_RFD_Left,BCCG,409,317,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Maximum_RFD_Left.png
+CMJ,Male,Concentric_Maximum_RFD_Right,BCCG,409,317,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Maximum_RFD_Right.png
+CMJ,Male,Concentric_Mean_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Mean_Force.png
+CMJ,Male,Concentric_Mean_Force_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Mean_Force_Left.png
+CMJ,Male,Concentric_Mean_Force_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Mean_Force_Right.png
+CMJ,Male,Concentric_Mean_Force_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Mean_Force_BM.png
+CMJ,Male,Concentric_Mean_Power,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Mean_Power.png
+CMJ,Male,Concentric_Mean_Power_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Mean_Power_BM.png
+CMJ,Male,Concentric_Peak_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Peak_Force.png
+CMJ,Male,Concentric_Peak_Force_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Peak_Force_Left.png
+CMJ,Male,Concentric_Peak_Force_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_Peak_Force_Right.png
+CMJ,Male,Concentric_Peak_Force_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Concentric_Peak_Force_BM.png
+CMJ,Male,Concentric_RPD,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_RPD.png
+CMJ,Male,Concentric_RPD_/_BM,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Concentric_RPD_BM.png
+CMJ,Male,Contraction_Time,GA,576,410,meets CLSI minimum,TRUE,CMJ_Male_Contraction_Time.png
+CMJ,Male,Contraction_Time_Eccentric_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Contraction_Time_Eccentric_Duration.png
+CMJ,Male,Eccentric_Concentric_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Concentric_Duration.png
+CMJ,Male,Eccentric_Concentric_Mean_Force_Ratio,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Concentric_Mean_Force_Ratio.png
+CMJ,Male,Eccentric_Concentric_Mean_Force_Ratio_Left,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Concentric_Mean_Force_Ratio_Left.png
+CMJ,Male,Eccentric_Acceleration_Phase_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Acceleration_Phase_Duration.png
+CMJ,Male,Eccentric_Braking_Impulse_Left,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Braking_Impulse_Left.png
+CMJ,Male,Eccentric_Braking_Impulse_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Braking_Impulse_Right.png
+CMJ,Male,Eccentric_Braking_RFD,BCPE,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Braking_RFD.png
+CMJ,Male,Eccentric_Braking_RFD_Left,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Braking_RFD_Left.png
+CMJ,Male,Eccentric_Braking_RFD_Right,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Braking_RFD_Right.png
+CMJ,Male,Eccentric_Braking_RFD_/_BM,GA,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Braking_RFD_BM.png
+CMJ,Male,Eccentric_Deceleration_Impulse,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_Impulse.png
+CMJ,Male,Eccentric_Deceleration_Impulse_Left,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_Impulse_Left.png
+CMJ,Male,Eccentric_Deceleration_Impulse_Right,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_Impulse_Right.png
+CMJ,Male,Eccentric_Deceleration_Impulse_/_BM_2,NO,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_Impulse_BM_2.png
+CMJ,Male,Eccentric_Deceleration_Mean_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Deceleration_Mean_Force.png
+CMJ,Male,Eccentric_Deceleration_Phase_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_Phase_Duration.png
+CMJ,Male,Eccentric_Deceleration_RFD,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_RFD.png
+CMJ,Male,Eccentric_Deceleration_RFD_Left,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Deceleration_RFD_Left.png
+CMJ,Male,Eccentric_Deceleration_RFD_Right,BCPE,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Deceleration_RFD_Right.png
+CMJ,Male,Eccentric_Deceleration_RFD_/_BM,GA,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Deceleration_RFD_BM.png
+CMJ,Male,Eccentric_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Duration.png
+CMJ,Male,Eccentric_Mean_Braking_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Mean_Braking_Force.png
+CMJ,Male,Eccentric_Mean_Force,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Mean_Force.png
+CMJ,Male,Eccentric_Mean_Force_Left,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Mean_Force_Left.png
+CMJ,Male,Eccentric_Mean_Force_Right,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Mean_Force_Right.png
+CMJ,Male,Eccentric_Mean_Power,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Mean_Power.png
+CMJ,Male,Eccentric_Mean_Power_/_BM,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Mean_Power_BM.png
+CMJ,Male,Eccentric_Peak_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Peak_Force.png
+CMJ,Male,Eccentric_Peak_Force_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Peak_Force_Left.png
+CMJ,Male,Eccentric_Peak_Force_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Peak_Force_Right.png
+CMJ,Male,Eccentric_Peak_Force_/_BM,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Peak_Force_BM.png
+CMJ,Male,Eccentric_Peak_Power,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Peak_Power.png
+CMJ,Male,Eccentric_Peak_Power_Concentric_Peak_Power,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Peak_Power_Concentric_Peak_Power.png
+CMJ,Male,Eccentric_Peak_Power_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Eccentric_Peak_Power_BM.png
+CMJ,Male,Eccentric_Unloading_Impulse_Right,BCPE,576,410,meets CLSI minimum,FALSE,CMJ_Male_Eccentric_Unloading_Impulse_Right.png
+CMJ,Male,FlightTime_Eccentric_Duration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_FlightTime_Eccentric_Duration.png
+CMJ,Male,Flight_Time,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Flight_Time.png
+CMJ,Male,Flight_Time_Contraction_Time,GA,576,410,meets CLSI minimum,FALSE,CMJ_Male_Flight_Time_Contraction_Time.png
+CMJ,Male,Force_at_Peak_Power,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Force_at_Peak_Power.png
+CMJ,Male,Force_at_Peak_Power_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Force_at_Peak_Power_Left.png
+CMJ,Male,Force_at_Peak_Power_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Force_at_Peak_Power_Right.png
+CMJ,Male,Force_at_Zero_Velocity,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Force_at_Zero_Velocity.png
+CMJ,Male,Force_at_Zero_Velocity_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Force_at_Zero_Velocity_Left.png
+CMJ,Male,Force_at_Zero_Velocity_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Force_at_Zero_Velocity_Right.png
+CMJ,Male,Force_at_Zero_Velocity_/_BM,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_Force_at_Zero_Velocity_BM.png
+CMJ,Male,Jump_Height_FT_Relative_Landing_RFD,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Jump_Height_FT_Relative_Landing_RFD.png
+CMJ,Male,Jump_Height_FT_Relative_Peak_Landing_Force,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Jump_Height_FT_Relative_Peak_Landing_Force.png
+CMJ,Male,Jump_Height_Flight_Time_,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Jump_Height_Flight_Time.png
+CMJ,Male,Jump_Height_Imp-Dis_,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Jump_Height_Imp_Dis.png
+CMJ,Male,Jump_Height_Imp-Mom_,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Jump_Height_Imp_Mom.png
+CMJ,Male,Landing_Impulse,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Landing_Impulse.png
+CMJ,Male,Landing_Impulse_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Landing_Impulse_Left.png
+CMJ,Male,Landing_Impulse_Right,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Landing_Impulse_Right.png
+CMJ,Male,Landing_Net_Peak_Force_/_BM,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Landing_Net_Peak_Force_BM.png
+CMJ,Male,Landing_RFD,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Landing_RFD.png
+CMJ,Male,Landing_RFD_Left,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Landing_RFD_Left.png
+CMJ,Male,Landing_RFD_Right,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Landing_RFD_Right.png
+CMJ,Male,Landing_RFD_50ms,LN,576,410,meets CLSI minimum,TRUE,CMJ_Male_Landing_RFD_50ms.png
+CMJ,Male,Lower-Limb_Stiffness,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Lower_Limb_Stiffness.png
+CMJ,Male,Mean_Eccentric+Concentric_Power_Time,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Mean_Eccentric_Concentric_Power_Time.png
+CMJ,Male,Mean_Landing_Power,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Mean_Landing_Power.png
+CMJ,Male,Movement_Start_to_Peak_Force,LN,576,410,meets CLSI minimum,TRUE,CMJ_Male_Movement_Start_to_Peak_Force.png
+CMJ,Male,Movement_Start_to_Peak_Power,GA,576,410,meets CLSI minimum,TRUE,CMJ_Male_Movement_Start_to_Peak_Power.png
+CMJ,Male,P1_Concentric_Impulse,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_P1_Concentric_Impulse.png
+CMJ,Male,P1_Concentric_Impulse_Left,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_P1_Concentric_Impulse_Left.png
+CMJ,Male,P1_Concentric_Impulse_Right,BCPE,576,410,meets CLSI minimum,TRUE,CMJ_Male_P1_Concentric_Impulse_Right.png
+CMJ,Male,P2_Concentric_Impulse_Left,NO,576,410,meets CLSI minimum,FALSE,CMJ_Male_P2_Concentric_Impulse_Left.png
+CMJ,Male,P2_Concentric_Impulse_P1_Concentric_Impulse_Left,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_P2_Concentric_Impulse_P1_Concentric_Impulse_Left.png
+CMJ,Male,P2_Concentric_Impulse_P1_Concentric_Impulse_Right,NO,576,410,meets CLSI minimum,FALSE,CMJ_Male_P2_Concentric_Impulse_P1_Concentric_Impulse_Right.png
+CMJ,Male,P2_Concentric_Impulse_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_P2_Concentric_Impulse_Right.png
+CMJ,Male,Peak_Landing_Acceleration,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Landing_Acceleration.png
+CMJ,Male,Peak_Landing_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Peak_Landing_Force.png
+CMJ,Male,Peak_Landing_Force_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Peak_Landing_Force_Left.png
+CMJ,Male,Peak_Landing_Force_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Peak_Landing_Force_Right.png
+CMJ,Male,Peak_Landing_Force_/_BM,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Landing_Force_BM.png
+CMJ,Male,Peak_Landing_Power,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Landing_Power.png
+CMJ,Male,Peak_Net_Takeoff_Force_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Net_Takeoff_Force_BM.png
+CMJ,Male,Peak_Power,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Peak_Power.png
+CMJ,Male,Peak_Power_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Power_BM.png
+CMJ,Male,Peak_Takeoff_Acceleration,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Peak_Takeoff_Acceleration.png
+CMJ,Male,Positive_Impulse,BCCG,576,410,meets CLSI minimum,TRUE,CMJ_Male_Positive_Impulse.png
+CMJ,Male,Positive_Impulse_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Positive_Impulse_Left.png
+CMJ,Male,Positive_Impulse_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Positive_Impulse_Right.png
+CMJ,Male,Positive_Takeoff_Impulse,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Positive_Takeoff_Impulse.png
+CMJ,Male,Positive_Takeoff_Impulse_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Positive_Takeoff_Impulse_Left.png
+CMJ,Male,Positive_Takeoff_Impulse_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Positive_Takeoff_Impulse_Right.png
+CMJ,Male,RSI-modified,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_RSI_modified.png
+CMJ,Male,RSI-modified_Imp-Mom_,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_RSI_modified_Imp_Mom.png
+CMJ,Male,Start_of_Braking_Phase,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Braking_Phase.png
+CMJ,Male,Start_of_Concentric_Phase,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Concentric_Phase.png
+CMJ,Male,Start_of_Eccentric_Deceleration_Phase,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Eccentric_Deceleration_Phase.png
+CMJ,Male,Start_of_Integration,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Integration.png
+CMJ,Male,Start_of_Movement,LN,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Movement.png
+CMJ,Male,Start_of_Movement_Detection_Threshold,BCT,576,410,meets CLSI minimum,FALSE,CMJ_Male_Start_of_Movement_Detection_Threshold.png
+CMJ,Male,Takeoff_Peak_Force,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Takeoff_Peak_Force.png
+CMJ,Male,Takeoff_Peak_Force_Left,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Takeoff_Peak_Force_Left.png
+CMJ,Male,Takeoff_Peak_Force_Right,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Takeoff_Peak_Force_Right.png
+CMJ,Male,Takeoff_Peak_Force_/_BM,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Takeoff_Peak_Force_BM.png
+CMJ,Male,Time_to_Braking_Phase,BCT,576,410,meets CLSI minimum,TRUE,CMJ_Male_Time_to_Braking_Phase.png
+CMJ,Male,Total_Work,BCCG,576,410,meets CLSI minimum,FALSE,CMJ_Male_Total_Work.png
+Drop Jump,Female,Concentric_Impulse_/_BM,WEI,150,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Impulse_BM.png
+Drop Jump,Female,Positive_Impulse_/_BM,NO,150,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Impulse_BM.png
+Drop Jump,Female,Positive_Takeoff_Impulse_/_BM,BCCG,150,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Takeoff_Impulse_BM.png
+Drop Jump,Female,Eccentric_Impulse_/_BM,GA,150,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Eccentric_Impulse_BM.png
+Drop Jump,Female,Active_Stiffness,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Active_Stiffness.png
+Drop Jump,Female,Active_Stiffness_Left,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Active_Stiffness_Left.png
+Drop Jump,Female,Active_Stiffness_Right,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Active_Stiffness_Right.png
+Drop Jump,Female,Active_Stiffness_Index,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Active_Stiffness_Index.png
+Drop Jump,Female,Coefficient_of_Restitution,WEI,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Coefficient_of_Restitution.png
+Drop Jump,Female,Concentric_Duration,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Duration.png
+Drop Jump,Female,Concentric_Impulse,WEI,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Impulse.png
+Drop Jump,Female,Concentric_Impulse_Abs_/_BM,NO,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Impulse_Abs_BM.png
+Drop Jump,Female,Concentric_Impulse_Left,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Impulse_Left.png
+Drop Jump,Female,Concentric_Impulse_Right,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Impulse_Right.png
+Drop Jump,Female,Concentric_Mean_Force,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Mean_Force.png
+Drop Jump,Female,Concentric_Mean_Force_Left,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Mean_Force_Left.png
+Drop Jump,Female,Concentric_Mean_Force_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Mean_Force_Right.png
+Drop Jump,Female,Concentric_Mean_Power,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Mean_Power.png
+Drop Jump,Female,Concentric_Mean_Power_/_BM,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Mean_Power_BM.png
+Drop Jump,Female,Concentric_Mean_Velocity,WEI,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Concentric_Mean_Velocity.png
+Drop Jump,Female,Concentric_Peak_Velocity,WEI,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Concentric_Peak_Velocity.png
+Drop Jump,Female,Contact_Time,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Contact_Time.png
+Drop Jump,Female,Contact_Trough,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Contact_Trough.png
+Drop Jump,Female,Drop_Height,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Drop_Height.png
+Drop Jump,Female,Drop_Landing,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Drop_Landing.png
+Drop Jump,Female,Drop_Landing_RFD,GA,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Drop_Landing_RFD.png
+Drop Jump,Female,Drop_Landing_RFD_Left,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Drop_Landing_RFD_Left.png
+Drop Jump,Female,Drop_Landing_RFD_Right,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Drop_Landing_RFD_Right.png
+Drop Jump,Female,Eccentric_Concentric_Mean_Force_Ratio,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Concentric_Mean_Force_Ratio.png
+Drop Jump,Female,Eccentric_Concentric_Mean_Force_Ratio_Left,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Concentric_Mean_Force_Ratio_Left.png
+Drop Jump,Female,Eccentric_Concentric_Mean_Force_Ratio_Right,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Concentric_Mean_Force_Ratio_Right.png
+Drop Jump,Female,Eccentric_Duration,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Duration.png
+Drop Jump,Female,Eccentric_Impulse,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Eccentric_Impulse.png
+Drop Jump,Female,Eccentric_Impulse_Left,GA,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Eccentric_Impulse_Left.png
+Drop Jump,Female,Eccentric_Impulse_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Impulse_Right.png
+Drop Jump,Female,Eccentric_Mean_Force,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Mean_Force.png
+Drop Jump,Female,Eccentric_Mean_Force_Left,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Mean_Force_Left.png
+Drop Jump,Female,Eccentric_Mean_Force_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Eccentric_Mean_Force_Right.png
+Drop Jump,Female,Effective_Drop,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Effective_Drop.png
+Drop Jump,Female,Flight_Time,WEI,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Flight_Time.png
+Drop Jump,Female,Force_at_Zero_Velocity,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Force_at_Zero_Velocity.png
+Drop Jump,Female,Force_at_Zero_Velocity_Left,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Force_at_Zero_Velocity_Left.png
+Drop Jump,Female,Force_at_Zero_Velocity_Right,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Force_at_Zero_Velocity_Right.png
+Drop Jump,Female,Force_at_Zero_Velocity_/_BM,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Force_at_Zero_Velocity_BM.png
+Drop Jump,Female,Jump_Height_FT_Relative_Landing_RFD,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Jump_Height_FT_Relative_Landing_RFD.png
+Drop Jump,Female,Jump_Height_FT_Relative_Peak_Landing_Force,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Drop Jump,Female,Jump_Height_Flight_Time_,NO,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Jump_Height_Flight_Time.png
+Drop Jump,Female,Jump_Height_Imp-Dis_,WEI,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Jump_Height_Imp_Dis.png
+Drop Jump,Female,Jump_Height_Imp-Mom_,WEI,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Jump_Height_Imp_Mom.png
+Drop Jump,Female,Landing_Net_Peak_Force_/_BM,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Landing_Net_Peak_Force_BM.png
+Drop Jump,Female,Landing_RFD,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Landing_RFD.png
+Drop Jump,Female,Landing_RFD_Left,BCT,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Landing_RFD_Left.png
+Drop Jump,Female,Landing_RFD_Right,BCT,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Landing_RFD_Right.png
+Drop Jump,Female,Mean_Landing_Power,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Mean_Landing_Power.png
+Drop Jump,Female,Mean_Takeoff_Acceleration,GA,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Mean_Takeoff_Acceleration.png
+Drop Jump,Female,Movement_Start_to_Peak_Power,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Movement_Start_to_Peak_Power.png
+Drop Jump,Female,Passive_Stiffness,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Passive_Stiffness.png
+Drop Jump,Female,Passive_Stiffness_Left,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Passive_Stiffness_Left.png
+Drop Jump,Female,Passive_Stiffness_Right,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Passive_Stiffness_Right.png
+Drop Jump,Female,Passive_Stiffness_Index,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Passive_Stiffness_Index.png
+Drop Jump,Female,Peak_Drive-Off_Force,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Peak_Drive_Off_Force.png
+Drop Jump,Female,Peak_Drive-Off_Force_Left,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Drive_Off_Force_Left.png
+Drop Jump,Female,Peak_Drive-Off_Force_Right,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Peak_Drive_Off_Force_Right.png
+Drop Jump,Female,Peak_Drop_Landing_Force,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Drop_Landing_Force.png
+Drop Jump,Female,Peak_Drop_Landing_Force_Left,BCPE,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Peak_Drop_Landing_Force_Left.png
+Drop Jump,Female,Peak_Drop_Landing_Force_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Drop_Landing_Force_Right.png
+Drop Jump,Female,Peak_Impact_Force,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Impact_Force.png
+Drop Jump,Female,Peak_Impact_Force_Left,NO,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Impact_Force_Left.png
+Drop Jump,Female,Peak_Impact_Force_Right,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Peak_Impact_Force_Right.png
+Drop Jump,Female,Peak_Landing_Acceleration,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Landing_Acceleration.png
+Drop Jump,Female,Peak_Landing_Force,BCT,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Landing_Force.png
+Drop Jump,Female,Peak_Landing_Force_Left,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Landing_Force_Left.png
+Drop Jump,Female,Peak_Landing_Force_Right,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Peak_Landing_Force_Right.png
+Drop Jump,Female,Peak_Landing_Power,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Landing_Power.png
+Drop Jump,Female,Peak_Power,GA,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Power.png
+Drop Jump,Female,Peak_Power_/_BM,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Power_BM.png
+Drop Jump,Female,Peak_Takeoff_Acceleration,BCPE,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Peak_Takeoff_Acceleration.png
+Drop Jump,Female,Positive_Impulse,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Impulse.png
+Drop Jump,Female,Positive_Impulse_Left,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Impulse_Left.png
+Drop Jump,Female,Positive_Impulse_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Impulse_Right.png
+Drop Jump,Female,Positive_Takeoff_Impulse,BCCG,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Positive_Takeoff_Impulse.png
+Drop Jump,Female,Positive_Takeoff_Impulse_Left,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Takeoff_Impulse_Left.png
+Drop Jump,Female,Positive_Takeoff_Impulse_Right,BCCG,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Positive_Takeoff_Impulse_Right.png
+Drop Jump,Female,RSI_Flight_Time/Contact_Time_,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_RSI_Flight_Time_Contact_Time.png
+Drop Jump,Female,RSI_JH_Flight_Time_/Contact_Time_,LN,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_RSI_JH_Flight_Time_Contact_Time.png
+Drop Jump,Female,Start_of_Concentric_Phase,LN,151,90,below CLSI minimum (indicative),TRUE,Drop_Jump_Female_Start_of_Concentric_Phase.png
+Drop Jump,Female,Vertical_Velocity_at_Takeoff,WEI,151,90,below CLSI minimum (indicative),FALSE,Drop_Jump_Female_Vertical_Velocity_at_Takeoff.png
+Drop Jump,Male,Concentric_Impulse_/_BM,BCT,432,284,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Impulse_BM.png
+Drop Jump,Male,Positive_Impulse_/_BM,BCT,432,284,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Impulse_BM.png
+Drop Jump,Male,Positive_Takeoff_Impulse_/_BM,BCT,432,284,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Takeoff_Impulse_BM.png
+Drop Jump,Male,Eccentric_Impulse_/_BM,BCT,432,284,meets CLSI minimum,FALSE,Drop_Jump_Male_Eccentric_Impulse_BM.png
+Drop Jump,Male,Active_Stiffness,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Active_Stiffness.png
+Drop Jump,Male,Active_Stiffness_Left,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Active_Stiffness_Left.png
+Drop Jump,Male,Active_Stiffness_Right,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Active_Stiffness_Right.png
+Drop Jump,Male,Active_Stiffness_Index,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Active_Stiffness_Index.png
+Drop Jump,Male,Coefficient_of_Restitution,BCT,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Coefficient_of_Restitution.png
+Drop Jump,Male,Concentric_Duration,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Concentric_Duration.png
+Drop Jump,Male,Concentric_Impulse,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Impulse.png
+Drop Jump,Male,Concentric_Impulse_Abs_/_BM,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Concentric_Impulse_Abs_BM.png
+Drop Jump,Male,Concentric_Impulse_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Impulse_Left.png
+Drop Jump,Male,Concentric_Impulse_Right,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Impulse_Right.png
+Drop Jump,Male,Concentric_Mean_Force,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Mean_Force.png
+Drop Jump,Male,Concentric_Mean_Force_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Mean_Force_Left.png
+Drop Jump,Male,Concentric_Mean_Force_Right,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Mean_Force_Right.png
+Drop Jump,Male,Concentric_Mean_Power,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Mean_Power.png
+Drop Jump,Male,Concentric_Mean_Power_/_BM,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Concentric_Mean_Power_BM.png
+Drop Jump,Male,Concentric_Mean_Velocity,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Mean_Velocity.png
+Drop Jump,Male,Concentric_Peak_Velocity,WEI,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Concentric_Peak_Velocity.png
+Drop Jump,Male,Contact_Time,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Contact_Time.png
+Drop Jump,Male,Contact_Trough,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Contact_Trough.png
+Drop Jump,Male,Drop_Height,WEI,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Drop_Height.png
+Drop Jump,Male,Drop_Landing,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Drop_Landing.png
+Drop Jump,Male,Drop_Landing_RFD,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Drop_Landing_RFD.png
+Drop Jump,Male,Drop_Landing_RFD_Left,LN,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Drop_Landing_RFD_Left.png
+Drop Jump,Male,Drop_Landing_RFD_Right,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Drop_Landing_RFD_Right.png
+Drop Jump,Male,Eccentric_Concentric_Mean_Force_Ratio,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Concentric_Mean_Force_Ratio.png
+Drop Jump,Male,Eccentric_Concentric_Mean_Force_Ratio_Left,BCT,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Eccentric_Concentric_Mean_Force_Ratio_Left.png
+Drop Jump,Male,Eccentric_Concentric_Mean_Force_Ratio_Right,BCT,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Eccentric_Concentric_Mean_Force_Ratio_Right.png
+Drop Jump,Male,Eccentric_Duration,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Duration.png
+Drop Jump,Male,Eccentric_Impulse,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Impulse.png
+Drop Jump,Male,Eccentric_Impulse_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Eccentric_Impulse_Left.png
+Drop Jump,Male,Eccentric_Impulse_Right,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Impulse_Right.png
+Drop Jump,Male,Eccentric_Mean_Force,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Eccentric_Mean_Force.png
+Drop Jump,Male,Eccentric_Mean_Force_Left,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Mean_Force_Left.png
+Drop Jump,Male,Eccentric_Mean_Force_Right,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Eccentric_Mean_Force_Right.png
+Drop Jump,Male,Effective_Drop,BCT,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Effective_Drop.png
+Drop Jump,Male,Flight_Time,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Flight_Time.png
+Drop Jump,Male,Force_at_Zero_Velocity,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Force_at_Zero_Velocity.png
+Drop Jump,Male,Force_at_Zero_Velocity_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Force_at_Zero_Velocity_Left.png
+Drop Jump,Male,Force_at_Zero_Velocity_Right,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Force_at_Zero_Velocity_Right.png
+Drop Jump,Male,Force_at_Zero_Velocity_/_BM,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Force_at_Zero_Velocity_BM.png
+Drop Jump,Male,Jump_Height_FT_Relative_Landing_RFD,BCT,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Jump_Height_FT_Relative_Landing_RFD.png
+Drop Jump,Male,Jump_Height_FT_Relative_Peak_Landing_Force,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Drop Jump,Male,Jump_Height_Flight_Time_,NO,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Jump_Height_Flight_Time.png
+Drop Jump,Male,Jump_Height_Imp-Dis_,NO,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Jump_Height_Imp_Dis.png
+Drop Jump,Male,Jump_Height_Imp-Mom_,NO,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Jump_Height_Imp_Mom.png
+Drop Jump,Male,Landing_Net_Peak_Force_/_BM,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Landing_Net_Peak_Force_BM.png
+Drop Jump,Male,Landing_RFD,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Landing_RFD.png
+Drop Jump,Male,Landing_RFD_Left,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Landing_RFD_Left.png
+Drop Jump,Male,Landing_RFD_Right,BCT,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Landing_RFD_Right.png
+Drop Jump,Male,Mean_Landing_Power,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Mean_Landing_Power.png
+Drop Jump,Male,Mean_Takeoff_Acceleration,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Mean_Takeoff_Acceleration.png
+Drop Jump,Male,Movement_Start_to_Peak_Power,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Movement_Start_to_Peak_Power.png
+Drop Jump,Male,Passive_Stiffness,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Passive_Stiffness.png
+Drop Jump,Male,Passive_Stiffness_Left,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Passive_Stiffness_Left.png
+Drop Jump,Male,Passive_Stiffness_Right,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Passive_Stiffness_Right.png
+Drop Jump,Male,Passive_Stiffness_Index,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Passive_Stiffness_Index.png
+Drop Jump,Male,Peak_Drive-Off_Force,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Drive_Off_Force.png
+Drop Jump,Male,Peak_Drive-Off_Force_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Peak_Drive_Off_Force_Left.png
+Drop Jump,Male,Peak_Drive-Off_Force_Right,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Drive_Off_Force_Right.png
+Drop Jump,Male,Peak_Drop_Landing_Force,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Drop_Landing_Force.png
+Drop Jump,Male,Peak_Drop_Landing_Force_Left,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Drop_Landing_Force_Left.png
+Drop Jump,Male,Peak_Drop_Landing_Force_Right,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Drop_Landing_Force_Right.png
+Drop Jump,Male,Peak_Impact_Force,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Impact_Force.png
+Drop Jump,Male,Peak_Impact_Force_Left,GA,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Impact_Force_Left.png
+Drop Jump,Male,Peak_Impact_Force_Right,GA,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Impact_Force_Right.png
+Drop Jump,Male,Peak_Landing_Acceleration,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Landing_Acceleration.png
+Drop Jump,Male,Peak_Landing_Force,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Landing_Force.png
+Drop Jump,Male,Peak_Landing_Force_Left,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Landing_Force_Left.png
+Drop Jump,Male,Peak_Landing_Force_Right,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Landing_Force_Right.png
+Drop Jump,Male,Peak_Landing_Power,LN,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Landing_Power.png
+Drop Jump,Male,Peak_Power,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Peak_Power.png
+Drop Jump,Male,Peak_Power_/_BM,BCCG,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Power_BM.png
+Drop Jump,Male,Peak_Takeoff_Acceleration,BCPE,437,287,meets CLSI minimum,TRUE,Drop_Jump_Male_Peak_Takeoff_Acceleration.png
+Drop Jump,Male,Positive_Impulse,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Impulse.png
+Drop Jump,Male,Positive_Impulse_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Impulse_Left.png
+Drop Jump,Male,Positive_Impulse_Right,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Impulse_Right.png
+Drop Jump,Male,Positive_Takeoff_Impulse,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Takeoff_Impulse.png
+Drop Jump,Male,Positive_Takeoff_Impulse_Left,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Takeoff_Impulse_Left.png
+Drop Jump,Male,Positive_Takeoff_Impulse_Right,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Positive_Takeoff_Impulse_Right.png
+Drop Jump,Male,RSI_Flight_Time/Contact_Time_,LN,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_RSI_Flight_Time_Contact_Time.png
+Drop Jump,Male,RSI_JH_Flight_Time_/Contact_Time_,BCCG,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_RSI_JH_Flight_Time_Contact_Time.png
+Drop Jump,Male,Start_of_Concentric_Phase,BCPE,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Start_of_Concentric_Phase.png
+Drop Jump,Male,Vertical_Velocity_at_Takeoff,WEI,437,287,meets CLSI minimum,FALSE,Drop_Jump_Male_Vertical_Velocity_at_Takeoff.png
+Single-Leg Jump,Female,Landing_Impulse_/_BM,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Landing_Impulse_BM.png
+Single-Leg Jump,Female,Positive_Impulse_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Positive_Impulse_BM.png
+Single-Leg Jump,Female,CMJ_Stiffness,BCT,133,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_CMJ_Stiffness.png
+Single-Leg Jump,Female,Concentric_Maximum_RFD,BCCG,119,72,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Maximum_RFD.png
+Single-Leg Jump,Female,Concentric_Mean_Force,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Mean_Force.png
+Single-Leg Jump,Female,Concentric_Mean_Force_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Mean_Force_BM.png
+Single-Leg Jump,Female,Concentric_Mean_Power,BCPE,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Mean_Power.png
+Single-Leg Jump,Female,Concentric_Mean_Power_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Mean_Power_BM.png
+Single-Leg Jump,Female,Concentric_Peak_Force,BCPE,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Peak_Force.png
+Single-Leg Jump,Female,Concentric_Peak_Force_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Concentric_Peak_Force_BM.png
+Single-Leg Jump,Female,Concentric_RPD,BCCG,134,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Concentric_RPD.png
+Single-Leg Jump,Female,Concentric_RPD_/_BM,LN,134,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Concentric_RPD_BM.png
+Single-Leg Jump,Female,Contraction_Time,NO,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Contraction_Time.png
+Single-Leg Jump,Female,Contraction_Time_Eccentric_Duration,BCPE,132,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Contraction_Time_Eccentric_Duration.png
+Single-Leg Jump,Female,Eccentric_Concentric_Duration,BCT,132,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Eccentric_Concentric_Duration.png
+Single-Leg Jump,Female,Eccentric_Concentric_Mean_Force_Ratio,GA,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Eccentric_Concentric_Mean_Force_Ratio.png
+Single-Leg Jump,Female,Eccentric_Deceleration_Mean_Force,BCT,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Eccentric_Deceleration_Mean_Force.png
+Single-Leg Jump,Female,Eccentric_Mean_Braking_Force,BCT,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Eccentric_Mean_Braking_Force.png
+Single-Leg Jump,Female,Eccentric_Mean_Force,BCPE,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Eccentric_Mean_Force.png
+Single-Leg Jump,Female,Eccentric_Peak_Force,BCCG,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Eccentric_Peak_Force.png
+Single-Leg Jump,Female,Eccentric_Peak_Force_/_BM,GA,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Eccentric_Peak_Force_BM.png
+Single-Leg Jump,Female,FlightTime_Eccentric_Duration,LN,132,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_FlightTime_Eccentric_Duration.png
+Single-Leg Jump,Female,Flight_Time,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Flight_Time.png
+Single-Leg Jump,Female,Flight_Time_Contraction_Time,LN,132,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Flight_Time_Contraction_Time.png
+Single-Leg Jump,Female,Force_at_Peak_Power,BCPE,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Force_at_Peak_Power.png
+Single-Leg Jump,Female,Force_at_Zero_Velocity,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Force_at_Zero_Velocity.png
+Single-Leg Jump,Female,Force_at_Zero_Velocity_/_BM,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Force_at_Zero_Velocity_BM.png
+Single-Leg Jump,Female,Jump_Height_FT_Relative_Landing_RFD,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Jump_Height_FT_Relative_Landing_RFD.png
+Single-Leg Jump,Female,Jump_Height_FT_Relative_Peak_Landing_Force,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Single-Leg Jump,Female,Jump_Height_Flight_Time_,BCT,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Jump_Height_Flight_Time.png
+Single-Leg Jump,Female,Jump_Height_Imp-Mom_,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Jump_Height_Imp_Mom.png
+Single-Leg Jump,Female,Landing_Impulse,BCCG,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Landing_Impulse.png
+Single-Leg Jump,Female,Landing_Net_Peak_Force_/_BM,LN,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Landing_Net_Peak_Force_BM.png
+Single-Leg Jump,Female,Landing_RFD,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Landing_RFD.png
+Single-Leg Jump,Female,Landing_RFD_50ms,BCCG,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Landing_RFD_50ms.png
+Single-Leg Jump,Female,Lower-Limb_Stiffness,BCT,133,81,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Lower_Limb_Stiffness.png
+Single-Leg Jump,Female,Mean_Eccentric+Concentric_Power_Time,LN,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Mean_Eccentric_Concentric_Power_Time.png
+Single-Leg Jump,Female,Mean_Landing_Power,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Mean_Landing_Power.png
+Single-Leg Jump,Female,Movement_Start_to_Peak_Force,GA,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Movement_Start_to_Peak_Force.png
+Single-Leg Jump,Female,Movement_Start_to_Peak_Power,WEI,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Movement_Start_to_Peak_Power.png
+Single-Leg Jump,Female,Peak_Landing_Acceleration,LN,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Peak_Landing_Acceleration.png
+Single-Leg Jump,Female,Peak_Landing_Force,BCCG,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Peak_Landing_Force.png
+Single-Leg Jump,Female,Peak_Landing_Force_/_BM,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Peak_Landing_Force_BM.png
+Single-Leg Jump,Female,Peak_Landing_Power,BCCG,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Peak_Landing_Power.png
+Single-Leg Jump,Female,Peak_Power,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Peak_Power.png
+Single-Leg Jump,Female,Peak_Power_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Peak_Power_BM.png
+Single-Leg Jump,Female,Positive_Impulse,BCCG,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Positive_Impulse.png
+Single-Leg Jump,Female,RSI-modified,BCT,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_RSI_modified.png
+Single-Leg Jump,Female,RSI-modified_Imp-Mom_,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_RSI_modified_Imp_Mom.png
+Single-Leg Jump,Female,Start_of_Braking_Phase,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Braking_Phase.png
+Single-Leg Jump,Female,Start_of_Concentric_Phase,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Concentric_Phase.png
+Single-Leg Jump,Female,Start_of_Eccentric_Deceleration_Phase,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Eccentric_Deceleration_Phase.png
+Single-Leg Jump,Female,Start_of_Integration,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Integration.png
+Single-Leg Jump,Female,Start_of_Movement,LN,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Movement.png
+Single-Leg Jump,Female,Start_of_Movement_Detection_Threshold,BCT,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Start_of_Movement_Detection_Threshold.png
+Single-Leg Jump,Female,Takeoff_Peak_Force,BCPE,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Takeoff_Peak_Force.png
+Single-Leg Jump,Female,Takeoff_Peak_Force_/_BM,BCT,135,82,below CLSI minimum (indicative),TRUE,Single_Leg_Jump_Female_Takeoff_Peak_Force_BM.png
+Single-Leg Jump,Female,Total_Work,NO,135,82,below CLSI minimum (indicative),FALSE,Single_Leg_Jump_Female_Total_Work.png
+Single-Leg Jump,Male,Concentric_Impulse-100ms_Concentric_Impulse_/_BM,BCT,386,253,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Impulse_100ms_Concentric_Impulse_BM.png
+Single-Leg Jump,Male,Concentric_Impulse-100ms_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_100ms_BM.png
+Single-Leg Jump,Male,Concentric_Impulse-50ms_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_50ms_BM.png
+Single-Leg Jump,Male,Concentric_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_BM.png
+Single-Leg Jump,Male,Eccentric_Deceleration_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Deceleration_Impulse_BM.png
+Single-Leg Jump,Male,Landing_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Landing_Impulse_BM.png
+Single-Leg Jump,Male,P1_Concentric_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_P1_Concentric_Impulse_BM.png
+Single-Leg Jump,Male,Positive_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Positive_Impulse_BM.png
+Single-Leg Jump,Male,Positive_Takeoff_Impulse_/_BM,BCT,386,253,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Positive_Takeoff_Impulse_BM.png
+Single-Leg Jump,Male,Braking_Phase_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Braking_Phase_Duration.png
+Single-Leg Jump,Male,Braking_Phase_Duration_Concentric_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Braking_Phase_Duration_Concentric_Duration.png
+Single-Leg Jump,Male,Braking_Phase_Duration_Contraction_Time,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Braking_Phase_Duration_Contraction_Time.png
+Single-Leg Jump,Male,CMJ_Stiffness,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_CMJ_Stiffness.png
+Single-Leg Jump,Male,Concentric_Duration,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Duration.png
+Single-Leg Jump,Male,Concentric_Impulse,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Impulse.png
+Single-Leg Jump,Male,Concentric_Impulse_Abs_/_BM,NO,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_Abs_BM.png
+Single-Leg Jump,Male,Concentric_Impulse-100ms,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Impulse_100ms.png
+Single-Leg Jump,Male,Concentric_Impulse-100ms_Concentric_Impulse,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_100ms_Concentric_Impulse.png
+Single-Leg Jump,Male,Concentric_Impulse-50ms,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Impulse_50ms.png
+Single-Leg Jump,Male,Concentric_Maximum_RFD,BCCG,374,249,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Maximum_RFD.png
+Single-Leg Jump,Male,Concentric_Mean_Force,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Mean_Force.png
+Single-Leg Jump,Male,Concentric_Mean_Force_/_BM,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Mean_Force_BM.png
+Single-Leg Jump,Male,Concentric_Mean_Power,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Mean_Power.png
+Single-Leg Jump,Male,Concentric_Mean_Power_/_BM,BCPE,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Mean_Power_BM.png
+Single-Leg Jump,Male,Concentric_Peak_Force,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Peak_Force.png
+Single-Leg Jump,Male,Concentric_Peak_Force_/_BM,BCPE,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_Peak_Force_BM.png
+Single-Leg Jump,Male,Concentric_RFD,GA,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RFD.png
+Single-Leg Jump,Male,Concentric_RFD_/_BM,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_RFD_BM.png
+Single-Leg Jump,Male,Concentric_RPD,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD.png
+Single-Leg Jump,Male,Concentric_RPD-100ms_/_BM,GA,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD_100ms_BM.png
+Single-Leg Jump,Male,Concentric_RPD-50ms_/_BM,GA,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD_50ms_BM.png
+Single-Leg Jump,Male,Concentric_RPD_-_100ms,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD_100ms.png
+Single-Leg Jump,Male,Concentric_RPD_-_50ms,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD_50ms.png
+Single-Leg Jump,Male,Concentric_RPD_/_BM,LN,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Concentric_RPD_BM.png
+Single-Leg Jump,Male,Concentric_Time_to_Peak_Force,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Concentric_Time_to_Peak_Force.png
+Single-Leg Jump,Male,Contraction_Time,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Contraction_Time.png
+Single-Leg Jump,Male,Contraction_Time_Eccentric_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Contraction_Time_Eccentric_Duration.png
+Single-Leg Jump,Male,Eccentric_Concentric_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Concentric_Duration.png
+Single-Leg Jump,Male,Eccentric_Concentric_Mean_Force_Ratio,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Concentric_Mean_Force_Ratio.png
+Single-Leg Jump,Male,Eccentric_Acceleration_Phase_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Acceleration_Phase_Duration.png
+Single-Leg Jump,Male,Eccentric_Braking_RFD,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Braking_RFD.png
+Single-Leg Jump,Male,Eccentric_Braking_RFD-100ms,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Braking_RFD_100ms.png
+Single-Leg Jump,Male,Eccentric_Braking_RFD-100ms_/_BM,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Braking_RFD_100ms_BM.png
+Single-Leg Jump,Male,Eccentric_Braking_RFD_/_BM,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Braking_RFD_BM.png
+Single-Leg Jump,Male,Eccentric_Deceleration_Impulse,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Deceleration_Impulse.png
+Single-Leg Jump,Male,Eccentric_Deceleration_Impulse_/_BM_2,WEI,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Deceleration_Impulse_BM_2.png
+Single-Leg Jump,Male,Eccentric_Deceleration_Mean_Force,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Deceleration_Mean_Force.png
+Single-Leg Jump,Male,Eccentric_Deceleration_Phase_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Deceleration_Phase_Duration.png
+Single-Leg Jump,Male,Eccentric_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Duration.png
+Single-Leg Jump,Male,Eccentric_Mean_Braking_Force,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Mean_Braking_Force.png
+Single-Leg Jump,Male,Eccentric_Mean_Force,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Mean_Force.png
+Single-Leg Jump,Male,Eccentric_Mean_Power,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Mean_Power.png
+Single-Leg Jump,Male,Eccentric_Mean_Power_/_BM,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Mean_Power_BM.png
+Single-Leg Jump,Male,Eccentric_Peak_Force,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Peak_Force.png
+Single-Leg Jump,Male,Eccentric_Peak_Force_/_BM,LN,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Peak_Force_BM.png
+Single-Leg Jump,Male,Eccentric_Peak_Power,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Peak_Power.png
+Single-Leg Jump,Male,Eccentric_Peak_Power_Concentric_Peak_Power,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Eccentric_Peak_Power_Concentric_Peak_Power.png
+Single-Leg Jump,Male,Eccentric_Peak_Power_/_BM,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Eccentric_Peak_Power_BM.png
+Single-Leg Jump,Male,FlightTime_Eccentric_Duration,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_FlightTime_Eccentric_Duration.png
+Single-Leg Jump,Male,Flight_Time,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Flight_Time.png
+Single-Leg Jump,Male,Flight_Time_Contraction_Time,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Flight_Time_Contraction_Time.png
+Single-Leg Jump,Male,Force_at_Peak_Power,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Force_at_Peak_Power.png
+Single-Leg Jump,Male,Force_at_Zero_Velocity,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Force_at_Zero_Velocity.png
+Single-Leg Jump,Male,Force_at_Zero_Velocity_/_BM,NO,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Force_at_Zero_Velocity_BM.png
+Single-Leg Jump,Male,Jump_Height_FT_Relative_Landing_RFD,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Jump_Height_FT_Relative_Landing_RFD.png
+Single-Leg Jump,Male,Jump_Height_FT_Relative_Peak_Landing_Force,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Single-Leg Jump,Male,Jump_Height_Flight_Time_,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Jump_Height_Flight_Time.png
+Single-Leg Jump,Male,Jump_Height_Imp-Dis_,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Jump_Height_Imp_Dis.png
+Single-Leg Jump,Male,Jump_Height_Imp-Mom_,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Jump_Height_Imp_Mom.png
+Single-Leg Jump,Male,Landing_Impulse,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Landing_Impulse.png
+Single-Leg Jump,Male,Landing_Net_Peak_Force_/_BM,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Landing_Net_Peak_Force_BM.png
+Single-Leg Jump,Male,Landing_RFD,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Landing_RFD.png
+Single-Leg Jump,Male,Landing_RFD_50ms,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Landing_RFD_50ms.png
+Single-Leg Jump,Male,Lower-Limb_Stiffness,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Lower_Limb_Stiffness.png
+Single-Leg Jump,Male,Mean_Eccentric+Concentric_Power_Time,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Mean_Eccentric_Concentric_Power_Time.png
+Single-Leg Jump,Male,Mean_Landing_Power,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Mean_Landing_Power.png
+Single-Leg Jump,Male,Minimum_Eccentric_Force,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Minimum_Eccentric_Force.png
+Single-Leg Jump,Male,Movement_Start_to_Peak_Force,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Movement_Start_to_Peak_Force.png
+Single-Leg Jump,Male,Movement_Start_to_Peak_Power,GA,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Movement_Start_to_Peak_Power.png
+Single-Leg Jump,Male,P1_Concentric_Impulse,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_P1_Concentric_Impulse.png
+Single-Leg Jump,Male,Peak_Landing_Acceleration,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Peak_Landing_Acceleration.png
+Single-Leg Jump,Male,Peak_Landing_Force,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Peak_Landing_Force.png
+Single-Leg Jump,Male,Peak_Landing_Force_/_BM,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Peak_Landing_Force_BM.png
+Single-Leg Jump,Male,Peak_Landing_Power,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Peak_Landing_Power.png
+Single-Leg Jump,Male,Peak_Net_Takeoff_Force_/_BM,LN,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Peak_Net_Takeoff_Force_BM.png
+Single-Leg Jump,Male,Peak_Power,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Peak_Power.png
+Single-Leg Jump,Male,Peak_Power_/_BM,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Peak_Power_BM.png
+Single-Leg Jump,Male,Positive_Impulse,BCCG,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Positive_Impulse.png
+Single-Leg Jump,Male,Positive_Takeoff_Impulse,BCT,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Positive_Takeoff_Impulse.png
+Single-Leg Jump,Male,RSI-modified,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_RSI_modified.png
+Single-Leg Jump,Male,RSI-modified_Imp-Mom_,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_RSI_modified_Imp_Mom.png
+Single-Leg Jump,Male,Start_of_Braking_Phase,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Braking_Phase.png
+Single-Leg Jump,Male,Start_of_Concentric_Phase,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Concentric_Phase.png
+Single-Leg Jump,Male,Start_of_Eccentric_Deceleration_Phase,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Eccentric_Deceleration_Phase.png
+Single-Leg Jump,Male,Start_of_Integration,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Integration.png
+Single-Leg Jump,Male,Start_of_Movement,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Movement.png
+Single-Leg Jump,Male,Start_of_Movement_Detection_Threshold,BCT,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Start_of_Movement_Detection_Threshold.png
+Single-Leg Jump,Male,Takeoff_Peak_Force,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Takeoff_Peak_Force.png
+Single-Leg Jump,Male,Takeoff_Peak_Force_/_BM,BCCG,390,256,meets CLSI minimum,TRUE,Single_Leg_Jump_Male_Takeoff_Peak_Force_BM.png
+Single-Leg Jump,Male,Time_to_Braking_Phase,BCPE,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Time_to_Braking_Phase.png
+Single-Leg Jump,Male,Total_Work,LN,390,256,meets CLSI minimum,FALSE,Single_Leg_Jump_Male_Total_Work.png
+Squat Jump,Female,Landing_Impulse_/_BM,GA,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_Impulse_BM.png
+Squat Jump,Female,Positive_Impulse_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Positive_Impulse_BM.png
+Squat Jump,Female,Positive_Takeoff_Impulse_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Positive_Takeoff_Impulse_BM.png
+Squat Jump,Female,Concentric_Impulse_Abs_/_BM,BCPE,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Impulse_Abs_BM.png
+Squat Jump,Female,Concentric_Impulse_Left,BCT,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_Impulse_Left.png
+Squat Jump,Female,Concentric_Impulse-100ms_Concentric_Impulse_Left,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_Impulse_100ms_Concentric_Impulse_Left.png
+Squat Jump,Female,Concentric_Impulse-100ms_Concentric_Impulse_Right,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Impulse_100ms_Concentric_Impulse_Right.png
+Squat Jump,Female,Concentric_Impulse-100ms_Left,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Impulse_100ms_Left.png
+Squat Jump,Female,Concentric_Impulse-50ms_Left,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Impulse_50ms_Left.png
+Squat Jump,Female,Concentric_Maximum_RFD,BCCG,83,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Maximum_RFD.png
+Squat Jump,Female,Concentric_Maximum_RFD_Left,BCCG,83,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Maximum_RFD_Left.png
+Squat Jump,Female,Concentric_Maximum_RFD_Right,BCT,83,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_Maximum_RFD_Right.png
+Squat Jump,Female,Concentric_Mean_Force,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Mean_Force.png
+Squat Jump,Female,Concentric_Mean_Force_Left,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Mean_Force_Left.png
+Squat Jump,Female,Concentric_Mean_Force_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Mean_Force_BM.png
+Squat Jump,Female,Concentric_Mean_Power,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Mean_Power.png
+Squat Jump,Female,Concentric_Mean_Power_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Mean_Power_BM.png
+Squat Jump,Female,Concentric_Peak_Force,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Peak_Force.png
+Squat Jump,Female,Concentric_Peak_Force_Left,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_Peak_Force_Left.png
+Squat Jump,Female,Concentric_Peak_Force_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Peak_Force_BM.png
+Squat Jump,Female,Concentric_Peak_Velocity,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Peak_Velocity.png
+Squat Jump,Female,Concentric_RFD,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RFD.png
+Squat Jump,Female,Concentric_RFD_Left,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_RFD_Left.png
+Squat Jump,Female,Concentric_RFD_/_BM,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_RFD_BM.png
+Squat Jump,Female,Concentric_RPD,WEI,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RPD.png
+Squat Jump,Female,Concentric_RPD-100ms_/_BM,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RPD_100ms_BM.png
+Squat Jump,Female,Concentric_RPD-50ms_/_BM,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RPD_50ms_BM.png
+Squat Jump,Female,Concentric_RPD_-_100ms,BCPE,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RPD_100ms.png
+Squat Jump,Female,Concentric_RPD_-_50ms,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Concentric_RPD_50ms.png
+Squat Jump,Female,Concentric_RPD_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_RPD_BM.png
+Squat Jump,Female,Concentric_Time_to_Peak_Force,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Time_to_Peak_Force.png
+Squat Jump,Female,Concentric_Time_to_Peak_Force_Left,BCCG,30,26,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Time_to_Peak_Force_Left.png
+Squat Jump,Female,Concentric_Time_to_Peak_Force_Right,BCT,30,26,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Concentric_Time_to_Peak_Force_Right.png
+Squat Jump,Female,Contraction_Time,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Contraction_Time.png
+Squat Jump,Female,Flight_Time,NO,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Flight_Time.png
+Squat Jump,Female,Force_at_Peak_Power,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Force_at_Peak_Power.png
+Squat Jump,Female,Force_at_Peak_Power_Left,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Force_at_Peak_Power_Left.png
+Squat Jump,Female,Jump_Height_FT_Relative_Landing_RFD,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Jump_Height_FT_Relative_Landing_RFD.png
+Squat Jump,Female,Jump_Height_FT_Relative_Peak_Landing_Force,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Squat Jump,Female,Jump_Height_Flight_Time_,NO,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Jump_Height_Flight_Time.png
+Squat Jump,Female,Jump_Height_Imp-Mom_,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Jump_Height_Imp_Mom.png
+Squat Jump,Female,Landing_Impulse,GA,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_Impulse.png
+Squat Jump,Female,Landing_Impulse_Left,GA,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_Impulse_Left.png
+Squat Jump,Female,Landing_Net_Peak_Force_/_BM,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_Net_Peak_Force_BM.png
+Squat Jump,Female,Landing_RFD,LN,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Landing_RFD.png
+Squat Jump,Female,Landing_RFD_Left,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_RFD_Left.png
+Squat Jump,Female,Landing_RFD_50ms,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Landing_RFD_50ms.png
+Squat Jump,Female,Mean_Landing_Power,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Mean_Landing_Power.png
+Squat Jump,Female,Movement_Start_to_Peak_Force,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Movement_Start_to_Peak_Force.png
+Squat Jump,Female,Movement_Start_to_Peak_Power,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Movement_Start_to_Peak_Power.png
+Squat Jump,Female,P1_Concentric_Impulse_Left,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_P1_Concentric_Impulse_Left.png
+Squat Jump,Female,P2_Concentric_Impulse_Left,BCT,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_P2_Concentric_Impulse_Left.png
+Squat Jump,Female,Peak_Landing_Acceleration,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Landing_Acceleration.png
+Squat Jump,Female,Peak_Landing_Force,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Landing_Force.png
+Squat Jump,Female,Peak_Landing_Force_Left,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Landing_Force_Left.png
+Squat Jump,Female,Peak_Landing_Force_/_BM,BCPE,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Landing_Force_BM.png
+Squat Jump,Female,Peak_Landing_Power,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Landing_Power.png
+Squat Jump,Female,Peak_Net_Takeoff_Force_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Net_Takeoff_Force_BM.png
+Squat Jump,Female,Peak_Power,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Peak_Power.png
+Squat Jump,Female,Peak_Power_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Power_BM.png
+Squat Jump,Female,Peak_Takeoff_Acceleration,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Peak_Takeoff_Acceleration.png
+Squat Jump,Female,Positive_Impulse,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Positive_Impulse.png
+Squat Jump,Female,Positive_Impulse_Left,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Positive_Impulse_Left.png
+Squat Jump,Female,Positive_Takeoff_Impulse,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Positive_Takeoff_Impulse.png
+Squat Jump,Female,Positive_Takeoff_Impulse_Left,WEI,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Positive_Takeoff_Impulse_Left.png
+Squat Jump,Female,RSI-modified,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_RSI_modified.png
+Squat Jump,Female,RSI-modified_Imp-Mom_,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_RSI_modified_Imp_Mom.png
+Squat Jump,Female,Start_of_Concentric_Phase,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Start_of_Concentric_Phase.png
+Squat Jump,Female,Start_of_Integration,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Start_of_Integration.png
+Squat Jump,Female,Start_of_Movement,LN,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Start_of_Movement.png
+Squat Jump,Female,Start_of_Movement_Detection_Threshold,BCT,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Start_of_Movement_Detection_Threshold.png
+Squat Jump,Female,Takeoff_Peak_Force,BCCG,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Takeoff_Peak_Force.png
+Squat Jump,Female,Takeoff_Peak_Force_Left,BCCG,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Takeoff_Peak_Force_Left.png
+Squat Jump,Female,Takeoff_Peak_Force_/_BM,BCT,84,61,below CLSI minimum (indicative),TRUE,Squat_Jump_Female_Takeoff_Peak_Force_BM.png
+Squat Jump,Female,Total_Work,BCT,84,61,below CLSI minimum (indicative),FALSE,Squat_Jump_Female_Total_Work.png
+Squat Jump,Male,Concentric_Impulse_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_BM.png
+Squat Jump,Male,Landing_Impulse_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_Impulse_BM.png
+Squat Jump,Male,P2_Concentric_Impulse_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse_BM.png
+Squat Jump,Male,Positive_Impulse_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Impulse_BM.png
+Squat Jump,Male,Positive_Takeoff_Impulse_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Takeoff_Impulse_BM.png
+Squat Jump,Male,Concentric_Impulse,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse.png
+Squat Jump,Male,Concentric_Impulse_Abs_/_BM,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_Abs_BM.png
+Squat Jump,Male,Concentric_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_Left.png
+Squat Jump,Male,Concentric_Impulse_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_Right.png
+Squat Jump,Male,Concentric_Impulse-100ms_Concentric_Impulse_Left,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_100ms_Concentric_Impulse_Left.png
+Squat Jump,Male,Concentric_Impulse-100ms_Concentric_Impulse_Right,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_100ms_Concentric_Impulse_Right.png
+Squat Jump,Male,Concentric_Impulse-100ms_Left,NO,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_100ms_Left.png
+Squat Jump,Male,Concentric_Impulse-100ms_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_100ms_Right.png
+Squat Jump,Male,Concentric_Impulse-50ms_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_50ms_Left.png
+Squat Jump,Male,Concentric_Impulse-50ms_Right,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Impulse_50ms_Right.png
+Squat Jump,Male,Concentric_Maximum_RFD,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Maximum_RFD.png
+Squat Jump,Male,Concentric_Maximum_RFD_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Maximum_RFD_Left.png
+Squat Jump,Male,Concentric_Maximum_RFD_Right,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Maximum_RFD_Right.png
+Squat Jump,Male,Concentric_Mean_Force,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Mean_Force.png
+Squat Jump,Male,Concentric_Mean_Force_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Mean_Force_Left.png
+Squat Jump,Male,Concentric_Mean_Force_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Mean_Force_Right.png
+Squat Jump,Male,Concentric_Mean_Force_/_BM,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Mean_Force_BM.png
+Squat Jump,Male,Concentric_Mean_Power,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Mean_Power.png
+Squat Jump,Male,Concentric_Mean_Power_/_BM,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Mean_Power_BM.png
+Squat Jump,Male,Concentric_Mean_Velocity,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Mean_Velocity.png
+Squat Jump,Male,Concentric_Peak_Force,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Peak_Force.png
+Squat Jump,Male,Concentric_Peak_Force_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Peak_Force_Left.png
+Squat Jump,Male,Concentric_Peak_Force_Right,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Peak_Force_Right.png
+Squat Jump,Male,Concentric_Peak_Force_/_BM,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_Peak_Force_BM.png
+Squat Jump,Male,Concentric_Peak_Velocity,GA,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Peak_Velocity.png
+Squat Jump,Male,Concentric_RFD,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RFD.png
+Squat Jump,Male,Concentric_RFD_Left,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RFD_Left.png
+Squat Jump,Male,Concentric_RFD_Right,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_RFD_Right.png
+Squat Jump,Male,Concentric_RFD_/_BM,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RFD_BM.png
+Squat Jump,Male,Concentric_RPD,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_RPD.png
+Squat Jump,Male,Concentric_RPD-100ms_/_BM,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RPD_100ms_BM.png
+Squat Jump,Male,Concentric_RPD-50ms_/_BM,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RPD_50ms_BM.png
+Squat Jump,Male,Concentric_RPD_-_100ms,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_RPD_100ms.png
+Squat Jump,Male,Concentric_RPD_-_50ms,LN,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_RPD_50ms.png
+Squat Jump,Male,Concentric_RPD_/_BM,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Concentric_RPD_BM.png
+Squat Jump,Male,Concentric_Time_to_Peak_Force,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Concentric_Time_to_Peak_Force.png
+Squat Jump,Male,Concentric_Time_to_Peak_Force_Left,LN,47,43,below CLSI minimum (indicative),TRUE,Squat_Jump_Male_Concentric_Time_to_Peak_Force_Left.png
+Squat Jump,Male,Concentric_Time_to_Peak_Force_Right,BCCG,47,43,below CLSI minimum (indicative),TRUE,Squat_Jump_Male_Concentric_Time_to_Peak_Force_Right.png
+Squat Jump,Male,Contraction_Time,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Contraction_Time.png
+Squat Jump,Male,Displacement_at_Takeoff,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Displacement_at_Takeoff.png
+Squat Jump,Male,Flight_Time,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Flight_Time.png
+Squat Jump,Male,Force_at_Peak_Power,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Force_at_Peak_Power.png
+Squat Jump,Male,Force_at_Peak_Power_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Force_at_Peak_Power_Left.png
+Squat Jump,Male,Force_at_Peak_Power_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Force_at_Peak_Power_Right.png
+Squat Jump,Male,Jump_Height_FT_Relative_Landing_RFD,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Jump_Height_FT_Relative_Landing_RFD.png
+Squat Jump,Male,Jump_Height_FT_Relative_Peak_Landing_Force,LN,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Jump_Height_FT_Relative_Peak_Landing_Force.png
+Squat Jump,Male,Jump_Height_Flight_Time_,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Jump_Height_Flight_Time.png
+Squat Jump,Male,Jump_Height_Imp-Dis_,BCT,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Jump_Height_Imp_Dis.png
+Squat Jump,Male,Jump_Height_Imp-Mom_,BCT,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Jump_Height_Imp_Mom.png
+Squat Jump,Male,Landing_Impulse,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_Impulse.png
+Squat Jump,Male,Landing_Impulse_Left,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_Impulse_Left.png
+Squat Jump,Male,Landing_Impulse_Right,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_Impulse_Right.png
+Squat Jump,Male,Landing_Net_Peak_Force_/_BM,LN,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Landing_Net_Peak_Force_BM.png
+Squat Jump,Male,Landing_RFD,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_RFD.png
+Squat Jump,Male,Landing_RFD_Left,BCT,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Landing_RFD_Left.png
+Squat Jump,Male,Landing_RFD_Right,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_RFD_Right.png
+Squat Jump,Male,Landing_RFD_50ms,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Landing_RFD_50ms.png
+Squat Jump,Male,Mean_Landing_Power,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Mean_Landing_Power.png
+Squat Jump,Male,Mean_Takeoff_Acceleration,GA,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Mean_Takeoff_Acceleration.png
+Squat Jump,Male,Movement_Start_to_Peak_Force,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Movement_Start_to_Peak_Force.png
+Squat Jump,Male,Movement_Start_to_Peak_Power,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Movement_Start_to_Peak_Power.png
+Squat Jump,Male,P1_Concentric_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P1_Concentric_Impulse_Left.png
+Squat Jump,Male,P1_Concentric_Impulse_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P1_Concentric_Impulse_Right.png
+Squat Jump,Male,P2_Concentric_Impulse,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse.png
+Squat Jump,Male,P2_Concentric_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse_Left.png
+Squat Jump,Male,P2_Concentric_Impulse_P1_Concentric_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse_P1_Concentric_Impulse_Left.png
+Squat Jump,Male,P2_Concentric_Impulse_P1_Concentric_Impulse_Right,BCPE,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse_P1_Concentric_Impulse_Right.png
+Squat Jump,Male,P2_Concentric_Impulse_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_P2_Concentric_Impulse_Right.png
+Squat Jump,Male,Peak_Landing_Acceleration,LN,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Acceleration.png
+Squat Jump,Male,Peak_Landing_Force,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Force.png
+Squat Jump,Male,Peak_Landing_Force_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Force_Left.png
+Squat Jump,Male,Peak_Landing_Force_Right,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Force_Right.png
+Squat Jump,Male,Peak_Landing_Force_/_BM,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Force_BM.png
+Squat Jump,Male,Peak_Landing_Power,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Landing_Power.png
+Squat Jump,Male,Peak_Net_Takeoff_Force_/_BM,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Net_Takeoff_Force_BM.png
+Squat Jump,Male,Peak_Power,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Power.png
+Squat Jump,Male,Peak_Power_/_BM,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Power_BM.png
+Squat Jump,Male,Peak_Takeoff_Acceleration,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Peak_Takeoff_Acceleration.png
+Squat Jump,Male,Positive_Impulse,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Impulse.png
+Squat Jump,Male,Positive_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Impulse_Left.png
+Squat Jump,Male,Positive_Impulse_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Impulse_Right.png
+Squat Jump,Male,Positive_Takeoff_Impulse,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Takeoff_Impulse.png
+Squat Jump,Male,Positive_Takeoff_Impulse_Left,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Takeoff_Impulse_Left.png
+Squat Jump,Male,Positive_Takeoff_Impulse_Right,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Positive_Takeoff_Impulse_Right.png
+Squat Jump,Male,RSI-modified,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_RSI_modified.png
+Squat Jump,Male,RSI-modified_Imp-Mom_,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_RSI_modified_Imp_Mom.png
+Squat Jump,Male,Start_of_Concentric_Phase,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Start_of_Concentric_Phase.png
+Squat Jump,Male,Start_of_Integration,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Start_of_Integration.png
+Squat Jump,Male,Start_of_Movement,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Start_of_Movement.png
+Squat Jump,Male,Start_of_Movement_Detection_Threshold,BCT,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Start_of_Movement_Detection_Threshold.png
+Squat Jump,Male,Takeoff_Peak_Force,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Takeoff_Peak_Force.png
+Squat Jump,Male,Takeoff_Peak_Force_Left,BCCG,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Takeoff_Peak_Force_Left.png
+Squat Jump,Male,Takeoff_Peak_Force_Right,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Takeoff_Peak_Force_Right.png
+Squat Jump,Male,Takeoff_Peak_Force_/_BM,BCPE,287,202,meets CLSI minimum,TRUE,Squat_Jump_Male_Takeoff_Peak_Force_BM.png
+Squat Jump,Male,Total_Work,BCCG,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Total_Work.png
+Squat Jump,Male,Velocity_at_Peak_Power,LN,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Velocity_at_Peak_Power.png
+Squat Jump,Male,Vertical_Velocity_at_Takeoff,NO,287,202,meets CLSI minimum,FALSE,Squat_Jump_Male_Vertical_Velocity_at_Takeoff.png
+SLLAH,Female,Drop_Landing,WEI,121,76,below CLSI minimum (indicative),FALSE,SLLAH_Female_Drop_Landing.png
+SLLAH,Female,Peak_Drop_Landing_Force,NO,121,76,below CLSI minimum (indicative),TRUE,SLLAH_Female_Peak_Drop_Landing_Force.png
+SLLAH,Female,Time_to_Stabilisation,LN,121,76,below CLSI minimum (indicative),TRUE,SLLAH_Female_Time_to_Stabilisation.png
+SLLAH,Male,Drop_Landing,WEI,284,207,meets CLSI minimum,FALSE,SLLAH_Male_Drop_Landing.png
+SLLAH,Male,Peak_Drop_Landing_Force,NO,284,207,meets CLSI minimum,TRUE,SLLAH_Male_Peak_Drop_Landing_Force.png
+SLLAH,Male,Time_to_Stabilisation,LN,284,207,meets CLSI minimum,TRUE,SLLAH_Male_Time_to_Stabilisation.png
+SLHAR,Female,Concentric_Impulse_/_BM,LN,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Concentric_Impulse_BM.png
+SLHAR,Female,Concentric_Duration,BCCG,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Concentric_Duration.png
+SLHAR,Female,Concentric_Impulse,LN,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Concentric_Impulse.png
+SLHAR,Female,Concentric_Impulse_Abs_/_BM,LN,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Concentric_Impulse_Abs_BM.png
+SLHAR,Female,Contact_Time,BCCG,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Contact_Time.png
+SLHAR,Female,Eccentric_Concentric_Duration,BCT,97,66,below CLSI minimum (indicative),FALSE,SLHAR_Female_Eccentric_Concentric_Duration.png
+SLHAR,Female,Eccentric_Duration,LN,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Eccentric_Duration.png
+SLHAR,Female,First_Landing,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_First_Landing.png
+SLHAR,Female,First_Takeoff,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_First_Takeoff.png
+SLHAR,Female,Peak_First_Landing_Force,BCCG,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Peak_First_Landing_Force.png
+SLHAR,Female,Peak_Takeoff_Force,NO,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Peak_Takeoff_Force.png
+SLHAR,Female,Second_Landing,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Second_Landing.png
+SLHAR,Female,Second_Takeoff,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Second_Takeoff.png
+SLHAR,Female,Start_of_First_Concentric_Phase,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Start_of_First_Concentric_Phase.png
+SLHAR,Female,Start_of_Movement,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Start_of_Movement.png
+SLHAR,Female,Start_of_Second_Concentric_Phase,WEI,97,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Start_of_Second_Concentric_Phase.png
+SLHAR,Female,Time_to_Stabilisation,BCPE,94,66,below CLSI minimum (indicative),TRUE,SLHAR_Female_Time_to_Stabilisation.png
+SLHAR,Male,Concentric_Impulse_/_BM,NO,206,153,meets CLSI minimum,FALSE,SLHAR_Male_Concentric_Impulse_BM.png
+SLHAR,Male,Concentric_Duration,LN,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Concentric_Duration.png
+SLHAR,Male,Concentric_Impulse,BCCG,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Concentric_Impulse.png
+SLHAR,Male,Concentric_Impulse_Abs_/_BM,BCT,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Concentric_Impulse_Abs_BM.png
+SLHAR,Male,Contact_Time,BCCG,210,156,meets CLSI minimum,TRUE,SLHAR_Male_Contact_Time.png
+SLHAR,Male,Eccentric_Concentric_Duration,BCT,210,156,meets CLSI minimum,TRUE,SLHAR_Male_Eccentric_Concentric_Duration.png
+SLHAR,Male,Eccentric_Duration,BCCG,210,156,meets CLSI minimum,TRUE,SLHAR_Male_Eccentric_Duration.png
+SLHAR,Male,First_Landing,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_First_Landing.png
+SLHAR,Male,First_Takeoff,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_First_Takeoff.png
+SLHAR,Male,Peak_First_Landing_Force,BCCG,210,156,meets CLSI minimum,TRUE,SLHAR_Male_Peak_First_Landing_Force.png
+SLHAR,Male,Peak_Takeoff_Force,BCCG,210,156,meets CLSI minimum,TRUE,SLHAR_Male_Peak_Takeoff_Force.png
+SLHAR,Male,Second_Landing,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Second_Landing.png
+SLHAR,Male,Second_Takeoff,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Second_Takeoff.png
+SLHAR,Male,Start_of_First_Concentric_Phase,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Start_of_First_Concentric_Phase.png
+SLHAR,Male,Start_of_Movement,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Start_of_Movement.png
+SLHAR,Male,Start_of_Second_Concentric_Phase,WEI,210,156,meets CLSI minimum,FALSE,SLHAR_Male_Start_of_Second_Concentric_Phase.png
+SLHAR,Male,Time_to_Stabilisation,LN,206,152,meets CLSI minimum,FALSE,SLHAR_Male_Time_to_Stabilisation.png
+SLDJ,Female,Concentric_Impulse_/_BM,WEI,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Concentric_Impulse_BM.png
+SLDJ,Female,Positive_Impulse_/_BM,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Positive_Impulse_BM.png
+SLDJ,Female,Positive_Takeoff_Impulse_/_BM,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Positive_Takeoff_Impulse_BM.png
+SLDJ,Female,Eccentric_Impulse_/_BM,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Eccentric_Impulse_BM.png
+SLDJ,Female,Active_Stiffness,BCPE,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Active_Stiffness.png
+SLDJ,Female,Active_Stiffness_Index,GA,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Active_Stiffness_Index.png
+SLDJ,Female,Coefficient_of_Restitution,BCT,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Coefficient_of_Restitution.png
+SLDJ,Female,Concentric_Duration,LN,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Duration.png
+SLDJ,Female,Concentric_Impulse,WEI,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Impulse.png
+SLDJ,Female,Concentric_Impulse_Abs_/_BM,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Impulse_Abs_BM.png
+SLDJ,Female,Concentric_Mean_Force,GA,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Concentric_Mean_Force.png
+SLDJ,Female,Concentric_Mean_Power,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Mean_Power.png
+SLDJ,Female,Concentric_Mean_Power_/_BM,BCT,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Concentric_Mean_Power_BM.png
+SLDJ,Female,Concentric_Mean_Velocity,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Mean_Velocity.png
+SLDJ,Female,Concentric_Peak_Velocity,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Concentric_Peak_Velocity.png
+SLDJ,Female,Contact_Time,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Contact_Time.png
+SLDJ,Female,Contact_Trough,NO,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Contact_Trough.png
+SLDJ,Female,Drop_Height,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Drop_Height.png
+SLDJ,Female,Drop_Landing,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Drop_Landing.png
+SLDJ,Female,Drop_Landing_RFD,BCT,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Drop_Landing_RFD.png
+SLDJ,Female,Eccentric_Concentric_Mean_Force_Ratio,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Eccentric_Concentric_Mean_Force_Ratio.png
+SLDJ,Female,Eccentric_Duration,BCCG,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Eccentric_Duration.png
+SLDJ,Female,Eccentric_Impulse,BCPE,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Eccentric_Impulse.png
+SLDJ,Female,Eccentric_Mean_Force,NO,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Eccentric_Mean_Force.png
+SLDJ,Female,Effective_Drop,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Effective_Drop.png
+SLDJ,Female,Flight_Time,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Flight_Time.png
+SLDJ,Female,Force_at_Zero_Velocity,NO,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Force_at_Zero_Velocity.png
+SLDJ,Female,Force_at_Zero_Velocity_/_BM,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Force_at_Zero_Velocity_BM.png
+SLDJ,Female,Jump_Height_FT_Relative_Landing_RFD,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Jump_Height_FT_Relative_Landing_RFD.png
+SLDJ,Female,Jump_Height_FT_Relative_Peak_Landing_Force,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Jump_Height_FT_Relative_Peak_Landing_Force.png
+SLDJ,Female,Jump_Height_Flight_Time_,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Jump_Height_Flight_Time.png
+SLDJ,Female,Jump_Height_Imp-Dis_,WEI,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Jump_Height_Imp_Dis.png
+SLDJ,Female,Jump_Height_Imp-Mom_,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Jump_Height_Imp_Mom.png
+SLDJ,Female,Landing_Net_Peak_Force_/_BM,LN,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Landing_Net_Peak_Force_BM.png
+SLDJ,Female,Landing_RFD,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Landing_RFD.png
+SLDJ,Female,Mean_Landing_Power,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Mean_Landing_Power.png
+SLDJ,Female,Movement_Start_to_Peak_Power,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Movement_Start_to_Peak_Power.png
+SLDJ,Female,Passive_Stiffness,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Passive_Stiffness.png
+SLDJ,Female,Passive_Stiffness_Index,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Passive_Stiffness_Index.png
+SLDJ,Female,Peak_Drive-Off_Force,BCCG,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Peak_Drive_Off_Force.png
+SLDJ,Female,Peak_Drop_Landing_Force,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Peak_Drop_Landing_Force.png
+SLDJ,Female,Peak_Impact_Force,BCCG,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Peak_Impact_Force.png
+SLDJ,Female,Peak_Landing_Acceleration,LN,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Peak_Landing_Acceleration.png
+SLDJ,Female,Peak_Landing_Force,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Peak_Landing_Force.png
+SLDJ,Female,Peak_Landing_Power,BCCG,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Peak_Landing_Power.png
+SLDJ,Female,Peak_Power,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Peak_Power.png
+SLDJ,Female,Peak_Power_/_BM,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Peak_Power_BM.png
+SLDJ,Female,Peak_Takeoff_Acceleration,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Peak_Takeoff_Acceleration.png
+SLDJ,Female,Positive_Impulse,GA,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Positive_Impulse.png
+SLDJ,Female,Positive_Takeoff_Impulse,NO,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Positive_Takeoff_Impulse.png
+SLDJ,Female,RSI_Flight_Time/Contact_Time_,GA,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_RSI_Flight_Time_Contact_Time.png
+SLDJ,Female,RSI_JH_Flight_Time_/Contact_Time_,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_RSI_JH_Flight_Time_Contact_Time.png
+SLDJ,Female,Start_of_Concentric_Phase,LN,93,59,below CLSI minimum (indicative),FALSE,SLDJ_Female_Start_of_Concentric_Phase.png
+SLDJ,Female,Vertical_Velocity_at_Takeoff,BCT,93,59,below CLSI minimum (indicative),TRUE,SLDJ_Female_Vertical_Velocity_at_Takeoff.png
+SLDJ,Male,Concentric_Impulse_/_BM,BCPE,196,141,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Impulse_BM.png
+SLDJ,Male,Positive_Impulse_/_BM,BCCG,196,141,meets CLSI minimum,FALSE,SLDJ_Male_Positive_Impulse_BM.png
+SLDJ,Male,Positive_Takeoff_Impulse_/_BM,BCPE,196,141,meets CLSI minimum,TRUE,SLDJ_Male_Positive_Takeoff_Impulse_BM.png
+SLDJ,Male,Eccentric_Impulse_/_BM,BCPE,196,141,meets CLSI minimum,TRUE,SLDJ_Male_Eccentric_Impulse_BM.png
+SLDJ,Male,Active_Stiffness,BCCG,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Active_Stiffness.png
+SLDJ,Male,Active_Stiffness_Index,WEI,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Active_Stiffness_Index.png
+SLDJ,Male,Coefficient_of_Restitution,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Coefficient_of_Restitution.png
+SLDJ,Male,Concentric_Duration,LN,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Duration.png
+SLDJ,Male,Concentric_Impulse,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Impulse.png
+SLDJ,Male,Concentric_Impulse_Abs_/_BM,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Impulse_Abs_BM.png
+SLDJ,Male,Concentric_Mean_Force,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Mean_Force.png
+SLDJ,Male,Concentric_Mean_Power,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Mean_Power.png
+SLDJ,Male,Concentric_Mean_Power_/_BM,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Concentric_Mean_Power_BM.png
+SLDJ,Male,Contact_Time,BCPE,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Contact_Time.png
+SLDJ,Male,Contact_Trough,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Contact_Trough.png
+SLDJ,Male,Drop_Height,BCT,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Drop_Height.png
+SLDJ,Male,Drop_Landing,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Drop_Landing.png
+SLDJ,Male,Drop_Landing_RFD,BCPE,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Drop_Landing_RFD.png
+SLDJ,Male,Eccentric_Concentric_Mean_Force_Ratio,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Eccentric_Concentric_Mean_Force_Ratio.png
+SLDJ,Male,Eccentric_Duration,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Eccentric_Duration.png
+SLDJ,Male,Eccentric_Impulse,BCCG,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Eccentric_Impulse.png
+SLDJ,Male,Eccentric_Mean_Force,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Eccentric_Mean_Force.png
+SLDJ,Male,Effective_Drop,BCT,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Effective_Drop.png
+SLDJ,Male,Flight_Time,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Flight_Time.png
+SLDJ,Male,Force_at_Zero_Velocity,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Force_at_Zero_Velocity.png
+SLDJ,Male,Force_at_Zero_Velocity_/_BM,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Force_at_Zero_Velocity_BM.png
+SLDJ,Male,Jump_Height_FT_Relative_Landing_RFD,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Jump_Height_FT_Relative_Landing_RFD.png
+SLDJ,Male,Jump_Height_FT_Relative_Peak_Landing_Force,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Jump_Height_FT_Relative_Peak_Landing_Force.png
+SLDJ,Male,Jump_Height_Flight_Time_,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Jump_Height_Flight_Time.png
+SLDJ,Male,Jump_Height_Imp-Dis_,BCT,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Jump_Height_Imp_Dis.png
+SLDJ,Male,Jump_Height_Imp-Mom_,BCT,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Jump_Height_Imp_Mom.png
+SLDJ,Male,Landing_Net_Peak_Force_/_BM,GA,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Landing_Net_Peak_Force_BM.png
+SLDJ,Male,Landing_RFD,LN,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Landing_RFD.png
+SLDJ,Male,Mean_Landing_Power,BCCG,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Mean_Landing_Power.png
+SLDJ,Male,Movement_Start_to_Peak_Power,BCPE,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Movement_Start_to_Peak_Power.png
+SLDJ,Male,Passive_Stiffness,GA,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Passive_Stiffness.png
+SLDJ,Male,Passive_Stiffness_Index,WEI,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Passive_Stiffness_Index.png
+SLDJ,Male,Peak_Drive-Off_Force,BCCG,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Peak_Drive_Off_Force.png
+SLDJ,Male,Peak_Drop_Landing_Force,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Peak_Drop_Landing_Force.png
+SLDJ,Male,Peak_Impact_Force,NO,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Peak_Impact_Force.png
+SLDJ,Male,Peak_Landing_Acceleration,GA,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Peak_Landing_Acceleration.png
+SLDJ,Male,Peak_Landing_Force,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Peak_Landing_Force.png
+SLDJ,Male,Peak_Landing_Power,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Peak_Landing_Power.png
+SLDJ,Male,Peak_Power,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Peak_Power.png
+SLDJ,Male,Peak_Power_/_BM,NO,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Peak_Power_BM.png
+SLDJ,Male,Positive_Impulse,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Positive_Impulse.png
+SLDJ,Male,Positive_Takeoff_Impulse,BCCG,200,144,meets CLSI minimum,TRUE,SLDJ_Male_Positive_Takeoff_Impulse.png
+SLDJ,Male,RSI_Flight_Time/Contact_Time_,GA,200,144,meets CLSI minimum,TRUE,SLDJ_Male_RSI_Flight_Time_Contact_Time.png
+SLDJ,Male,RSI_JH_Flight_Time_/Contact_Time_,LN,200,144,meets CLSI minimum,FALSE,SLDJ_Male_RSI_JH_Flight_Time_Contact_Time.png
+SLDJ,Male,Start_of_Concentric_Phase,BCT,200,144,meets CLSI minimum,FALSE,SLDJ_Male_Start_of_Concentric_Phase.png

@@ -1,0 +1,15 @@
+test_type,gender,n_tests,n_athletes,n_sports,min_age,max_age,mean_age,expected_se_z_p3
+CMJ,Female,191,120,11,8.6,58.9,16,0.152
+CMJ,Male,576,410,13,7.9,57.6,19.3,0.082
+Drop Jump,Female,151,90,9,8.6,58.9,15.5,0.175
+Drop Jump,Male,437,287,12,7.9,53.5,17,0.098
+Single-Leg Jump,Female,135,82,8,8.6,30.3,14.5,0.184
+Single-Leg Jump,Male,390,256,11,9.1,50,16.5,0.104
+Squat Jump,Female,84,61,10,8.6,58.9,16.6,0.213
+Squat Jump,Male,287,202,11,7.9,56,16.3,0.117
+SLLAH,Female,121,76,8,8.6,33.3,14.9,0.191
+SLLAH,Male,284,207,11,9.1,50,17.9,0.116
+SLHAR,Female,97,66,7,9.5,58.9,16,0.205
+SLHAR,Male,210,156,8,8.8,53.5,19.3,0.133
+SLDJ,Female,93,59,7,8.6,24.4,14.8,0.217
+SLDJ,Male,200,144,10,8.8,50,19.2,0.139

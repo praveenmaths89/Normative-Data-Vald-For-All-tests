@@ -1,0 +1,561 @@
+figure,construct,y_label,gender,age_group,age,centile,empirical,n,fitted
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P3,10.169159,20,13.306915715532588
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P10,14.07583,20,15.990257876843256
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P25,17.02665,20,18.441667058199002
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P50,19.46705,20,21.098874417777697
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P75,25.10355,20,23.995471824141312
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P90,28.8251,20,27.17487561375789
+3,CMJ jump height,Jump height (cm),Female,1,10.3,P97,29.58289,20,31.404279865716884
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P3,13.318103999999998,19,13.219795596469686
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P10,14.55368,19,16.0327243333085
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P25,16.4745,19,18.615895888662095
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P50,20.638,19,21.42769085329611
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P75,24.66575,19,24.504447322201603
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P90,27.38588,19,27.893374949294348
+3,CMJ jump height,Jump height (cm),Female,2,12.2,P97,30.319380000000006,19,32.41750054821876
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P3,15.003714000000002,19,12.991400699171724
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P10,18.5517,19,16.07612503004769
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P25,21.5241,19,18.941053128936005
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P50,25.6788,19,22.087872052290955
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P75,26.7165,19,25.55931323486754
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P90,27.655279999999998,19,29.411421792320017
+3,CMJ jump height,Jump height (cm),Female,8,16.5,P97,30.5345,19,34.592614963845435
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P3,14.657030000000002,19,13.042234525418612
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P10,17.86276,19,16.072121155790814
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P25,19.3824,19,18.879584864308846
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P50,21.0887,19,21.957572837720214
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P75,25.26375,19,25.347451603043407
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P90,28.198479999999996,19,29.103380306379005
+3,CMJ jump height,Jump height (cm),Female,7,15.6,P97,45.64234400000003,19,34.14751995378789
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P3,16.503500000000003,19,12.885648441947172
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P10,18.9839,19,16.077317946361337
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P25,21.63525,19,19.055261003112822
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P50,23.464,19,22.338217505689624
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P75,24.392000000000003,19,25.97170025164637
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P90,25.86872,19,30.01559579037615
+3,CMJ jump height,Jump height (cm),Female,9,18.3,P97,36.79567200000002,19,35.47101362429463
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P3,11.762304,19,12.48026294633872
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P10,13.56406,19,16.022636083943983
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P25,18.427799999999998,19,19.380706367365224
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P50,23.6321,19,23.129283778058813
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P75,26.231949999999998,19,27.324265360385027
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P90,36.82734,19,32.03984484958645
+3,CMJ jump height,Jump height (cm),Female,10,24.6,P97,37.53997,19,38.46511457541254
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P3,14.47027,19,13.170183003477058
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P10,17.3981,19,16.048705103993285
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P25,21.166449999999998,19,18.699187190733884
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P50,21.9181,19,21.59045992589423
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P75,25.5395,19,24.760322142480742
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P90,26.631159999999994,19,28.258002166729536
+3,CMJ jump height,Jump height (cm),Female,3,13.2,P97,29.237906000000002,19,32.935727085038245
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P3,13.580144,19,13.102328343803357
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P10,15.876299999999999,19,16.063822374974894
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P25,18.87415,19,18.800063676100873
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P50,21.5954,19,21.79310174970363
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P75,26.210949999999997,19,25.08265585163089
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P90,29.952599999999997,19,28.720608559158073
+3,CMJ jump height,Jump height (cm),Female,5,14.5,P97,30.435596,19,33.59707000730749
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P3,16.733296,19,13.069838093871036
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P10,18.31048,19,16.068831423651066
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P25,19.2915,19,18.84406301563834
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P50,21.6808,19,21.8835572403537
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P75,24.3747,19,25.227929138017984
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P90,26.50448,19,28.930299324758632
+3,CMJ jump height,Jump height (cm),Female,6,15.1,P97,28.673098,19,33.89825708815881
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P3,15.596994000000002,19,13.123587847406277
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P10,16.59008,19,16.059811308344706
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P25,18.6101,19,18.76985912380543
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P50,19.3302,19,21.731754636188672
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P75,21.7252,19,24.984623350159122
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P90,24.108919999999998,19,28.57952720496016
+3,CMJ jump height,Jump height (cm),Female,4,14.1,P97,28.566134000000005,19,33.394924110706434
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P3,12.659206999999999,58,12.648867549672604
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P10,16.27309,58,16.170700366662953
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P25,18.523200000000003,58,19.153826664167497
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P50,23.35155,58,22.193944721651228
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P75,25.154200000000003,58,25.371349699210143
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P90,27.450650000000003,58,28.78684190866232
+3,CMJ jump height,Jump height (cm),Male,2,12.3,P97,29.371515000000002,58,33.294261872068766
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P3,15.636400000000002,58,13.74395522352044
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P10,18.75431,58,17.504198905042244
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P25,20.60085,58,20.685496000777015
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P50,23.8163,58,23.925276626281065
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P75,27.602475,58,27.309544008598365
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P90,29.76348,58,30.945790199034292
+3,CMJ jump height,Jump height (cm),Male,3,13.05,P97,36.726062,58,35.74252708498684
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P3,12.200539999999998,57,11.98642960382
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P10,13.65612,57,16.088278713316022
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P25,17.1031,57,19.618368403729857
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P50,22.1217,57,23.248735849163253
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P75,28.4601,57,27.068487813526456
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P90,32.97922,57,31.196683288997587
+3,CMJ jump height,Jump height (cm),Male,10,42.3,P97,35.361884,57,36.67218121947539
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P3,23.844164,57,21.87421072497642
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P10,27.411800000000003,57,27.22793706082821
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P25,31.6527,57,31.725732999162677
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P50,36.8573,57,36.286619746921865
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P75,40.7695,57,41.035210732385224
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P90,44.538219999999995,57,46.12335016361662
+3,CMJ jump height,Jump height (cm),Male,8,21.6,P97,48.687052,57,52.817727231745174
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P3,19.549484,57,20.975679043598138
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P10,25.486199999999997,57,26.15291947471996
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P25,32.6615,57,30.504622290613703
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P50,36.1591,57,34.918743013159684
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P75,38.5965,57,39.51564518100584
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P90,41.971599999999995,57,44.44225538144161
+3,CMJ jump height,Jump height (cm),Male,7,19.4,P97,50.420884,57,50.925384770290876
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P3,10.371426,58,10.743327559345603
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P10,13.52661,58,13.851309726737552
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P25,16.26105,58,16.490930059417263
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P50,18.7989,58,19.185230033872262
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P75,21.169050000000002,58,22.004548761341084
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P90,24.47207,58,25.038078780570178
+3,CMJ jump height,Jump height (cm),Male,1,10.95,P97,25.577243,58,29.04511149401432
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P3,22.541174,58,18.700937472014534
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P10,23.63522,58,23.475376589824716
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P25,27.336275,58,27.49676129934579
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P50,31.0798,58,31.5810134781677
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P75,35.641000000000005,58,35.838583152825485
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P90,41.12836,58,40.40529083608077
+3,CMJ jump height,Jump height (cm),Male,6,16.8,P97,47.807317999999995,58,46.41957092783158
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P3,16.469871,58,16.959745146088117
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P10,20.2517,58,21.39798603803723
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P25,23.629575000000003,58,25.142006358050303
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P50,28.23425,58,28.94817180770036
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P75,33.42815,58,32.918758556863885
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P90,37.40856,58,37.18024391038523
+3,CMJ jump height,Jump height (cm),Male,5,15.350000000000001,P97,41.012406999999996,58,42.79582387795876
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P3,16.243320999999998,58,15.258330757788904
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P10,18.62883,58,19.343777551868186
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P25,23.598475,58,22.7952789586818
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P50,27.3721,58,26.307214341610194
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P75,31.146075,58,29.973375064227504
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P90,34.65916,58,33.910372739425426
+3,CMJ jump height,Jump height (cm),Male,4,14.1,P97,36.306303,58,39.101175171373384
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P3,21.280071999999997,57,20.820480194618288
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P10,25.607620000000004,57,26.184982857889025
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P25,31.0718,57,30.705941314680082
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P50,35.4911,57,35.29918542510996
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P75,38.3564,57,40.08864070297018
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P90,43.66096,57,45.227012439389824
+3,CMJ jump height,Jump height (cm),Male,9,26.5,P97,48.210980000000006,57,51.99562533210602
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P3,0.569935,16,0.4601130186925249
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P10,0.609,16,0.6053923735394704
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P25,0.6804749999999999,16,0.7994006608351019
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P50,0.9970000000000001,16,1.0886833577335746
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P75,1.4289,16,1.48265007958323
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P90,1.7454,16,1.9577905259633661
+4,Drop-jump RSI,Reactive strength index,Female,1,10.3,P97,2.213239999999999,16,2.5759572219322333
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P3,0.42431399999999997,15,0.5241736210773689
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P10,0.5378000000000001,15,0.674461372336778
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P25,0.79785,15,0.870698266944402
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P50,0.9853,15,1.1563715728040371
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P75,1.7154,15,1.5357733731134997
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P90,1.9719200000000001,15,1.982612006016532
+4,Drop-jump RSI,Reactive strength index,Female,2,12.2,P97,2.10483,15,2.551054003138991
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P3,0.973122,15,0.6429587107731225
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P10,1.1370600000000002,15,0.7997657546690977
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P25,1.4029500000000001,15,0.9976526163223912
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P50,1.5644,15,1.2754419428094033
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P75,1.73725,15,1.6305797457576559
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P90,1.77278,15,2.0340357660731447
+4,Drop-jump RSI,Reactive strength index,Female,8,15.8,P97,1.997734,15,2.5301036010871436
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P3,0.9024099999999999,15,0.679673661248882
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P10,1.02018,15,0.83747263210146206
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P25,1.16185,15,1.0347227593151052
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P50,1.3439,15,1.308819550225439
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P75,1.6709,15,1.6555242451477343
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P90,2.3053999999999997,15,2.0454502623612716
+4,Drop-jump RSI,Reactive strength index,Female,9,17,P97,2.531448,15,2.5203398523707876
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P3,0.76977,15,0.8094888919541936
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P10,0.88248,15,0.9649074287374604
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P25,0.98045,15,1.1528047286344518
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P50,1.3176,15,1.4047804005358753
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P75,1.60155,15,1.7118319561954984
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P90,1.9836,15,2.0451785476580415
+4,Drop-jump RSI,Reactive strength index,Female,10,22.1,P97,2.13443,15,2.4378444143510283
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P3,0.614174,15,0.5545060723319889
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P10,0.66142,15,0.7068405377041004
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P25,0.88425,15,0.9038829602237238
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P50,1.2027,15,1.1878578617691788
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P75,1.59335,15,1.561049783942826
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P90,1.90774,15,1.9962158711920472
+4,Drop-jump RSI,Reactive strength index,Female,3,13.1,P97,1.957726,15,2.5446183011717505
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P3,0.724114,15,0.5945208279326923
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P10,0.8502200000000001,15,0.7491889573774573
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P25,0.97445,15,0.9469480232687864
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P50,1.2783,15,1.2284595535687608
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P75,1.7167,15,1.5936596705118258
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P90,1.96418,15,2.0143287749955925
+4,Drop-jump RSI,Reactive strength index,Female,5,14.3,P97,2.4165360000000002,15,2.5383683865238953
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P3,0.9132300000000001,15,0.6141663715028054
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P10,0.96682,15,0.7698021393464236
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P25,1.10095,15,0.9677256536857685
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P50,1.2162,15,1.2478518508811347
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P75,1.67915,15,1.6090657882394974
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P90,2.12294,15,2.02277203733093
+4,Drop-jump RSI,Reactive strength index,Female,6,14.9,P97,2.34719,15,2.5353622633836457
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P3,0.651866,15,0.6238638699097808
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P10,0.8292600000000001,15,0.7799286587624038
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P25,1.06225,15,0.9778793214080652
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P50,1.4182,15,1.2572636233619288
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P75,1.7271,15,1.6164692145786166
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P90,1.86554,15,2.026738985508559
+4,Drop-jump RSI,Reactive strength index,Female,7,15.2,P97,2.162648,15,2.5337447716883457
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P3,0.6008100000000001,15,0.5845926838835475
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P10,0.7222200000000001,15,0.7387249223232273
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P25,0.7701,15,0.9363502538118551
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P50,0.9778,15,1.2185110117693763
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P75,1.1512,15,1.5856983855760987
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P90,1.3946799999999997,15,2.0099079385784844
+4,Drop-jump RSI,Reactive strength index,Female,4,14,P97,2.139684,15,2.539835216444479
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P3,0.675478,44,0.580511900251969
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P10,0.82054,44,0.7130374913422018
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P25,0.926975,44,0.8781706844941326
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P50,1.1952500000000001,44,1.106862979217707
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P75,1.622725,44,1.3951110830674553
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P90,1.8637700000000001,44,1.7182065033586351
+4,Drop-jump RSI,Reactive strength index,Male,3,12.7,P97,2.1762360000000003,44,2.1104574328810966
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P3,1.1574460000000002,43,0.8698368436701356
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P10,1.27914,43,1.0609473396591385
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P25,1.3614000000000002,43,1.2974046495155152
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P50,1.6557,43,1.622418074202765
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P75,2.09,43,2.02885075869179
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P90,2.443180000000001,43,2.481028331100294
+4,Drop-jump RSI,Reactive strength index,Male,9,23.3,P97,2.7254680000000002,43,3.0261311953555525
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P3,0.592487,44,0.5523665852011008
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P10,0.64076,44,0.6788491467281634
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P25,0.769925,44,0.8365418604465024
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P50,0.96,44,1.055061957305355
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P75,1.3628750000000003,44,1.3306635165380274
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P90,1.6323500000000004,44,1.6397689223269447
+4,Drop-jump RSI,Reactive strength index,Male,2,12,P97,2.096016,44,2.015248140594418
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P3,0.6821579999999999,43,0.7957076332067956
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P10,0.8940600000000001,43,0.9662437269723515
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P25,1.1375000000000002,43,1.17630610521172
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P50,1.3661,43,1.4636706152309393
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P75,1.63565,43,1.8212365475268226
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P90,2.4847,43,2.217175242734402
+4,Drop-jump RSI,Reactive strength index,Male,10,31.9,P97,2.7660980000000004,43,2.6923603349846816
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P3,0.503362,44,0.5080022266776179
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P10,0.56259,44,0.6249025084601383
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P25,0.7357750000000001,44,0.7707839690180126
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P50,0.91295,44,0.9731371660532147
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P75,1.204,44,1.2286139593180243
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P90,1.34501,44,1.5154298968772493
+4,Drop-jump RSI,Reactive strength index,Male,1,10.9,P97,1.563613,44,1.8641570729867145
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P3,0.7481340000000001,44,0.727332861506307
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P10,0.88511,44,0.8908522582844219
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P25,1.0635750000000002,44,1.094025531026809
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P50,1.3282500000000002,44,1.3745461423267562
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P75,1.8132000000000001,44,1.7269954345691296
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P90,2.09861,44,2.1208646886340903
+4,Drop-jump RSI,Reactive strength index,Male,7,16.55,P97,2.3504220000000005,44,2.5976787209537937
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P3,0.944442,43,0.8180072962081808
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P10,1.0146199999999999,43,0.9999205920008416
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P25,1.2288000000000001,43,1.2254959119564113
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P50,1.5693,43,1.536282491078683
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P75,2.0700000000000003,43,1.9258847535664976
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P90,2.4465400000000006,43,2.3603513231708075
+4,Drop-jump RSI,Reactive strength index,Male,8,19.6,P97,2.626998,43,2.8852601967431197
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P3,0.639909,44,0.6379212581370209
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P10,0.76788,44,0.7826798119265259
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P25,1.0258,44,0.9628534744881014
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P50,1.2258499999999999,44,1.2120768261036077
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P75,1.5134249999999998,44,1.5258087251110088
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P90,2.03473,44,1.87705139444086
+4,Drop-jump RSI,Reactive strength index,Male,5,14.149999999999999,P97,2.2065210000000004,44,2.3029961984145646
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P3,0.6847449999999999,44,0.6762953294854082
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P10,0.8029299999999999,44,0.8291541997501064
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P25,0.964225,44,1.019269626436597
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P50,1.12765,44,1.2820381207906868
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P75,1.511225,44,1.612548535274887
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P90,1.95992,44,1.9822871833199138
+4,Drop-jump RSI,Reactive strength index,Male,6,15.149999999999999,P97,2.174917,44,2.4303313530364674
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P3,0.7167579999999999,44,0.6084272854126458
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P10,0.77396,44,0.7469174021687451
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P25,0.88365,44,0.919387739415949
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P50,1.1798,44,1.158101138741923
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P75,1.45165,44,1.458795011131375
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P90,1.88952,44,1.7956446638691816
+4,Drop-jump RSI,Reactive strength index,Male,4,13.4,P97,2.171021,44,2.2043690013765818
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P3,9.990211,14,12.508659688672376
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P10,15.33457,14,16.468686792616776
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P25,18.3449,14,19.060254004845625
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P50,20.8747,14,21.20538364770882
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P75,22.1894,14,23.283384726515965
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P90,23.86135,14,25.6647137788577
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,1,9.75,P97,24.463987,14,29.320762967238473
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P3,16.325215999999998,13,13.9372489839822
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P10,18.45028,13,18.76366564167312
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P25,22.9222,13,21.975129858795924
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P50,25.621,13,24.642929012715904
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P75,26.9307,13,27.22596118793109
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P90,28.78624,13,30.18056243850014
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,10,20.7,P97,32.25054,13,34.705112067112445
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P3,19.233487999999998,14,12.990390552898258
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P10,20.58509,14,17.2247048729534
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P25,21.988374999999998,14,20.01001505231864
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P50,24.58125,14,22.31797832648341
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P75,27.22535,14,24.553302204412194
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P90,27.36849,14,27.11337837705799
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,3,12.850000000000001,P97,27.579213,14,31.04060499382086
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P3,5.197935000000001,14,13.19000432954386
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P10,13.625349999999997,14,17.542996965766182
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P25,20.2572,14,20.412840346885467
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P50,22.16345,14,22.791995532949322
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P75,24.287775,14,25.096104525442122
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P90,25.761990000000004,14,27.734284044330817
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,5,14.3,P97,30.743065,14,31.779891210604717
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P3,17.843328,13,13.242706037393052
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P10,18.847340000000003,13,17.62755041191123
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P25,21.4872,13,20.520155288859513
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P50,21.8758,13,22.918495074847446
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P75,26.1905,13,25.241140534956042
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P90,27.11316,13,27.900362690221318
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,6,14.7,P97,28.740080000000003,13,31.977852792415046
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P3,13.085992000000001,13,13.2944638825053
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P10,14.924860000000002,13,17.710805265726478
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P25,19.931,13,20.62594913950183
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P50,22.3148,13,23.043292487879704
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P75,23.8692,13,25.38429971173198
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P90,24.1618,13,28.064364137524773
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,7,15.1,P97,25.06926,13,32.173428946862295
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P3,18.46578,13,13.456592707378407
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P10,20.662200000000002,13,17.973009548638313
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P25,21.8042,13,20.959972641211476
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P50,23.3854,13,23.437913231839584
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P75,26.4853,13,25.837472805502355
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P90,31.849400000000003,13,28.583986057988852
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,9,16.4,P97,37.063316,13,32.79368600113669
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P3,12.606847999999998,13,13.345315115472376
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P10,18.96994,13,17.79281250386005
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P25,22.3258,13,20.73028180715357
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P50,23.212,13,23.166455054590028
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P75,25.3205,13,25.525656473229784
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P90,26.21022,13,28.226370972944384
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,8,15.5,P97,27.723992000000003,13,32.36671478916528
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P3,12.43793,14,12.859003726717242
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P10,15.65529,14,17.01685002349393
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P25,18.450325,14,19.747920392791425
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P50,20.245350000000002,14,22.010251020634037
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P75,22.218625,14,24.201486042529865
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P90,24.2271,14,26.711485255029352
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,2,11.95,P97,25.893971999999998,14,30.56277580544716
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P3,19.286383,14,13.129536522292863
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P10,19.449840000000002,14,17.446253767703357
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P25,21.274875,14,20.29021271857538
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P50,23.73125,14,22.647559104240724
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P75,25.8532,14,24.930596330877286
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P90,31.155900000000006,14,27.54485260177021
+5,Single-leg peak power,Peak power (W·kg⁻¹),Female,4,13.850000000000001,P97,34.783351999999994,14,31.5542064920755
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P3,13.3505,39,13.995870656063815
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P10,15.3509,39,17.62135699527311
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P25,19.9662,39,20.44311709978758
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P50,23.5402,39,23.126210697180433
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P75,26.458350000000003,39,25.776700982604588
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P90,29.26524,39,28.5014707934386
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,3,12.6,P97,30.510186,39,31.952552967971883
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P3,14.993836,39,14.520274049235521
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P10,17.50206,39,18.24516517723777
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P25,22.148,39,21.1432593551899
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P50,23.466,39,23.898838763819285
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P75,25.6139,39,26.62103801903914
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P90,27.393840000000004,39,29.419675385548924
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,4,13.1,P97,32.080991999999995,39,32.96451896992989
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P3,18.052618000000002,39,19.863247756211827
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P10,19.81374,39,23.779440613091634
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P25,26.187849999999997,39,26.807277259301205
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P50,30.1842,39,29.6859540160534
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P75,32.99875,39,32.5333397088058
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P90,34.902640000000005,39,35.46503693791162
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,10,30.9,P97,38.804132,39,39.18422703048556
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P3,16.786828,39,18.7517011741256
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P10,22.880760000000002,39,23.11577979870307
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P25,26.59525,39,26.500925435975898
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P50,29.8452,39,29.718926513948546
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P75,32.8163,39,32.8992819615878
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P90,35.57714,39,36.17071096783786
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,8,18.7,P97,37.974791999999994,39,40.31679984805366
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P3,19.31316,39,17.102406410653334
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P10,21.38776,39,21.26403872109792
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P25,24.701900000000002,39,24.49624456759546
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P50,28.1123,39,27.569060691369124
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P75,32.47280000000001,39,30.605320963024237
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P90,35.479,39,33.727748857084094
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,7,16,P97,37.853884,39,37.68395237866944
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P3,16.339098,39,15.313474069827478
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P10,19.15836,39,19.182738320003452
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P25,23.454500000000003,39,22.19155012883637
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P50,25.568,39,25.052261224118944
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P75,30.95615,39,27.878490947044916
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P90,32.71506,39,30.784321832413752
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,5,13.9,P97,35.38109,39,34.46527005302891
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P3,17.845644,39,15.869293381890637
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P10,20.716900000000003,39,19.834901555474474
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P25,23.55125,39,22.91747725039184
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P50,25.181,39,25.848227689884013
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P75,28.30325,39,28.743784517995667
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P90,32.32586,39,31.72107670958117
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,6,14.5,P97,36.836879999999994,39,35.49279503396287
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P3,10.500322,39,13.227132986773263
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P10,16.796499999999998,39,16.701756240598765
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P25,18.2549,39,19.407534784377763
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P50,21.9603,39,21.980489295634676
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P75,23.6755,39,24.522042789791794
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P90,25.22476,39,27.134623903058472
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,2,11.9,P97,27.788656,39,30.44333937906154
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P3,23.687261999999997,39,20.037671764369552
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P10,26.052839999999996,39,24.442751168695388
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P25,28.34935,39,27.855054051303924
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P50,30.8952,39,31.098811263134255
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P75,33.3516,39,34.30549794064054
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P90,35.691559999999996,39,37.605076773120174
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,9,22.5,P97,40.111524,39,41.788258611838664
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P3,14.205309999999999,39,12.063290570062751
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P10,16.11924,39,15.298744199295824
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P25,17.838749999999997,39,17.82036991571625
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P50,19.8865,39,20.218436020045818
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P75,21.608249999999998,39,22.58705439179615
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P90,24.456960000000002,39,25.021593834422067
+5,Single-leg peak power,Peak power (W·kg⁻¹),Male,1,10.9,P97,25.894731999999998,39,28.104450214315317
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P3,1186.049532,10,856.3718172104378
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P10,1246.82034,10,1087.6814357640937
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P25,1259.0766999999998,10,1322.0095151757857
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P50,1352.4279000000001,10,1582.3650238739915
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P75,1509.617225,10,1842.7205325721973
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P90,1760.5323799999999,10,2077.0486119838893
+6,SLDJ peak landing force,Peak landing force (N),Female,1,11.4,P97,1910.4231140000002,10,2308.358230537545
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P3,1325.418628,9,1229.284321070503
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P10,1404.6528600000001,9,1413.4020714202834
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P25,1543.9112,9,1599.9224552021515
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P50,1624.4084,9,1807.1601431652516
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P75,1731.4761,9,2014.3978311283518
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P90,1916.1425599999998,9,2200.91821491022
+6,SLDJ peak landing force,Peak landing force (N),Female,10,20.2,P97,2069.5964480000002,9,2385.03596526
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P3,1131.206195,10,928.4729284669509
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P10,1177.8000499999998,10,1150.1550140568902
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P25,1265.988575,10,1374.7299265965476
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P50,1578.86125,10,1624.2489588094672
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P75,1803.18405,10,1873.767991022387
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P90,1889.4883300000001,10,2098.3429035620443
+6,SLDJ peak landing force,Peak landing force (N),Female,2,12.850000000000001,P97,2150.478619,10,2320.0249891519834
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P3,780.738992,9,1013.1367838939144
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P10,1032.26344,9,1223.819212637826
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P25,1257.9877,9,1437.2509289756388
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P50,1439.1591,9,1674.3890612002212
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P75,1882.9005,9,1911.5271934248037
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P90,2173.89698,9,2124.9589097626163
+6,SLDJ peak landing force,Peak landing force (N),Female,5,14.7,P97,2253.948644,9,2335.641338506528
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P3,1439.074528,9,1034.8060676912419
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P10,1491.77036,9,1242.726573572658
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P25,1592.3086,9,1453.360325502857
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P50,1699.3229,9,1687.389716135341
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P75,2028.6671,9,1921.4191067678248
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P90,2090.3914,9,2132.0528586980236
+6,SLDJ peak landing force,Peak landing force (N),Female,7,15.2,P97,2159.2546,9,2339.97336457944
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P3,1349.994876,9,1051.8058342337804
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P10,1361.8402199999998,9,1257.5748829572415
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P25,1551.0154,9,1466.0291024196056
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P50,1819.9527,9,1697.6368742439122
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P75,1878.8697,9,1929.2446460682188
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P90,1992.2843799999996,9,2137.698865530583
+6,SLDJ peak landing force,Peak landing force (N),Female,8,15.6,P97,2213.6296439999996,9,2343.467914254044
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P3,1277.0106919999998,9,995.4498290614255
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P10,1312.16374,9,1208.4027638981645
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P25,1567.5353,9,1424.1346151605496
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P50,1795.7041,9,1663.8283642786137
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P75,1940.8193,9,1903.5221133966777
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P90,2074.54794,9,2119.2539646590626
+6,SLDJ peak landing force,Peak landing force (N),Female,4,14.3,P97,2118.1272519999998,9,2332.2068994958017
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P3,1335.293936,9,1026.1954817744258
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P10,1556.25252,9,1235.2108612817929
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P25,1638.8715,9,1446.9537743250135
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P50,1763.6305,9,1682.21552348036
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P75,2048.8621,9,1917.4772726357064
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P90,2254.59536,9,2129.220185678927
+6,SLDJ peak landing force,Peak landing force (N),Female,6,15,P97,2297.130048,9,2338.2355651862936
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P3,1069.368236,10,972.8786302611163
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P10,1179.64142,10,1188.7501141929126
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P25,1307.57865,10,1407.4385999800086
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P50,1589.2158,10,1650.4173847098884
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P75,1959.5371,10,1893.3961694397683
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P90,2177.7279799999997,10,2112.0846552268645
+6,SLDJ peak landing force,Peak landing force (N),Female,3,13.8,P97,2658.6698540000007,10,2327.9561391586603
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P3,1305.365524,9,1084.960999998325
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P10,1633.7397799999999,9,1286.572808063776
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P25,1802.3089,9,1490.815537207947
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P50,1901.649,9,1717.7440375299927
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P75,2005.6892,9,1944.6725378520384
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P90,2032.7444800000003,9,2148.9152669962095
+6,SLDJ peak landing force,Peak landing force (N),Female,9,16.4,P97,2043.156504,9,2350.5270750616605
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P3,1186.630381,20,1099.0809695888813
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P10,1385.64539,20,1267.6900300983748
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P25,1684.861225,20,1458.2625992420446
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P50,1926.1077,20,1695.2583315731388
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P75,2099.3395250000003,20,1961.0501813602646
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P90,2273.74023,20,2226.8721318669395
+6,SLDJ peak landing force,Peak landing force (N),Male,2,13,P97,2511.242201,20,2515.834140349769
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P3,1519.313325,20,1395.7088837978163
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P10,1626.55837,20,1617.4503481073443
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P25,1931.0080750000002,20,1868.9715730904902
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P50,2090.7583,20,2182.8756211757554
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P75,2460.2242,20,2536.151241159462
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P90,2783.61404,20,2890.564835257205
+6,SLDJ peak landing force,Peak landing force (N),Male,8,22.75,P97,2877.564657,20,3276.893369510106
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P3,1255.842553,20,1137.6649637831408
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P10,1346.7997300000002,20,1312.9773954209006
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P25,1467.737775,20,1511.2158924901216
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P50,1679.1848,20,1757.8557930319303
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P75,1862.580025,20,2034.585951721621
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P90,2287.33057,20,2311.456361398192
+6,SLDJ peak landing force,Peak landing force (N),Male,3,14.1,P97,2470.416934,20,2612.533847918825
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P3,1631.974048,20,1627.4522029278887
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P10,2001.69651,20,1893.4220378308742
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P25,2165.391825,20,2196.0042214148093
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P50,2386.0976499999997,20,2574.7444481432303
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P75,2959.70095,20,3002.2183978501407
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P90,3142.47303,20,3432.167502654788
+6,SLDJ peak landing force,Peak landing force (N),Male,10,32.55,P97,3362.769639,20,3901.8973790953955
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P3,973.4965189999999,20,1062.4258061494818
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P10,1069.64969,20,1224.721886357378
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P25,1323.388875,20,1408.0811992986448
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P50,1612.5372499999999,20,1636.009939628962
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P75,1941.3408,20,1891.5265620071416
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P90,2150.2106599999997,20,2146.977309513608
+6,SLDJ peak landing force,Peak landing force (N),Male,1,12,P97,2344.270393,20,2424.573723501594
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P3,1427.3464330000002,20,1218.0406538973855
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P10,1463.29969,20,1407.5124026560306
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P25,1618.73245,20,1621.9657659070199
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P50,1822.3645999999999,20,1889.0325568633696
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P75,2112.633275,20,2188.9611375808413
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P90,2508.62599,20,2489.29063171627
+6,SLDJ peak landing force,Peak landing force (N),Male,5,16.55,P97,2603.719843,20,2816.1188735326714
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P3,1362.5880590000002,20,1283.3037522010607
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P10,1401.02879,20,1484.4710248070462
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P25,1852.31385,20,1712.3406829562314
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P50,2002.75215,20,1996.3371616799482
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P75,2162.410625,20,2315.523656327387
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P90,2336.31539,20,2635.3551508499722
+6,SLDJ peak landing force,Peak landing force (N),Male,6,18.7,P97,2609.816417,20,2983.617213869433
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P3,1365.9791879999998,20,1333.39783940644
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P10,1403.65599,20,1543.6658790028846
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P25,1742.2421749999999,20,1781.9896393856047
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P50,2250.2154,20,2079.1956235481607
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P75,2537.02985,20,2413.427763527861
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P90,2836.04334,20,2748.512936277085
+6,SLDJ peak landing force,Peak landing force (N),Male,7,20.45,P97,3050.704847,20,3113.556384237199
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P3,1715.976317,20,1491.297082225394
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P10,1904.24165,20,1730.9781649685838
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P25,2017.885675,20,2003.1746524527412
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P50,2466.0565500000002,20,2343.2875207151765
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P75,3166.471375,20,2726.5077795218394
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P90,3511.1550700000003,20,3111.3624909922223
+6,SLDJ peak landing force,Peak landing force (N),Male,9,26.55,P97,3632.7883119999997,20,3531.2604899004077
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P3,1268.897699,20,1176.2765649753567
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P10,1348.65922,20,1358.357736673526
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P25,1547.98015,20,1564.3438232832573
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P50,1755.20125,20,1820.7391682089547
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P75,2056.7895,20,2108.5432435117064
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P90,2120.39835,20,2396.607428119494
+6,SLDJ peak landing force,Peak landing force (N),Male,4,15.25,P97,2186.241122,20,2709.9677831750732

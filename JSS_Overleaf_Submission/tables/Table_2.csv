@@ -1,0 +1,9 @@
+figure_panel,story_theme,test_type,sex,metric,source_variable,n_obs,distribution,eff_df,mean_z,sd_z,q_test_p,centiles_within_tol,fit_tier_internal
+1A,Global jump outcome,CMJ,Female,Jump height (impulse-momentum),Jump_Height_Imp-Mom_,174,BCCG,9.38,0.0387,1.0,0.2199,6,ROBUST
+1B,Global jump outcome,CMJ,Male,Jump height (impulse-momentum),Jump_Height_Imp-Mom_,528,NO,10.03,-0.0003,1.0,0.8349,7,ROBUST
+2A,Reactive strength,Drop Jump,Female,RSI (flight time/contact time),RSI_Flight_Time/Contact_Time_,138,LN,7.94,0.0001,1.0,0.7642,6,ROBUST
+2B,Reactive strength,Drop Jump,Male,RSI (flight time/contact time),RSI_Flight_Time/Contact_Time_,421,LN,9.83,0.0001,1.0,0.0266,6,ROBUST
+3A,Unilateral propulsion,Single-Leg Jump,Female,Peak power / body mass,Peak_Power_/_BM,123,NO,8.3,0.0002,1.0,0.0375,5,ROBUST
+3B,Unilateral propulsion,Single-Leg Jump,Male,Peak power / body mass,Peak_Power_/_BM,383,NO,9.7,-0.0002,1.0,0.0349,6,ROBUST
+4A,Unilateral landing and braking,SLDJ,Female,Peak drop landing force,Peak_Drop_Landing_Force,88,BCT,10.04,0.0399,0.9415,0.1394,4,GOOD
+4B,Unilateral landing and braking,SLDJ,Male,Peak drop landing force,Peak_Drop_Landing_Force,195,LN,9.3,-0.0,1.0,0.2945,5,ROBUST
