@@ -75,7 +75,7 @@ Keep these consistent; drifting values are the most common defect.
 - **Figure files now match their numbers** (`Figure_3_cmj_jump_height.pdf` is Figure 3). This was not true of the old set; ignore any instruction describing a mismatch.
 - **Tables 1–4 are generated**, not hand-written: rows come from `results/tables/main/*.csv` via the generator in the scratchpad, and `tables/table4.tex` is `\input` by `main.tex`.
 - **Parallel workers make gamlss 50–100× slower on this machine**, so the pipeline runs sequentially; the `plan(sequential)` calls are deliberate.
-- **The supplement numbering skips S6**, a leftover from the Python set; it needs renumbering S1–S12 when the supplement is regenerated.
+- **Supplementary tables are generated**: `python3 JSS_Overleaf_Submission/supplementary/_make_supplement_tables.py` builds `STable_S1..S12.tex` from `results/tables/supplementary/*.csv` (no numbers typed by hand). S1–S12 are continuous; S6 is the sensitivity analysis, written by `analysis.R` as `Table_S6_sensitivity_summary.csv`. Figures S1–S3 (cohort, observed vs fitted, worm plots) are the PDFs copied into `supp_figures/`.
 - Compilation leaves `.aux/.log/.out` and PDFs in the working tree; these are git-ignored. Don't commit build noise.
 
 ## Editing conventions for the manuscript

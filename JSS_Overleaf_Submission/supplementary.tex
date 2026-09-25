@@ -68,88 +68,165 @@
 
 \section{Overview}
 
-This supplement supports the main paper, which reports eight main-figure models (main-text Figures~3--6 and Tables~3--4). The printed tables are extracts; the complete tables are provided as CSV files with this document. Worm plots and the centile plots for the remaining 920 models (Figures~S2--S921) are available from the corresponding author on reasonable request.
+This supplement supports the main paper, which presents eight models for four constructs (main-text Figures~3--6 and Tables~3 and~4) out of 935 fitted. Where a table is large, the printed version is an extract or a summary and the complete table is deposited as a CSV file with the analysis code, in the repository cited in the data availability statement of the main paper. That repository also holds a centile figure for each of the 935 models, with an index file, and the worm plots of the eight main models.
 
 \begin{center}
 \small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.05}
-\begin{tabular}{@{}p{0.15\textwidth} p{0.50\textwidth} p{0.29\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.44\textwidth} >{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
 \toprule
-Item & Content & Deposited file \\
+Item & Content & Complete version \\
 \midrule
-Figure~S1 & Cohort age, sport mix, age-band coverage, per-athlete contribution and retained models & Printed below \\
-Table~S1 & Per-model diagnostics: eight main-figure models and the 20 lowest $Q$-test $p$-values & \texttt{STable\_S1} (CSV, 928 rows) \\
-Table~S2 & Empirical versus nominal coverage by test type, sex and centile & \texttt{STable\_S2} (CSV, 91 rows) \\
-Table~S3 & Feasibility matrix before age trimming (13 combinations) & \texttt{STable\_S3} (CSV) \\
-Tables~S4a, S4b & Family agreement between GAIC$_3$ and BIC (928 models) & \texttt{STable\_S4} (CSV) \\
-Table~S5 & P3--P97 at 10, 14, 18 and 22~years for the eight main-figure models & \texttt{STable\_S5} (CSV, full 0.5-year grid) \\
-Figures~S2--S921 & Centile plots for the remaining 920 models & On request \\
+Figure~S1 & Cohort: age, sport, test type and tests per athlete & Printed \\
+Figure~S2 & Observed and fitted centiles by age group, eight main models & Printed \\
+Figure~S3 & Worm plots of the eight main models & Printed \\
+Table~S1 & Calibration of the 20 models with the weakest coverage test & \texttt{Table\_S1} (935 models) \\
+Table~S2 & Mean empirical coverage by test type, sex and centile & Printed in full \\
+Table~S3 & Sample and expected precision by combination & Printed in full \\
+Tables~S4a, S4b & Family selected by the Schwarz criterion against AIC and GAIC(3) & Printed in full \\
+Table~S5 & All seven centiles at 10, 14, 18 and 22~years, eight main models & \texttt{Table\_S5} (0.5-year grid, 935 models) \\
+Table~S6 & Sensitivity analyses & Printed in full \\
+Table~S7 & Cross-validated coverage, eight main models & Printed in full \\
+Table~S8 & Bootstrap precision, eight main models & \texttt{Table\_S8} (every age and centile) \\
+Table~S9 & Flow from download to analysis data & Printed in full \\
+Table~S10 & Inputs to the sample size justification & Printed in full \\
+Tables~S11, S11b, S11c & Cross-validation of the selection penalty and the spline basis & \texttt{Table\_S11a} (per model) \\
+Table~S12 & Sport mix by age band & Printed in full \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\noindent\textit{Use of the tables.} The eight main constructs can be looked up in Table~S5, and any other modelled variable in the S5 CSV. Values should be read within sex and within the modelled age range given in main-text Table~1. P3 and P97 mark uncommon values in this sample; they are not injury thresholds or talent cut-offs. Drop-jump reactive strength index (flight time divided by contact time, not the modified index) and single-leg drop-jump peak landing force (not normalised to body mass) depend on drop height and testing procedure, which could not be recovered from the records, so these values are specific to the source archive and should not be transferred to settings with different apparatus or protocols.
+\noindent\textit{Use of the tables.} The eight main constructs can be looked up in Table~S5 and main-text Table~4, and any other modelled variable in the CSV of Table~S5. Values should be read within sex and within the modelled age range given in main-text Table~1. Each model carries a label in the CSV of Table~S1 stating whether it rests on at least the 120 athletes of the reference sample used as the precision benchmark; 316 of the 935 do not. P3 and P97 mark values that are uncommon in this sample; they are not injury thresholds or selection cut-offs. Drop-jump reactive strength index (flight time divided by contact time, not the modified index) and single-leg drop-jump peak landing force (not normalised to body mass) depend on drop height and testing procedure, which could not be recovered from the records, so these values are specific to the source archive and should not be transferred to settings with different apparatus or protocols.
 
-\section{Figure S1. Cohort snapshot}
+\section{Figure S1. Cohort}
 
-The analytic sample comprises 2{,}995 tests from 531 unique athletes (411 male, 120 female). The sample is centred on adolescence, and football, badminton and basketball contribute most athletes. Age bands 12--17 dominate every protocol, whereas ages 21 and older and the single-leg tests are less well represented.
+The analysis sample comprises 3{,}256 tests from 530 athletes (410 male, 120 female) in 14 sports (Table~S9). Testing is concentrated in early adolescence (panel A), football contributes the most athletes (panel B), and the number of tests peaks at 12 to 14~years for every protocol (panel C). Athletes contributed a median of five tests, with a range from one to 64 (panel D).
 
 \begin{center}
-\includegraphics[width=0.92\textwidth]{supp_figures/SFig_1_cohort_structure.png}
-\captionof{figure}{Cohort and modelling coverage. (A)~Age of modelled test days by sex. (B)~Athlete counts by sport ($N=531$). (C)~Test-day counts by test type and age band. (D)~Test days and test types per athlete. (E)~Retained centile models by test type and sex.}
+\includegraphics[width=0.92\textwidth]{supp_figures/Figure_S1_cohort.pdf}
+\captionof{figure}{Cohort. (A)~Age at test by sex. (B)~Athletes by sport and sex. (C)~Tests by test type and age band. (D)~Tests per athlete.}
 \end{center}
 
-\section{Table S1. Per-model diagnostics (extract)}
+\section{Figure S2. Observed and fitted centiles}
 
-The extract lists the eight main-figure models (flag \textbf{M}) and the 20 models with the lowest $Q$-test $p$-values (flag \textbf{q}). Across all 928 models, 220 had $Q$-test $p<.05$. The \texttt{Tier} column is a descriptive label and was not used to judge model adequacy; a model with $Q$-test $p<.05$ should not be used to classify individual athletes, whatever its tier. Calibration of the main-figure models is reported in main-text Table~3 and Figures~1 and~2.
+Tests were divided into ten age groups of equal size, and the empirical centiles within each group were compared with the fitted centiles at the median age of the group, as for the SLOfit reference curves (main-text Methods). Points are the empirical centiles and lines the fitted ones.
 
-{\small
-\input{supplementary/STable_S1_extract.tex}
-}
+\begin{center}
+\includegraphics[width=0.86\textwidth]{supp_figures/Figure_S2_empirical_vs_fitted_centiles.pdf}
+\captionof{figure}{Empirical (points) and fitted (lines) centiles by age group for the eight models of main-text Figures~3--6. Values are in the units of the corresponding figure.}
+\end{center}
 
-\section{Table S2. Empirical versus nominal coverage}
+\section{Figure S3. Worm plots}
 
-Mean empirical coverage at each of the seven target centiles, averaged over the variable-specific models within each combination of test type and sex. Mean absolute departures from nominal were largest in the single-leg landing and hop tests (male and female SLLAH, female SLDJ and female SLHAR) and smallest for male CMJ and male drop jump.
+Worm plots of the quantile residuals in four age intervals (van Buuren and Fredriks, 2001). Points close to the horizontal line and within the dashed envelope, the 95\% interval, indicate that the model reproduces the mean, spread, skewness and tail weight of the data in that age interval.
 
-{\small
-\input{supplementary/STable_S2_full.tex}
-}
+\begin{center}
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}cc@{}}
+Countermovement jump height, female & Countermovement jump height, male\\
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure3_CMJ_Female.pdf} &
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure3_CMJ_Male.pdf}\\
+Drop-jump reactive strength index, female & Drop-jump reactive strength index, male\\
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure4_Drop_Jump_Female.pdf} &
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure4_Drop_Jump_Male.pdf}\\
+Single-leg peak power, female & Single-leg peak power, male\\
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure5_Single-Leg_Jump_Female.pdf} &
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure5_Single-Leg_Jump_Male.pdf}\\
+Single-leg drop-jump peak landing force, female & Single-leg drop-jump peak landing force, male\\
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure6_SLDJ_Female.pdf} &
+\includegraphics[width=0.40\textwidth]{supp_figures/Worm_plot_Figure6_SLDJ_Male.pdf}\\
+\end{tabular}
+\captionof{figure}{Worm plots of the quantile residuals of the eight main models, in four age intervals each.}
+\end{center}
 
-\section{Table S3. Feasibility matrix before age trimming}
+\section{Table S1. Models with the weakest coverage}
 
-This matrix was used to decide sport pooling and age-window trimming. Main-text Table~1 describes the analytic sample after trimming, so its counts and age limits differ. Female squat jump met neither the viable nor the marginal criterion and was not modelled. Female SLLAH was marginal (96\% of the required number of tests), and its centiles should not be used to classify individual athletes. The sport-level matrix before pooling is available from the corresponding author on reasonable request.
+The coverage test, which compares the observed and expected number of tests in each of the eight bands bounded by the seven centiles and accounts for repeated testing, was significant in 72 of the 935 models, and at least one $Q$ statistic was significant in 473. The table lists the 20 models with the smallest coverage $p$-values, so that the least well calibrated variables are visible; the complete diagnostics of all 935 models are in the CSV. A model with a small $p$-value should not be used to classify individual athletes.
 
-{\small
-\input{supplementary/STable_S3_full.tex}
-}
+\input{supplementary/STable_S1.tex}
 
-\section{Tables S4a and S4b. GAIC$_3$ versus BIC}
+\section{Table S2. Empirical coverage by combination}
 
-Families were selected by GAIC$_3$; BIC, which penalises additional parameters more heavily, served as a sensitivity analysis and more often favoured two-parameter families. The two criteria selected the same family in 787 of 928 models (84.8\%). Most disagreements were BCCG under GAIC$_3$ against log-normal under BIC. Weibull was a candidate in every comparison and was never selected.
+Mean empirical coverage (\%) at each of the seven centiles, averaged over the variable-specific models within each combination of test type and sex; the figure in brackets is the percentage of those models whose coverage lay inside the 95\% binomial interval. Mean absolute departures from nominal were smallest for male countermovement jump (0.19 percentage points) and male drop jump (0.20) and largest for single-leg land-and-hold (2.2 in female and 1.7 in male athletes), a protocol contributing only three models per sex.
 
-{\small\renewcommand{\thetable}{S4a}
-\input{supplementary/STable_S4a_crosstab.tex}
-}
+\input{supplementary/STable_S2.tex}
 
-Agreement ranged from 76.5\% (female CMJ) to 100\% (SLLAH, three models per sex) and was at least 80\% in every other combination.
+\section{Table S3. Sample and expected precision}
 
-{\small
-\input{supplementary/STable_S4b_agreement.tex}
-}
+Expected SE is the standard error of the 3rd and 97th centiles on the $z$-score scale implied by the number of athletes, $\sqrt{(1+z^{2}/2)/n}$ with $z=1.881$ (Cole, 2021), with no credit for smoothing across age. The final column marks combinations meeting the standard error of $0.152$ attained by a 120-person reference sample: all seven male combinations, and female countermovement jump, which meets it exactly at 120 athletes. Athlete counts are combination-specific and must not be summed.
+
+\input{supplementary/STable_S3.tex}
+
+\section{Tables S4a and S4b. Family selection under other penalties}
+
+Families were selected by the Schwarz criterion. Akaike's criterion, which penalises additional parameters less, and GAIC(3), the penalty of the WHO growth standards, served as sensitivity analyses. Table~S4a cross-tabulates the family chosen by each against the Schwarz choice; agreement is on the diagonal. The Schwarz criterion selected the same family as Akaike's in 64.3\% of the 935 models and as GAIC(3) in 76.4\% (Table~S4b). Agreement was lowest in the single-leg land-and-hold, which has only three models per sex, and, among the larger combinations, for female single-leg drop jump (46.3\% with AIC).
+
+\input{supplementary/STable_S4a.tex}
+
+\bigskip
+\input{supplementary/STable_S4b.tex}
 
 \section{Table S5. Centiles at representative ages}
 
-P3, P25, P50, P75 and P97 at 10, 14, 18 and 22~years for the eight main-figure models. Units are cm (countermovement jump height), dimensionless (drop-jump reactive strength index), W$\cdot$kg$^{-1}$ (single-leg peak power relative to body mass) and N (single-leg drop-jump peak landing force, not normalised to body mass). Dashes mark ages outside the observed range (female SLDJ at 22~years). Female single-leg peak power at 22~years lies within the observed range (maximum 24.4~years) but on a thinning tail, and its rise at this age should not be read as a developmental change. The full $0.5$-year grid for all 928 models is given in the S5 CSV.
+All seven centiles at 10, 14, 18 and 22~years for the eight main models. Units are cm (countermovement jump height), dimensionless (drop-jump reactive strength index), W$\cdot$kg$^{-1}$ (single-leg peak power relative to body mass) and N (single-leg drop-jump peak landing force, not normalised to body mass). All four ages lie within the observed range of every model. The complete $0.5$-year grid for all 935 models is in the CSV.
 
-{\small
-\input{supplementary/STable_S5_main_extract.tex}
-}
+\input{supplementary/STable_S5.tex}
 
-\section{Figures S2--S921 and abbreviations}
+\section{Table S6. Sensitivity analyses}
 
-Centile plots for every other modelled variable (Figures~S2--S921) and the worm plots are available from the corresponding author on reasonable request. Panel counts by combination are: CMJ female 165, male 149; squat jump male 103; single-leg jump female 72, male 103; drop jump female 89, male 89; SLDJ female 56, male 52; SLHAR female 18, male 18; SLLAH female 3, male 3.
+Median (maximum) absolute percentage difference between the centiles of the main model and those of each alternative analysis, across all ages and the seven centiles. The alternatives were: one randomly chosen test per athlete, repeated twenty times and averaged; age on its original scale; values flagged by the outlier screen removed; and the family and skewness degrees of freedom that Akaike's criterion, GAIC(3) or the best-performing penalty in cross-validation would have selected. A dash marks an alternative criterion that selected the same model as the Schwarz criterion, so no refit was needed.
 
-\noindent\textit{Abbreviations.} CMJ, countermovement jump; SLJ, single-leg jump; SLDJ, single-leg drop jump; SLLAH, single-leg land-and-hold; SLHAR, single-leg hop-and-return; RSI, reactive strength index (flight time divided by contact time, not the modified index); BM, body mass; GAMLSS, generalised additive models for location, scale and shape; GAIC$_3$, generalised Akaike information criterion with penalty 3; BIC, Bayesian information criterion; $Q$-test, $\chi^{2}$ goodness-of-fit test on centile band counts (main-text Methods); families NO (normal), GA (gamma), LN (log-normal), WEI (Weibull), BCCG (Box--Cox Cole--Green) and BCT (Box--Cox $t$).
+\input{supplementary/STable_S6.tex}
+
+\section{Table S7. Cross-validated coverage}
+
+Empirical coverage (\%) at each centile of tests from athletes withheld from fitting, in five-fold cross-validation at the level of the athlete. The last column gives the number of held-out tests scored, which excludes tests outside the age range of the athletes used for fitting. Nominal coverage is in the column headings; main-text Figure~2 shows these values beside the coverage of the fitted models.
+
+\input{supplementary/STable_S7.tex}
+
+\section{Table S8. Bootstrap precision}
+
+Precision of the outer centiles of the eight main models from 1{,}000 resamples of athletes. Ages is the number of half-year ages at which the models were evaluated, and Ages $\leq 0.152$ the number at which the standard error of both P3 and P97 on the $z$-score scale met the benchmark of a 120-person reference sample; Range gives the youngest and oldest such ages. Median SE is taken over all ages, and half-width is that of the 95\% percentile interval, in the units of the metric (cm, dimensionless, W$\cdot$kg$^{-1}$ and N respectively). The CSV gives the interval and the standard error at every age and centile.
+
+\input{supplementary/STable_S8.tex}
+
+\section{Table S9. Flow from download to analysis data}
+
+\input{supplementary/STable_S9.tex}
+
+\section{Table S10. Inputs to the sample size justification}
+
+\input{supplementary/STable_S10.tex}
+
+\section{Tables S11, S11b and S11c. Cross-validation of the penalty and the basis}
+
+Held-out accuracy was measured as the quantile (pinball) loss at the seven reported centiles, pooled over folds and expressed as a ratio to the loss of centiles estimated without reference to age; lower is better. Table~S11 gives, for each main model, the excess of the ratio over the best-performing penalty for that model, so that zero marks the best (CMJ, countermovement jump height; RSI, drop-jump reactive strength index; Power, single-leg peak power relative to body mass; SLDJ, single-leg drop-jump landing force; F, female; M, male). Table~S11b pools the eight models and identifies the penalties within one standard error of the best, and Table~S11c does the same for the number of spline intervals. The last column of Table~S11 counts folds with a zero predicted probability for a held-out test; there were none. The per-model ratios are in the CSV of Table~S11a.
+
+\input{supplementary/STable_S11.tex}
+
+\bigskip
+\input{supplementary/STable_S11b.tex}
+
+\bigskip
+\input{supplementary/STable_S11c.tex}
+
+\section{Table S12. Sport mix by age band}
+
+Football is the largest sport in every age band except from 40~years, where badminton predominates. The share is of tests, not athletes.
+
+\input{supplementary/STable_S12.tex}
+
+\section{Abbreviations}
+
+\noindent CMJ, countermovement jump; SLDJ, single-leg drop jump; SLLAH, single-leg land-and-hold; SLHAR, single-leg hop-and-return; RSI, reactive strength index (flight time divided by contact time, not the modified index); BM, body mass; GAMLSS, generalised additive models for location, scale and shape; SBC, Schwarz Bayesian criterion; AIC, Akaike information criterion; GAIC, generalised Akaike information criterion; CLSI, Clinical and Laboratory Standards Institute; CV, cross-validation; SE, standard error; $Q$ statistic, goodness-of-fit statistic of Royston and Wright (2000); families NO (normal), GA (gamma), LN (log-normal), WEI (Weibull), BCCG (Box--Cox Cole--Green), BCT (Box--Cox $t$) and BCPE (Box--Cox power exponential).
+
+\section*{References}
+\begin{small}
+\noindent Cole, T. J. (2021). Sample size and sample composition for constructing growth reference centiles. \textit{Statistical Methods in Medical Research}, \textit{30}(2), 488--507.\par
+\noindent Royston, P., \& Wright, E. M. (2000). Goodness-of-fit statistics for age-specific reference intervals. \textit{Statistics in Medicine}, \textit{19}(21), 2943--2962.\par
+\noindent van Buuren, S., \& Fredriks, M. (2001). Worm plot: A simple diagnostic device for modelling growth reference curves. \textit{Statistics in Medicine}, \textit{20}(8), 1259--1277.
+\end{small}
 
 \end{document}

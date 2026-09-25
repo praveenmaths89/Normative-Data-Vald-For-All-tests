@@ -1519,9 +1519,10 @@ sensitivity <- sensitivity_runs |>
             by = c("figure", "construct", "test_type", "gender", "age", "centile")) |>
   mutate(pct_difference = 100 * (alternative - main) / main)
 write_csv(sensitivity, file.path(out$sensitivity, "sensitivity_centiles.csv"))
-write_csv(summarise(sensitivity, median_abs_pct_diff = median(abs(pct_difference), na.rm = TRUE),
-                    max_abs_pct_diff = max(abs(pct_difference), na.rm = TRUE), .by = c(figure, construct, gender, analysis)),
-          file.path(out$sensitivity, "sensitivity_summary.csv"))
+sensitivity_summary <- summarise(sensitivity, median_abs_pct_diff = median(abs(pct_difference), na.rm = TRUE),
+                                 max_abs_pct_diff = max(abs(pct_difference), na.rm = TRUE), .by = c(figure, construct, gender, analysis))
+write_csv(sensitivity_summary, file.path(out$sensitivity, "sensitivity_summary.csv"))
+write_csv(sensitivity_summary, file.path(out$tables_supp, "Table_S6_sensitivity_summary.csv"))   # Supplementary Table S6
 
 # Values flagged by the outlier screen in the main models (reported, not deleted),
 # with their model residual, for checking against the VALD records
