@@ -1,6 +1,0 @@
-table_id,table_name,classification,file_name,reason,author_review_required
-STable S1,"Best-fit family, effective df, GAIC, Q-test",SUPPLEMENTARY,STable_S1_best_fit_family_df_coverage.csv,Full model-selection and validation support,N
-STable S2,Empirical vs nominal centile coverage by age band,SUPPLEMENTARY,STable_S2_empirical_vs_nominal_coverage_by_ageband.csv,Primary cited calibration table,N
-STable S3,Full feasibility matrix,SUPPLEMENTARY,STable_S3_full_feasibility_matrix.csv,Supports sport pooling and age-range trimming decisions and documents the upstream aggregation/cleaning workflow behind those decisions,Y
-STable S4,GAIC and BIC sensitivity comparison,SUPPLEMENTARY,STable_S4_gaic_bic_sensitivity.csv,Sensitivity analysis for model selection,Y
-STable S5,Complete normative centile tables,SUPPLEMENTARY,STable_S5_complete_normative_centiles.csv,Comprehensive reference values for end users,Y
