@@ -1,7 +1,35 @@
-# Never commit credentials or athlete data
+# Credentials
 .Renviron
+.vald_config.json
+
+# Athlete-level data (data-sharing agreement: never publish)
 data/
+data/raw/
+data/interim/
+data/processed/
+data/reference/
+data/private/
+tests/synthetic_data/
+*athlete*mapping*.csv
+*mapping*.csv
+flagged_outliers.csv
+outputs/models/
+outputs/**/*.rds
+*.rds
+*.RData
+*.Rdata
+
+# Pipeline outputs (regenerated; share only aggregate files after review)
 outputs/
+outputs_smoke/
+
+# R session files
 .Rproj.user/
 .Rhistory
-.RData
+.Ruserdata
+
+# Plots and system junk
+Rplots.pdf
+.DS_Store
+Thumbs.db
+*.log.tmp

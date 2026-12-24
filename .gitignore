@@ -14,3 +14,28 @@ JSS_Overleaf_Submission/main.pdf
 
 # superseded figures from the earlier Python pipeline
 JSS_Overleaf_Submission/figures_new/
+
+# Credentials
+.Renviron
+**/.Renviron
+.vald_config.json
+
+# Athlete-level data and derived files (data-sharing agreement: never publish)
+data/
+**/data/
+outputs/
+**/outputs/
+outputs_smoke/
+**/outputs_smoke/
+tests/synthetic_data/
+**/tests/synthetic_data/
+*mapping*.csv
+flagged_outliers.csv
+*.rds
+*.RData
+*.Rdata
+*.xlsx
+
+# Plots and system junk
+Rplots.pdf
+.DS_Store

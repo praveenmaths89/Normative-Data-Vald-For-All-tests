@@ -1,7 +1,14 @@
 # Copy this file to `.Renviron` in the same folder, fill in the values,
 # then restart R (Session > Restart R). `.Renviron` is git-ignored.
+# Only needed for --mode=live. Never commit real values.
 VALD_CLIENT_ID=your-client-id
 VALD_CLIENT_SECRET=your-client-secret
 VALD_TENANT_ID=your-tenant-id
 VALD_REGION=aue
 VALD_START_DATE=2020-01-01T00:00:00.000Z
+
+# Optional overrides (defaults are the Australia-East hosts used by analysis.R)
+# VALD_RAW_DIR=
+# VALD_TOKEN_URL=
+# VALD_FORCEDECKS_URL=
+# VALD_PROFILES_URL=

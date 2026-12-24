@@ -1,36 +1,49 @@
 # Normative Data VALD For All Tests
 
-Repository package for the ForceDecks GAMLSS centile manuscript workflow.
+Analysis code and aggregate results for the manuscript
 
-## Included assets
+> **Age- and Sex-Specific Centile References for Force-Platform Jump Tests in Athletes**
+> Praveen D Chougale, Usha Ananthakumar, Heta Thakker
 
-* `study_a_gamlss_pipeline.py` — source export of the main Databricks notebook pipeline
-* `manuscript_package/main_figures/` — curated main manuscript figure panels
-* `manuscript_package/tables/` — core manuscript and supplementary CSV tables
-* `manuscript_package/structure/` — manuscript content map, decision log, indexes, and recommended manuscript structure
+The analysis fits age- and sex-specific centile references with generalised additive models
+for location, scale and shape (GAMLSS) to VALD ForceDecks force-platform jump tests in athletes,
+and produces the tables and figures reported in the manuscript.
 
-## Source notebook
+## Repository layout
 
-* Workspace notebook: `/Fordeck/Study A GAMLSS Centile Curve Pipeline`
-* Notebook ID: `877747649524395`
+| Path | Content |
+|---|---|
+| `R_pipeline/run_all.R` | Command-line entry point of the modular R pipeline (stages 1-8) |
+| `R_pipeline/full_pipeline_single_script.R` | The same pipeline as one self-contained R script |
+| `R_pipeline/R/` | Pipeline stages `00_utils.R` to `08_validate_outputs.R` |
+| `R_pipeline/config/config.R` | Analysis constants and run-time options |
+| `R_pipeline/tests/` | Synthetic smoke test and comparison of outputs with the published results |
+| `R_pipeline/install_packages.R` | Installs the required CRAN packages |
+| `R_pipeline/.Renviron.example` | Placeholder template for VALD API credentials (real credentials are never committed) |
+| `R_pipeline/analysis.R` | Original single-script R analysis |
+| `R_pipeline/catalogue_figures.R`, `publish_results.R`, `swap_model.R` | Catalogue centile figures, copying of shareable outputs, single-metric refit |
+| `R_pipeline/results/` | Aggregate model-level results: tables, figures, diagnostics, sensitivity analyses |
+| `JSS_Overleaf_Submission/` | LaTeX sources of the manuscript, supplementary material, title page and cover letter |
 
-## Publication output source
+See [`R_pipeline/README.md`](R_pipeline/README.md) for installation, data layout and run instructions.
 
-Generated publication outputs originate from the Unity Catalog volume:
+## Quick start
 
-* `/Volumes/adb_forcedecks_eastus/gold/publication_outputs/01_MAIN_MANUSCRIPT/`
-* `/Volumes/adb_forcedecks_eastus/gold/publication_outputs/02_SUPPLEMENTARY/`
-* `/Volumes/adb_forcedecks_eastus/gold/publication_outputs/06_MANUSCRIPT_STRUCTURE/`
+```bash
+cd R_pipeline
+Rscript install_packages.R
+Rscript tests/test_smoke_synthetic.R          # end-to-end test on synthetic data
+Rscript run_all.R --mode=offline              # paper run on a cached VALD download in data/
+```
 
-## Current main-figure narrative
+## Data protection
 
-* Figure 1A/B — CMJ jump height: global jump outcome
-* Figure 2A/B — Drop Jump RSI: reactive strength
-* Figure 3A/B — Single-Leg Jump peak power per body mass: unilateral propulsion
-* Figure 4A/B — SLDJ peak drop landing force: unilateral landing and braking
+The athlete records were obtained under a data-sharing agreement and are not publicly
+available. **This repository contains no individual-level athlete data, no saved `.rds`
+model objects (which embed the analysis data) and no credentials.** Only code and aggregate
+model-level outputs (counts, centiles, model diagnostics and figures) are included.
 
-## Notes for manuscript generation
+## Citation
 
-* Validation emphasis is coverage-first: empirical vs nominal centile coverage, quantile residuals, Q-test, and worm plots
-* Upstream context is preserved in the manuscript structure files: extraction, aggregation, cleansing, feasibility review, age trimming, and sport pooling
-* Figures use a Journal of Sports Sciences-ready print-safe monochrome styling scheme
+If you use this code, please cite the manuscript above and this repository:
+<https://github.com/praveenmaths89/Normative-Data-Vald-For-All-tests>.
