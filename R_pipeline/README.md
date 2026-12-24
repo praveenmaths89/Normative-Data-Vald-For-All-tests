@@ -32,7 +32,7 @@ log lines and input checks.
 | `full_pipeline_single_script.R` | The whole pipeline as ONE self-contained R script (same stages, options and outputs; no other repository file needed) |
 | `install_packages.R` | Installs the required CRAN packages |
 | `.Renviron.example` | Template for VALD credentials (never commit a filled `.Renviron`) |
-| `results/` | Aggregate model-level results of the published analysis (tables, figures, diagnostics); no athlete-level records |
+| `results/` | Aggregate model-level results of the published analysis (tables, summary figures, diagnostics); no athlete-level records |
 
 ## Requirements
 
@@ -144,7 +144,10 @@ outputs/
   MANIFEST_checksums.csv  SHA-256 of every output file
 ```
 
-The published aggregate outputs are in `results/` (see `results/README.md`).
+The published aggregate outputs are in `results/` (see `results/README.md`). Figure files that plot
+individual test observations (the catalogue centile plots, Figures 3-6 with individual test points, and
+the worm plots) are withheld from this public archive to preserve participant privacy; they can be
+regenerated locally from authorized data by running the pipeline.
 
 ## Data governance
 

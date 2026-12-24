@@ -22,8 +22,7 @@ and produces the tables and figures reported in the manuscript.
 | `R_pipeline/.Renviron.example` | Placeholder template for VALD API credentials (real credentials are never committed) |
 | `R_pipeline/analysis.R` | Original single-script R analysis |
 | `R_pipeline/catalogue_figures.R`, `publish_results.R`, `swap_model.R` | Catalogue centile figures, copying of shareable outputs, single-metric refit |
-| `R_pipeline/results/` | Aggregate model-level results: tables, figures, diagnostics, sensitivity analyses |
-| `JSS_Overleaf_Submission/` | LaTeX sources of the manuscript, supplementary material, title page and cover letter |
+| `R_pipeline/results/` | Aggregate model-level results: tables, summary figures, diagnostics, sensitivity analyses |
 
 See [`R_pipeline/README.md`](R_pipeline/README.md) for installation, data layout and run instructions.
 
@@ -41,7 +40,12 @@ Rscript run_all.R --mode=offline              # paper run on a cached VALD downl
 The athlete records were obtained under a data-sharing agreement and are not publicly
 available. **This repository contains no individual-level athlete data, no saved `.rds`
 model objects (which embed the analysis data) and no credentials.** Only code and aggregate
-model-level outputs (counts, centiles, model diagnostics and figures) are included.
+model-level outputs (counts, centiles, model diagnostics and aggregate summary figures) are included.
+Figure files that plot individual test observations (the 935 catalogue centile plots, the main
+curve-plus-point plots in Figures 3-6, and the worm plots of individual quantile residuals) are
+withheld from this public archive to preserve participant privacy. They remain reproducible locally
+from authorized data using the pipeline. The manuscript is maintained separately and is not part of
+this archive.
 
 ## Citation
 
